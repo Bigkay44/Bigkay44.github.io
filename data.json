@@ -1,10 +1,10 @@
 {
- "updated_at": "2026-12-19T23:31:08+03:00",
+ "updated_at": "2026-12-19T23:35:20+03:00",
  "source": "GitHub Actions — YouTube API",
  "youtube": {
   "subscribers": 79,
   "goal_subscribers": 1000,
-  "total_views": 17869,
+  "total_views": 17898,
   "goal_views": 25000,
   "total_likes": 415,
   "total_comments": 27,
@@ -13,7 +13,7 @@
    {
     "city": "مكة المكرمة",
     "id": "Ixwk2FL60kw",
-    "views": 8637,
+    "views": 8649,
     "likes": 167,
     "comments": 8,
     "views_mark": 8637
@@ -21,15 +21,15 @@
    {
     "city": "الرياض",
     "id": "SGbl689wejg",
-    "views": 4504,
-    "likes": 78,
+    "views": 4532,
+    "likes": 77,
     "comments": 8,
     "views_mark": 4493
    },
    {
     "city": "المدينة المنورة",
     "id": "n92ZyajLqEI",
-    "views": 2815,
+    "views": 2807,
     "likes": 109,
     "comments": 2,
     "views_mark": 2842
@@ -37,15 +37,15 @@
    {
     "city": "أبها",
     "id": "hc1BZurOECQ",
-    "views": 1054,
-    "likes": 28,
+    "views": 1060,
+    "likes": 29,
     "comments": 5,
     "views_mark": 1054
    },
    {
     "city": "خميس مشيط",
     "id": "cO6x-VGAn9Q",
-    "views": 552,
+    "views": 565,
     "likes": 8,
     "comments": 0,
     "views_mark": 469
@@ -61,7 +61,7 @@
    {
     "city": "العلا",
     "id": "Xv6UJe9nz4I",
-    "views": 79,
+    "views": 81,
     "likes": 6,
     "comments": 0,
     "views_mark": 79
@@ -69,7 +69,7 @@
    {
     "city": "الطائف",
     "id": "L4RAkPaUS3U",
-    "views": 76,
+    "views": 75,
     "likes": 7,
     "comments": 0,
     "views_mark": 76
@@ -102,6 +102,11 @@
  },
  "events_baseline": true,
  "events": [
+  {
+   "t": "2026-12-19T23:35:20+03:00",
+   "kind": "like",
+   "text": "❤️ إعجاب جديد على حلقة <b>أبها</b>."
+  },
   {
    "t": "2026-12-19T23:31:08+03:00",
    "kind": "views",
