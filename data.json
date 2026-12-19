@@ -1,172 +1,126 @@
 {
-  "covers_approved": [
-    "تنومة",
-    "محايل عسير",
-    "الباحة"
-  ],
-  "flow_credits": 600,
-  "publish_slots": {
-    "friday": [
-      "16:30",
-      "21:30"
-    ],
-    "x": [
-      "13:00",
-      "21:15"
-    ],
-    "youtube": [
-      "12:45",
-      "19:45"
-    ]
+ "updated_at": "2026-12-19T22:23:00+03:00",
+ "source": "فحص فيصل — ستوديو يوتيوب",
+ "youtube": {
+  "subscribers": 79,
+  "goal_subscribers": 1000,
+  "total_views": 17449,
+  "goal_views": 25000,
+  "total_likes": 414,
+  "total_comments": 27,
+  "growth_today": 817,
+  "episodes": [
+   {
+    "city": "مكة المكرمة",
+    "id": "Ixwk2FL60kw",
+    "views": 8282,
+    "likes": 168,
+    "comments": 8,
+    "views_mark": 8282
+   },
+   {
+    "city": "الرياض",
+    "id": "SGbl689wejg",
+    "views": 4493,
+    "likes": 78,
+    "comments": 8,
+    "views_mark": 4493
+   },
+   {
+    "city": "المدينة المنورة",
+    "id": "n92ZyajLqEI",
+    "views": 2842,
+    "likes": 109,
+    "comments": 2,
+    "views_mark": 2842
+   },
+   {
+    "city": "أبها",
+    "id": "hc1BZurOECQ",
+    "views": 1054,
+    "likes": 28,
+    "comments": 5,
+    "views_mark": 1054
+   },
+   {
+    "city": "خميس مشيط",
+    "id": "cO6x-VGAn9Q",
+    "views": 469,
+    "likes": 6,
+    "comments": 0,
+    "views_mark": 469
+   },
+   {
+    "city": "حائل",
+    "id": "VqyP_tjvxF0",
+    "views": 98,
+    "likes": 7,
+    "comments": 3,
+    "views_mark": 98
+   },
+   {
+    "city": "العلا",
+    "id": "Xv6UJe9nz4I",
+    "views": 79,
+    "likes": 6,
+    "comments": 0,
+    "views_mark": 79
+   },
+   {
+    "city": "الطائف",
+    "id": "L4RAkPaUS3U",
+    "views": 76,
+    "likes": 7,
+    "comments": 0,
+    "views_mark": 76
+   },
+   {
+    "city": "جدة",
+    "id": "yD0O3DseEns",
+    "views": 56,
+    "likes": 5,
+    "comments": 1,
+    "views_mark": 56
+   },
+   {
+    "city": "رجال ألمع",
+    "id": "By5CDHDFRE4",
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "views_mark": 0
+   },
+   {
+    "city": "النماص",
+    "id": "6ZE4VpM1goE",
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "views_mark": 0
+   }
+  ]
+ },
+ "events_baseline": true,
+ "events": [
+  {
+   "t": "2026-12-19T19:45:00+03:00",
+   "kind": "publish",
+   "text": "نُشرت حلقة <b>خميس مشيط</b> الليلة 19:45 — أول أرقامها: 469 مشاهدة بأول ساعتين ونصف."
   },
-  "regions": [
-    "عسير",
-    "الباحة",
-    "الشرقية",
-    "الشمالية",
-    "الغربية",
-    "الخليج"
-  ],
-  "scheduled": [
-    {
-      "city": "رجال ألمع",
-      "when": "الأحد 12:45"
-    },
-    {
-      "city": "النماص",
-      "when": "الأحد 19:45"
-    }
-  ],
-  "source": "GitHub Actions — YouTube API",
-  "stamps": [
-    "أبها",
-    "خميس مشيط",
-    "رجال ألمع",
-    "النماص",
-    "تنومة",
-    "محايل عسير",
-    "الخبر",
-    "الباحة"
-  ],
-  "tiktok": {
-    "followers": 2,
-    "total_likes": 2,
-    "videos": [
-      {
-        "city": "الرياض",
-        "views": 6
-      },
-      {
-        "city": "مكة",
-        "views": 3
-      },
-      {
-        "city": "المدينة",
-        "views": 1
-      },
-      {
-        "city": "العلا",
-        "views": 2
-      }
-    ]
+  {
+   "t": "2026-12-19T21:22:00+03:00",
+   "kind": "views",
+   "text": "حلقة <b>أبها</b> تجاوزت <b>1,000 مشاهدة</b> ووصلت 1,054."
   },
-  "upcoming": [
-    {
-      "city": "تنومة",
-      "when": "الاثنين 12:45"
-    },
-    {
-      "city": "محايل عسير",
-      "when": "الاثنين 19:45"
-    },
-    {
-      "city": "الباحة",
-      "when": "الثلاثاء"
-    }
-  ],
-  "updated_at": "2026-12-19T23:02:49+03:00",
-  "x": {
-    "followers": 1,
-    "posts": [
-      {
-        "city": "الرياض",
-        "views": 22
-      },
-      {
-        "city": "مكة",
-        "views": 13
-      }
-    ]
+  {
+   "t": "2026-12-19T22:23:00+03:00",
+   "kind": "views",
+   "text": "حلقة <b>مكة المكرمة</b> تجاوزت <b>8,000 مشاهدة</b> — الأقوى على القناة (47% من إجمالي المشاهدات)."
   },
-  "youtube": {
-    "episodes": [
-      {
-        "city": "مكة",
-        "comments": 8,
-        "id": "Ixwk2FL60kw",
-        "likes": 167,
-        "views": 8549
-      },
-      {
-        "city": "الرياض",
-        "comments": 8,
-        "id": "SGbl689wejg",
-        "likes": 77,
-        "views": 4532
-      },
-      {
-        "city": "المدينة",
-        "comments": 2,
-        "id": "n92ZyajLqEI",
-        "likes": 109,
-        "views": 2815
-      },
-      {
-        "city": "أبها",
-        "comments": 5,
-        "id": "hc1BZurOECQ",
-        "likes": 29,
-        "views": 1060
-      },
-      {
-        "city": "خميس مشيط",
-        "comments": 0,
-        "id": "cO6x-VGAn9Q",
-        "likes": 6,
-        "views": 489
-      },
-      {
-        "city": "حائل",
-        "comments": 3,
-        "id": "VqyP_tjvxF0",
-        "likes": 7,
-        "views": 98
-      },
-      {
-        "city": "العلا",
-        "comments": 0,
-        "id": "Xv6UJe9nz4I",
-        "likes": 6,
-        "views": 79
-      },
-      {
-        "city": "الطائف",
-        "comments": 0,
-        "id": "L4RAkPaUS3U",
-        "likes": 7,
-        "views": 78
-      },
-      {
-        "city": "جدة",
-        "comments": 1,
-        "id": "yD0O3DseEns",
-        "likes": 5,
-        "views": 56
-      }
-    ],
-    "goal_subscribers": 1000,
-    "goal_views": 25000,
-    "subscribers": 79,
-    "total_views": 17756
+  {
+   "t": "2026-12-19T22:23:00+03:00",
+   "kind": "ok",
+   "text": "لا توجد أي مشاكل أو قيود على الحساب — فيصل، مراقب القناة."
   }
+ ]
 }
