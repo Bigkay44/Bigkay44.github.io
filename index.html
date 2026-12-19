@@ -219,13 +219,13 @@ td small, th small{display:block;color:var(--muted);font-size:10.5px;font-weight
     <div class="row"><span>المشتركون — التقدم نحو 1,000</span><b><span id="p-subs">—</span> (<span id="p-subs-pct">—</span>)</b></div>
     <div class="bar"><i id="p-subs-bar" style="width:0%"></i></div>
     <div class="row" style="margin-top:6px"><span>إجمالي المشاهدات</span><b id="p-views">—</b></div>
-    <div class="row"><span>نمو اليوم (منذ فحص 21:22)</span><b style="color:var(--green)">+817</b></div>
-    <div class="row"><span>هدف الأسبوعين — 25,000 مشاهدة</span><b>70%</b></div>
-    <div class="bar"><i style="width:70%"></i></div>
-    <div class="row" style="margin-top:6px"><span>هدف الأسبوعين — 170 مشتركاً</span><b>46%</b></div>
-    <div class="bar"><i style="width:46%"></i></div>
-    <div class="row" style="margin-top:6px"><span>أفضل حلقة الآن</span><b>مكة المكرمة — 8,282 (47%)</b></div>
-    <div class="row"><span>معدل التفاعل</span><b>2.5%</b></div>
+    <div class="row"><span>نمو المشاهدات — آخر ٢٤ ساعة</span><b id="p-growth" style="color:var(--green)">—</b></div>
+    <div class="row"><span>هدف الأسبوعين — 25,000 مشاهدة</span><b id="p-goal-views-pct">—</b></div>
+    <div class="bar"><i id="p-goal-views-bar" style="width:0%"></i></div>
+    <div class="row" style="margin-top:6px"><span>هدف الأسبوعين — 170 مشتركاً</span><b id="p-goal-subs-pct">—</b></div>
+    <div class="bar"><i id="p-goal-subs-bar" style="width:0%"></i></div>
+    <div class="row" style="margin-top:6px"><span>أفضل حلقة الآن</span><b id="p-best">—</b></div>
+    <div class="row"><span>معدل التفاعل</span><b id="p-eng">—</b></div>
     <div class="src" id="p-src">—</div>
   </div>
   <div class="card">
@@ -469,6 +469,24 @@ function render(d){
   document.getElementById("p-subs-pct").textContent = (yt.subscribers/yt.goal_subscribers*100).toFixed(1) + "%";
   document.getElementById("p-subs-bar").style.width = Math.min(100, yt.subscribers/yt.goal_subscribers*100) + "%";
   document.getElementById("p-views").textContent = fmt(yt.total_views);
+  (function(){
+    var eps2 = yt.episodes || [], best = null;
+    eps2.forEach(function(e){ if (!best || (e.views||0) > (best.views||0)) best = e; });
+    if (best && yt.total_views) document.getElementById("p-best").textContent = best.city + " — " + fmt(best.views) + " (" + Math.round(best.views / yt.total_views * 100) + "%)";
+    var gv = yt.goal_views || 25000;
+    document.getElementById("p-goal-views-pct").textContent = Math.min(100, Math.round(yt.total_views / gv * 100)) + "%";
+    document.getElementById("p-goal-views-bar").style.width = Math.min(100, yt.total_views / gv * 100) + "%";
+    document.getElementById("p-goal-subs-pct").textContent = Math.min(100, Math.round(yt.subscribers / 170 * 100)) + "%";
+    document.getElementById("p-goal-subs-bar").style.width = Math.min(100, yt.subscribers / 170 * 100) + "%";
+    if (yt.total_views) document.getElementById("p-eng").textContent = (((yt.total_likes || 0) + (yt.total_comments || 0)) / yt.total_views * 100).toFixed(1) + "%";
+    var hist = d.history || [];
+    if (hist.length){
+      var nowT = new Date(d.updated_at).getTime(), ref = hist[0];
+      for (var i = hist.length - 1; i >= 0; i--){ if (nowT - new Date(hist[i].t).getTime() >= 86400000){ ref = hist[i]; break; } }
+      var g = yt.total_views - (ref.views || 0);
+      document.getElementById("p-growth").textContent = (g >= 0 ? "+" : "") + fmt(g);
+    }
+  })();
   document.getElementById("p-src").textContent = stampLine(d);
   var eps = yt.episodes.filter(function(e){return e.views>0}).slice().sort(function(a,b){return b.views-a.views});
   document.getElementById("ep-table").innerHTML = eps.map(function(e){
