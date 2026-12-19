@@ -84,7 +84,7 @@
       "when": "الثلاثاء"
     }
   ],
-  "updated_at": "2026-12-19T22:37:28+03:00",
+  "updated_at": "2026-12-19T23:02:49+03:00",
   "x": {
     "followers": 1,
     "posts": [
@@ -105,14 +105,14 @@
         "comments": 8,
         "id": "Ixwk2FL60kw",
         "likes": 167,
-        "views": 8442
+        "views": 8549
       },
       {
         "city": "الرياض",
         "comments": 8,
         "id": "SGbl689wejg",
-        "likes": 78,
-        "views": 4514
+        "likes": 77,
+        "views": 4532
       },
       {
         "city": "المدينة",
@@ -125,15 +125,15 @@
         "city": "أبها",
         "comments": 5,
         "id": "hc1BZurOECQ",
-        "likes": 28,
-        "views": 1044
+        "likes": 29,
+        "views": 1060
       },
       {
         "city": "خميس مشيط",
         "comments": 0,
         "id": "cO6x-VGAn9Q",
         "likes": 6,
-        "views": 479
+        "views": 489
       },
       {
         "city": "حائل",
@@ -167,6 +167,6 @@
     "goal_subscribers": 1000,
     "goal_views": 25000,
     "subscribers": 79,
-    "total_views": 11462
+    "total_views": 17756
   }
 }
