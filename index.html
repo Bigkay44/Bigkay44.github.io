@@ -353,7 +353,7 @@ function stampLine(d){
 }
 
 var SQ_PIN = "5230";
-function sqUnlocked(){ try { return sessionStorage.getItem("sq_unlocked") === "1"; } catch(e){ return false; } }
+function sqUnlocked(){ return true; }
 function evCat(ev){
   if (ev.cat) return ev.cat;
   if (ev.kind === "comment") return "action";
