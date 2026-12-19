@@ -199,6 +199,7 @@ nav button.active .ic{transform:scale(1.12)}
   </div>
   <div class="card">
     <h2>📡 رادار شقران — تيك توك <span class="sub">@saudshagran4</span></h2>
+    <div id="tt-rows">
     <div class="row"><span>حالة الحساب</span><span class="badge b-green">سليم — لا قيود</span></div>
     <div class="row"><span>المتابعون / إجمالي الإعجاب</span><b>2 / 2</b></div>
     <div class="row"><span>الرياض</span><b>6 مشاهدات · 9 مشاركات</b></div>
@@ -207,16 +208,19 @@ nav button.active .ic{transform:scale(1.12)}
     <div class="row"><span>العلا</span><b>2 مشاهدة</b></div>
     <div class="row"><span>خطة الإحماء</span><span class="badge b-gold">جارية — إيقاف نشر مؤقت</span></div>
     <div class="row"><span>اختبار النشر الأول من التطبيق</span><b>بانتظار التحديد</b></div>
-    <p class="note" style="margin-top:8px">آخر فحص: الليلة 22:43 — سعود، مسؤول تيك توك.</p>
+    </div>
+    <p class="note" style="margin-top:8px" id="tt-note">آخر فحص: الليلة 22:43 — سعود، مسؤول تيك توك.</p>
   </div>
   <div class="card">
     <h2>𝕏 منصة X <span class="sub">@saudwashaqran</span></h2>
+    <div id="x-rows">
     <div class="row"><span>المتابعون</span><b>1</b></div>
     <div class="row"><span>منشور الرياض</span><b>24 مشاهدة</b></div>
     <div class="row"><span>منشور مكة المكرمة</span><b>16 مشاهدة</b></div>
     <div class="row"><span>منشور المدينة المنورة</span><b>6 مشاهدات</b></div>
     <div class="row"><span>التالي: العلا</span><b>الأحد 13:00</b></div>
-    <p class="note" style="margin-top:8px">آخر فحص: الليلة 22:19 — فيصل، مراقب القناة.</p>
+    </div>
+    <p class="note" style="margin-top:8px" id="x-note">آخر فحص: الليلة 22:19 — فيصل، مراقب القناة.</p>
   </div>
   <div class="card">
     <h2>🧪 مختبر شقران — أدوات إنتاج الفيديو</h2>
@@ -317,6 +321,33 @@ function render(d){
     var badge = document.getElementById("notif-badge");
     if (unread > 0){ badge.style.display = "inline-block"; badge.textContent = unread + " جديد"; }
     else { badge.style.display = "none"; }
+  }
+
+  function whenLine(t){ return String(t||"").replace("T"," ").slice(5,16); }
+  if (d.tiktok){
+    var tt = d.tiktok, rows = "";
+    rows += '<div class="row"><span>حالة الحساب</span><span class="badge b-green">' + (tt.status || "سليم — لا قيود") + '</span></div>';
+    rows += '<div class="row"><span>المتابعون / إجمالي الإعجاب</span><b>' + fmt(tt.followers||0) + ' / ' + fmt(tt.total_likes||0) + '</b></div>';
+    (tt.videos||[]).forEach(function(v){
+      var s = fmt(v.views||0) + ' مشاهدات';
+      if (v.shares) s += ' · ' + fmt(v.shares) + ' مشاركات';
+      if (v.likes) s += ' · ' + fmt(v.likes) + ' إعجاب';
+      rows += '<div class="row"><span>' + v.city + '</span><b>' + s + '</b></div>';
+    });
+    if (tt.warmup) rows += '<div class="row"><span>خطة الإحماء</span><span class="badge b-gold">' + tt.warmup + '</span></div>';
+    if (tt.test) rows += '<div class="row"><span>اختبار النشر الأول من التطبيق</span><b>' + tt.test + '</b></div>';
+    document.getElementById("tt-rows").innerHTML = rows;
+    document.getElementById("tt-note").textContent = "آخر فحص: " + whenLine(tt.checked_at) + " — " + (tt.by || "سعود، مسؤول تيك توك");
+  }
+  if (d.x){
+    var xr = "";
+    xr += '<div class="row"><span>المتابعون</span><b>' + fmt(d.x.followers||0) + '</b></div>';
+    (d.x.posts||[]).forEach(function(p){
+      xr += '<div class="row"><span>منشور ' + p.city + '</span><b>' + fmt(p.views||0) + ' مشاهدة</b></div>';
+    });
+    if (d.x.next) xr += '<div class="row"><span>التالي: ' + d.x.next.split(" — ")[0] + '</span><b>' + (d.x.next.split(" — ")[1] || "") + '</b></div>';
+    document.getElementById("x-rows").innerHTML = xr;
+    document.getElementById("x-note").textContent = "آخر فحص: " + whenLine(d.x.checked_at) + " — " + (d.x.by || "فيصل، مراقب القناة");
   }
 
 }
