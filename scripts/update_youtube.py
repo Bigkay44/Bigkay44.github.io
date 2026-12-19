@@ -31,7 +31,7 @@ def main():
     with open(DATA, encoding="utf-8") as f:
         data = json.load(f)
 
-    ch = get("channels", {"part": "statistics", "id": CHANNEL_ID})
+    ch = get("channels", {"part": "statistics,contentDetails", "id": CHANNEL_ID})
     items = ch.get("items", [])
     if not items:
         print("Channel not found", file=sys.stderr)
@@ -39,7 +39,34 @@ def main():
     stats = items[0]["statistics"]
     yt = data.setdefault("youtube", {})
     yt["subscribers"] = int(stats.get("subscriberCount", yt.get("subscribers", 0)))
-    yt["total_views"] = int(stats.get("viewCount", yt.get("total_views", 0)))
+
+    # Total views: the channel-level viewCount lags Studio badly, so sum the
+    # view counts of every public video in the uploads playlist instead.
+    uploads = items[0].get("contentDetails", {}).get("relatedPlaylists", {}).get("uploads")
+    if uploads:
+        all_ids = []
+        token = None
+        while True:
+            params = {"part": "contentDetails", "playlistId": uploads, "maxResults": 50}
+            if token:
+                params["pageToken"] = token
+            pl = get("playlistItems", params)
+            for it in pl.get("items", []):
+                vid = it.get("contentDetails", {}).get("videoId")
+                if vid:
+                    all_ids.append(vid)
+            token = pl.get("nextPageToken")
+            if not token:
+                break
+        total = 0
+        for i in range(0, len(all_ids), 50):
+            chunk = all_ids[i:i + 50]
+            vids = get("videos", {"part": "statistics", "id": ",".join(chunk), "maxResults": 50})
+            for v in vids.get("items", []):
+                total += int(v.get("statistics", {}).get("viewCount", 0))
+        yt["total_views"] = total
+    else:
+        yt["total_views"] = int(stats.get("viewCount", yt.get("total_views", 0)))
 
     episodes = yt.get("episodes", [])
     ids = [e["id"] for e in episodes if e.get("id")]
