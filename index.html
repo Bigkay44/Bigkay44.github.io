@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>سعود وشقران</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: "Segoe UI", Tahoma, Arial, sans-serif; background: #0f172a; color: #f1f5f9; padding-bottom: 76px; }
+  header { padding: 18px 16px 8px; text-align: center; }
+  header h1 { font-size: 24px; color: #fbbf24; }
+  header p { color: #94a3b8; font-size: 13px; margin-top: 4px; }
+  main { padding: 8px 14px 20px; max-width: 640px; margin: 0 auto; }
+  section.tab { display: none; }
+  section.tab.active { display: block; }
+  .card { background: #1e293b; border: 1px solid #334155; border-radius: 14px; padding: 14px; margin-bottom: 12px; }
+  .card h2 { font-size: 17px; color: #fbbf24; margin-bottom: 10px; }
+  .big { display: flex; gap: 12px; }
+  .big .stat { flex: 1; background: #0b1220; border-radius: 12px; padding: 12px; text-align: center; }
+  .big .num { font-size: 26px; font-weight: bold; color: #fff; }
+  .big .lbl { font-size: 12px; color: #94a3b8; margin-top: 2px; }
+  .bar { height: 8px; background: #0b1220; border-radius: 99px; overflow: hidden; margin-top: 10px; }
+  .bar i { display: block; height: 100%; background: #f59e0b; }
+  table { width: 100%; border-collapse: collapse; font-size: 14px; }
+  th, td { padding: 7px 4px; border-bottom: 1px solid #334155; text-align: right; }
+  th { color: #94a3b8; font-weight: normal; font-size: 12px; }
+  td.n, th.n { text-align: left; font-variant-numeric: tabular-nums; }
+  .row { display: flex; justify-content: space-between; padding: 7px 0; border-bottom: 1px solid #334155; font-size: 14px; }
+  .row:last-child { border-bottom: none; }
+  .row span:last-child { color: #fbbf24; }
+  .chips { display: flex; flex-wrap: wrap; gap: 8px; }
+  .chip { background: #0b1220; border: 1px solid #334155; border-radius: 99px; padding: 6px 12px; font-size: 13px; }
+  .chip.ok { border-color: #b45309; color: #fcd34d; }
+  .upd { text-align: center; color: #94a3b8; font-size: 12px; margin-top: 6px; }
+  nav { position: fixed; bottom: 0; right: 0; left: 0; background: #111c33; border-top: 1px solid #334155; display: flex; overflow-x: auto; }
+  nav button { flex: 1 0 auto; min-width: 86px; background: none; border: none; color: #94a3b8; font-size: 12.5px; padding: 12px 4px; cursor: pointer; font-family: inherit; }
+  nav button.active { color: #fbbf24; border-top: 2px solid #f59e0b; }
+</style>
+</head>
+<body>
+<header>
+  <h1>سعود وشقران 🦅</h1>
+  <p>لوحة متابعة القناة — تحديث حي من GitHub</p>
+</header>
+<main>
+  <section class="tab active" id="tab-ayn">
+    <div class="card">
+      <h2>👁️ عين شقران — القناة الآن</h2>
+      <div class="big">
+        <div class="stat"><div class="num" id="subs">—</div><div class="lbl">مشترك (الهدف <span id="subs-goal">—</span>)</div></div>
+        <div class="stat"><div class="num" id="views">—</div><div class="lbl">مشاهدة (الهدف <span id="views-goal">—</span>)</div></div>
+      </div>
+      <div class="bar"><i id="subs-bar" style="width:0%"></i></div>
+      <p class="upd" id="updated">آخر تحديث: —</p>
+    </div>
+    <div class="card">
+      <h2>حلقات يوتيوب</h2>
+      <table>
+        <thead><tr><th>الحلقة</th><th class="n">مشاهدات</th><th class="n">لايكات</th><th class="n">تعليقات</th></tr></thead>
+        <tbody id="episodes"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="tab" id="tab-bisat">
+    <div class="card"><h2>🎬 بساط سعود — مجدولة للنشر</h2><div id="scheduled"></div></div>
+    <div class="card"><h2>قيد التحضير</h2><div id="upcoming"></div></div>
+  </section>
+
+  <section class="tab" id="tab-jawaz">
+    <div class="card"><h2>🛂 جواز شقران — ترتيب المناطق</h2><div class="chips" id="regions"></div></div>
+    <div class="card"><h2>الأختام المعتمدة</h2><div class="chips" id="stamps"></div></div>
+  </section>
+
+  <section class="tab" id="tab-basma">
+    <div class="card"><h2>🖐️ بصمة — الأغلفة المعتمدة</h2><div class="chips" id="covers"></div></div>
+    <div class="card"><h2>الهوية</h2><p style="font-size:14px;color:#cbd5e1">الشخصيات والأصوات المعتمدة من حائل — لا تتغير أبداً. الختم الذهبي الفخم لكل مدينة في نهاية حلقتها.</p></div>
+  </section>
+
+  <section class="tab" id="tab-dafa">
+    <div class="card"><h2>🚀 دفعة — مواعيد النشر</h2>
+      <div class="row"><span>يوتيوب</span><span id="slot-yt">—</span></div>
+      <div class="row"><span>X (تويتر)</span><span id="slot-x">—</span></div>
+      <div class="row"><span>الجمعة على X</span><span id="slot-fri">—</span></div>
+    </div>
+  </section>
+
+  <section class="tab" id="tab-mukhtabar">
+    <div class="card"><h2>🧪 مختبر شقران — أدوات الفيديو</h2>
+      <div class="big"><div class="stat"><div class="num" id="flow">—</div><div class="lbl">رصيد Google Flow</div></div></div>
+      <p style="font-size:13px;color:#94a3b8;margin-top:10px">Veo 3.1 عبر Flow هو خط الإنتاج الحالي. البدائل قيد البحث عند عمر (fal.ai وغيره).</p>
+    </div>
+  </section>
+
+  <section class="tab" id="tab-radar">
+    <div class="card"><h2>📡 رادار شقران — تيك توك</h2>
+      <div class="big">
+        <div class="stat"><div class="num" id="tt-followers">—</div><div class="lbl">متابع</div></div>
+        <div class="stat"><div class="num" id="tt-likes">—</div><div class="lbl">لايك إجمالي</div></div>
+      </div>
+      <div id="tt-videos" style="margin-top:8px"></div>
+    </div>
+    <div class="card"><h2>X (تويتر)</h2>
+      <div class="row"><span>المتابعون</span><span id="x-followers">—</span></div>
+      <div id="x-posts"></div>
+    </div>
+  </section>
+</main>
+<nav id="tabs">
+  <button data-t="tab-ayn" class="active">عين شقران</button>
+  <button data-t="tab-bisat">بساط سعود</button>
+  <button data-t="tab-jawaz">جواز شقران</button>
+  <button data-t="tab-basma">بصمة</button>
+  <button data-t="tab-dafa">دفعة</button>
+  <button data-t="tab-mukhtabar">مختبر شقران</button>
+  <button data-t="tab-radar">رادار شقران</button>
+</nav>
+<script>
+var FALLBACK = {"updated_at":"2026-12-19T19:59:00+03:00","source":"لقطة الفريق 2026-12-19 19:59","youtube":{"subscribers":78,"goal_subscribers":1000,"total_views":15558,"goal_views":25000,"episodes":[{"city":"مكة","views":7120,"likes":159,"comments":8},{"city":"الرياض","views":4277,"likes":74,"comments":8},{"city":"المدينة","views":2756,"likes":106,"comments":2},{"city":"أبها","views":997,"likes":29,"comments":5},{"city":"خميس مشيط","views":108,"likes":0,"comments":0},{"city":"حائل","views":95,"likes":7,"comments":3},{"city":"العلا","views":79,"likes":6,"comments":0},{"city":"الطائف","views":74,"likes":7,"comments":0},{"city":"جدة","views":52,"likes":5,"comments":1}]},"scheduled":[{"city":"رجال ألمع","when":"الأحد 12:45"},{"city":"النماص","when":"الأحد 19:45"}],"upcoming":[{"city":"تنومة","when":"الاثنين 12:45"},{"city":"محايل عسير","when":"الاثنين 19:45"},{"city":"الباحة","when":"الثلاثاء"}],"x":{"followers":1,"posts":[{"city":"الرياض","views":22},{"city":"مكة","views":13}]},"tiktok":{"followers":2,"total_likes":2,"videos":[{"city":"الرياض","views":6},{"city":"مكة","views":3},{"city":"المدينة","views":1},{"city":"العلا","views":2}]},"flow_credits":600,"publish_slots":{"youtube":["12:45","19:45"],"x":["13:00","21:15"],"friday":["16:30","21:30"]},"regions":["عسير","الباحة","الشرقية","الشمالية","الغربية","الخليج"],"stamps":["أبها","خميس مشيط","رجال ألمع","النماص","تنومة","محايل عسير","الخبر","الباحة"],"covers_approved":["تنومة","محايل عسير","الباحة"]};
+
+function fmt(n){ return Number(n).toLocaleString("en-US"); }
+function rows(el, items, key){
+  document.getElementById(el).innerHTML = items.map(function(i){
+    return '<div class="row"><span>'+i.city+'</span><span>'+i[key]+'</span></div>';
+  }).join("");
+}
+function chips(el, items, cls){
+  document.getElementById(el).innerHTML = items.map(function(s){
+    return '<span class="chip '+(cls||"")+'">'+s+'</span>';
+  }).join("");
+}
+function render(d){
+  var yt = d.youtube;
+  document.getElementById("subs").textContent = fmt(yt.subscribers);
+  document.getElementById("subs-goal").textContent = fmt(yt.goal_subscribers);
+  document.getElementById("views").textContent = fmt(yt.total_views);
+  document.getElementById("views-goal").textContent = fmt(yt.goal_views);
+  document.getElementById("subs-bar").style.width = Math.min(100, yt.subscribers/yt.goal_subscribers*100) + "%";
+  document.getElementById("updated").textContent = "آخر تحديث: " + String(d.updated_at).replace("T"," ").slice(0,16) + " — " + d.source;
+  document.getElementById("episodes").innerHTML = yt.episodes.map(function(e){
+    return "<tr><td>"+e.city+'</td><td class="n">'+fmt(e.views)+'</td><td class="n">'+fmt(e.likes)+'</td><td class="n">'+fmt(e.comments)+"</td></tr>";
+  }).join("");
+  rows("scheduled", d.scheduled, "when");
+  rows("upcoming", d.upcoming, "when");
+  chips("regions", d.regions);
+  chips("stamps", d.stamps, "ok");
+  chips("covers", d.covers_approved, "ok");
+  document.getElementById("slot-yt").textContent = d.publish_slots.youtube.join(" و ");
+  document.getElementById("slot-x").textContent = d.publish_slots.x.join(" و ");
+  document.getElementById("slot-fri").textContent = d.publish_slots.friday.join(" و ");
+  document.getElementById("flow").textContent = fmt(d.flow_credits);
+  document.getElementById("tt-followers").textContent = fmt(d.tiktok.followers);
+  document.getElementById("tt-likes").textContent = fmt(d.tiktok.total_likes);
+  rows("tt-videos", d.tiktok.videos, "views");
+  document.getElementById("x-followers").textContent = fmt(d.x.followers);
+  rows("x-posts", d.x.posts, "views");
+}
+render(FALLBACK);
+fetch("data.json", {cache: "no-store"}).then(function(r){ return r.json(); }).then(render).catch(function(){});
+
+document.getElementById("tabs").addEventListener("click", function(ev){
+  var b = ev.target.closest("button"); if(!b) return;
+  document.querySelectorAll("nav button").forEach(function(x){ x.classList.remove("active"); });
+  document.querySelectorAll("section.tab").forEach(function(x){ x.classList.remove("active"); });
+  b.classList.add("active");
+  document.getElementById(b.dataset.t).classList.add("active");
+  window.scrollTo(0,0);
+});
+</script>
+</body>
+</html>
