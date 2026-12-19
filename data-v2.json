@@ -1,0 +1,92 @@
+{
+ "updated_at": "2026-12-19T22:23:00+03:00",
+ "source": "فحص فيصل — ستوديو يوتيوب",
+ "youtube": {
+  "subscribers": 79,
+  "goal_subscribers": 1000,
+  "total_views": 17449,
+  "goal_views": 25000,
+  "total_likes": 414,
+  "total_comments": 27,
+  "growth_today": 817,
+  "episodes": [
+   {
+    "city": "مكة المكرمة",
+    "id": "Ixwk2FL60kw",
+    "views": 8282,
+    "likes": 168,
+    "comments": 8
+   },
+   {
+    "city": "الرياض",
+    "id": "SGbl689wejg",
+    "views": 4493,
+    "likes": 78,
+    "comments": 8
+   },
+   {
+    "city": "المدينة المنورة",
+    "id": "n92ZyajLqEI",
+    "views": 2842,
+    "likes": 109,
+    "comments": 2
+   },
+   {
+    "city": "أبها",
+    "id": "hc1BZurOECQ",
+    "views": 1054,
+    "likes": 28,
+    "comments": 5
+   },
+   {
+    "city": "خميس مشيط",
+    "id": "cO6x-VGAn9Q",
+    "views": 469,
+    "likes": 6,
+    "comments": 0
+   },
+   {
+    "city": "حائل",
+    "id": "VqyP_tjvxF0",
+    "views": 98,
+    "likes": 7,
+    "comments": 3
+   },
+   {
+    "city": "العلا",
+    "id": "Xv6UJe9nz4I",
+    "views": 79,
+    "likes": 6,
+    "comments": 0
+   },
+   {
+    "city": "الطائف",
+    "id": "L4RAkPaUS3U",
+    "views": 76,
+    "likes": 7,
+    "comments": 0
+   },
+   {
+    "city": "جدة",
+    "id": "yD0O3DseEns",
+    "views": 56,
+    "likes": 5,
+    "comments": 1
+   },
+   {
+    "city": "رجال ألمع",
+    "id": "By5CDHDFRE4",
+    "views": 0,
+    "likes": 0,
+    "comments": 0
+   },
+   {
+    "city": "النماص",
+    "id": "6ZE4VpM1goE",
+    "views": 0,
+    "likes": 0,
+    "comments": 0
+   }
+  ]
+ }
+}
