@@ -144,8 +144,8 @@
    }
   ],
   "next": {
-   "title": "النماص",
-   "when": "اليوم الأحد 19:45"
+   "title": "تنومة",
+   "when": "الاثنين 12:45"
   }
  },
  "events_baseline": true,
@@ -1801,9 +1801,9 @@
   }
  ],
  "flow": {
-  "balance": 0,
-  "per_episode": 90,
-  "updated_at": "2026-12-20T17:45:00+03:00"
+  "balance": 10000,
+  "per_episode": 45,
+  "updated_at": "2026-12-21T00:47:00+03:00"
  },
  "flow_alert_at": "2026-12-20T18:03:13+03:00",
  "studio": {
