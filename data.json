@@ -1,10 +1,10 @@
 {
- "updated_at": "2026-12-20T05:01:15+03:00",
+ "updated_at": "2026-12-20T05:14:58+03:00",
  "source": "GitHub Actions — YouTube API",
  "youtube": {
   "subscribers": 80,
   "goal_subscribers": 1000,
-  "total_views": 18580,
+  "total_views": 18531,
   "goal_views": 25000,
   "total_likes": 422,
   "total_comments": 28,
@@ -13,49 +13,49 @@
    {
     "city": "مكة المكرمة",
     "id": "Ixwk2FL60kw",
-    "views": 8891,
+    "views": 8882,
     "likes": 170,
     "comments": 9,
     "views_mark": 8829,
     "published_at": "2026-12-18T08:42:02Z",
-    "growth_24h": 609,
-    "vph": 215.2,
+    "growth_24h": 600,
+    "vph": 213.8,
     "outlier": 4.31
    },
    {
     "city": "الرياض",
     "id": "SGbl689wejg",
-    "views": 4601,
+    "views": 4595,
     "likes": 80,
     "comments": 8,
     "views_mark": 4601,
     "published_at": "2026-12-18T08:15:25Z",
-    "growth_24h": 108,
-    "vph": 110.2,
+    "growth_24h": 102,
+    "vph": 109.4,
     "outlier": 2.23
    },
    {
     "city": "المدينة المنورة",
     "id": "n92ZyajLqEI",
-    "views": 2931,
+    "views": 2928,
     "likes": 109,
     "comments": 2,
     "views_mark": 2842,
     "published_at": "2026-12-18T08:56:49Z",
-    "growth_24h": 89,
-    "vph": 71.4,
+    "growth_24h": 86,
+    "vph": 70.9,
     "outlier": 1.42
    },
    {
     "city": "أبها",
     "id": "hc1BZurOECQ",
-    "views": 1097,
+    "views": 1096,
     "likes": 30,
     "comments": 5,
     "views_mark": 1054,
     "published_at": "2026-12-19T09:45:17Z",
-    "growth_24h": 43,
-    "vph": 67.4,
+    "growth_24h": 42,
+    "vph": 66.4,
     "outlier": 0.53
    },
    {
@@ -67,7 +67,7 @@
     "views_mark": 703,
     "published_at": "2026-12-19T16:45:38Z",
     "growth_24h": 234,
-    "vph": 75.9,
+    "vph": 74.1,
     "outlier": 0.34
    },
    {
@@ -450,6 +450,24 @@
     "SGbl689wejg": 4601,
     "n92ZyajLqEI": 2931,
     "hc1BZurOECQ": 1097,
+    "cO6x-VGAn9Q": 703,
+    "VqyP_tjvxF0": 101,
+    "Xv6UJe9nz4I": 85,
+    "L4RAkPaUS3U": 80,
+    "yD0O3DseEns": 61,
+    "By5CDHDFRE4": 0,
+    "6ZE4VpM1goE": 0
+   }
+  },
+  {
+   "t": "2026-12-20T05:14:58+03:00",
+   "subs": 80,
+   "views": 18531,
+   "eps": {
+    "Ixwk2FL60kw": 8882,
+    "SGbl689wejg": 4595,
+    "n92ZyajLqEI": 2928,
+    "hc1BZurOECQ": 1096,
     "cO6x-VGAn9Q": 703,
     "VqyP_tjvxF0": 101,
     "Xv6UJe9nz4I": 85,
