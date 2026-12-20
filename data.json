@@ -1,12 +1,12 @@
 {
- "updated_at": "2026-12-20T11:59:44+03:00",
+ "updated_at": "2026-12-20T12:28:59+03:00",
  "source": "GitHub Actions — YouTube API",
  "youtube": {
   "subscribers": 80,
   "goal_subscribers": 1000,
-  "total_views": 18858,
+  "total_views": 18924,
   "goal_views": 25000,
-  "total_likes": 437,
+  "total_likes": 438,
   "total_comments": 28,
   "growth_today": 817,
   "episodes": [
@@ -19,20 +19,20 @@
     "views_mark": 8829,
     "published_at": "2026-12-18T08:42:02Z",
     "growth_24h": 641,
-    "vph": 184.8,
-    "outlier": 4.26
+    "vph": 182.9,
+    "outlier": 4.24
    },
    {
     "city": "الرياض",
     "id": "SGbl689wejg",
-    "views": 4817,
-    "likes": 93,
+    "views": 4883,
+    "likes": 94,
     "comments": 8,
     "views_mark": 4817,
     "published_at": "2026-12-18T08:15:25Z",
-    "growth_24h": 324,
-    "vph": 98.8,
-    "outlier": 2.3
+    "growth_24h": 390,
+    "vph": 99.2,
+    "outlier": 2.32
    },
    {
     "city": "المدينة المنورة",
@@ -43,8 +43,8 @@
     "views_mark": 2958,
     "published_at": "2026-12-18T08:56:49Z",
     "growth_24h": 125,
-    "vph": 61.7,
-    "outlier": 1.42
+    "vph": 61.1,
+    "outlier": 1.41
    },
    {
     "city": "أبها",
@@ -55,7 +55,7 @@
     "views_mark": 1054,
     "published_at": "2026-12-19T09:45:17Z",
     "growth_24h": 55,
-    "vph": 47.7,
+    "vph": 46.7,
     "outlier": 0.53
    },
    {
@@ -67,8 +67,8 @@
     "views_mark": 703,
     "published_at": "2026-12-19T16:45:38Z",
     "growth_24h": 234,
-    "vph": 43.3,
-    "outlier": 0.34
+    "vph": 42.0,
+    "outlier": 0.33
    },
    {
     "city": "حائل",
@@ -115,7 +115,7 @@
     "views_mark": 56,
     "published_at": "2026-12-18T16:45:11Z",
     "growth_24h": 7,
-    "vph": 1.6,
+    "vph": 1.5,
     "outlier": 0.03
    },
    {
@@ -146,6 +146,14 @@
  },
  "events_baseline": true,
  "events": [
+  {
+   "t": "2026-12-20T12:28:59+03:00",
+   "kind": "like",
+   "cat": "win",
+   "text": "❤️ إعجاب جديد على حلقة <b>الرياض</b>.",
+   "video_id": "SGbl689wejg",
+   "url": "https://www.youtube.com/watch?v=SGbl689wejg"
+  },
   {
    "t": "2026-12-20T11:58:24+03:00",
    "kind": "views",
@@ -990,6 +998,24 @@
    "eps": {
     "Ixwk2FL60kw": 8923,
     "SGbl689wejg": 4817,
+    "n92ZyajLqEI": 2967,
+    "hc1BZurOECQ": 1109,
+    "cO6x-VGAn9Q": 703,
+    "VqyP_tjvxF0": 103,
+    "Xv6UJe9nz4I": 86,
+    "L4RAkPaUS3U": 87,
+    "yD0O3DseEns": 63,
+    "By5CDHDFRE4": 0,
+    "6ZE4VpM1goE": 0
+   }
+  },
+  {
+   "t": "2026-12-20T12:28:59+03:00",
+   "subs": 80,
+   "views": 18924,
+   "eps": {
+    "Ixwk2FL60kw": 8923,
+    "SGbl689wejg": 4883,
     "n92ZyajLqEI": 2967,
     "hc1BZurOECQ": 1109,
     "cO6x-VGAn9Q": 703,
