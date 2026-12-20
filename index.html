@@ -28,6 +28,12 @@ section.tab.active{display:block}
 .hero{background:linear-gradient(135deg,#fdf8ec,#fbeecd);border:1px solid #ecd9ac}
 .hero .city{font-size:21px;font-weight:700;color:var(--bronze-d)}
 .hero .meta{color:var(--muted);font-size:13px;margin-top:2px}
+.next-stack{margin-top:4px}
+.next-row{display:flex;align-items:center;gap:10px;padding:11px 2px;border-top:1px solid var(--line)}
+.next-row:first-child{border-top:none;padding-top:4px}
+.next-plat{font-weight:700;color:var(--bronze-d);min-width:92px;font-size:14px}
+.next-what{flex:1;color:var(--ink);font-size:14.5px}
+.next-when{color:var(--muted);font-size:12.5px;white-space:nowrap}
 .count{font-size:19px;font-weight:700;color:var(--gold);margin-top:8px;font-variant-numeric:tabular-nums}
 .stats{display:flex;gap:10px}
 .stat{flex:1;background:#fffdf7;border:1px solid var(--line);border-radius:12px;padding:11px 6px;text-align:center}
@@ -115,10 +121,11 @@ td small, th small{display:block;color:var(--muted);font-size:10.5px;font-weight
   </div>
   <div class="card hero">
     <h2>🚀 النشر التالي</h2>
-    <div class="city">رجال ألمع — يوتيوب</div>
-    <div class="meta">الأحد 20 ديسمبر، 12:45 ظهراً بتوقيت السعودية</div>
-    <div class="count" id="countdown">—</div>
-    <div class="note" style="margin-top:8px">اكتمال اليوم: يوتيوب 2 من 2 ✓ · X ‏2 من 2 ✓</div>
+    <div class="next-stack">
+      <div class="next-row"><span class="next-plat">▶️ يوتيوب</span><span class="next-what" id="next-yt">النماص</span><b class="next-when" id="next-yt-when">اليوم الأحد 19:45</b></div>
+      <div class="next-row"><span class="next-plat">𝕏 إكس</span><span class="next-what" id="next-x">الطائف</span><b class="next-when" id="next-x-when">الأحد 21:15</b></div>
+      <div class="next-row"><span class="next-plat">🎵 تيك توك</span><span class="next-what" id="next-tt">حائل — اختبار من الجوال</span><b class="next-when" id="next-tt-when">الثلاثاء 22 ديسمبر 20:00</b></div>
+    </div>
   </div>
   <div class="card">
     <h2>👁️ عين شقران — القناة الآن</h2>
@@ -541,6 +548,19 @@ function render(d){
     document.getElementById("x-rows").innerHTML = xr;
     document.getElementById("x-note").textContent = "آخر فحص: " + whenLine(d.x.checked_at) + " — " + (d.x.by || "فيصل، مراقب القناة");
   }
+  if (d.youtube && d.youtube.next){
+    document.getElementById("next-yt").textContent = d.youtube.next.title || "—";
+    document.getElementById("next-yt-when").textContent = d.youtube.next.when || "";
+  }
+  if (d.x && d.x.next){
+    var xp = String(d.x.next).split(" — ");
+    document.getElementById("next-x").textContent = xp[0] || "—";
+    document.getElementById("next-x-when").textContent = xp[1] || "";
+  }
+  if (d.tiktok && d.tiktok.next){
+    document.getElementById("next-tt").textContent = d.tiktok.next.title || "—";
+    document.getElementById("next-tt-when").textContent = d.tiktok.next.when || "";
+  }
   renderGrowth(d); renderFlow(d); renderDecision(d); renderCities(d); renderStudio(d);
 }
 render(FALLBACK);
@@ -584,21 +604,10 @@ document.getElementById("notif-card").addEventListener("click", function(){
 fetch("data.json", {cache:"no-store"}).then(function(r){return r.json()}).then(render).catch(function(){});
 setInterval(function(){ fetch("data.json", {cache:"no-store"}).then(function(r){return r.json()}).then(render).catch(function(){}); }, 60000);
 
-/* countdown to next publish: Sun 2026-12-20 12:45 +03 */
-(function(){
-  var target = new Date("2026-12-20T12:45:00+03:00").getTime();
-  function tick(){
-    var diff = target - Date.now(), el = document.getElementById("countdown");
-    if(diff <= 0){ el.textContent = "حان موعد النشر"; return; }
-    var h = Math.floor(diff/3600000), m = Math.floor(diff%3600000/60000), s = Math.floor(diff%60000/1000);
-    el.textContent = "المتبقي: " + h + " ساعة و" + m + " دقيقة و" + s + " ثانية";
-  }
-  tick(); setInterval(tick, 1000);
-})();
 
 /* regions (Sultan) */
 var REGIONS = [
- ["عسير", [["أبها","منشورة","مدينة الضباب — جبل السودة، أعلى قمة في المملكة"],["خميس مشيط","منشورة","مدينة سوق الخميس التاريخي — قرية بن حمسان التراثية"],["رجال ألمع","مجدولة","القرية التراثية المرشحة لليونسكو — بيوتها الحجرية الملونة"],["النماص","مجدولة","مدينة الضباب — قصر المقر التراثي"],["تنومة","قادمة","مدينة الشلالات والعرعر — شلال الدهناء"],["محايل عسير","قادمة","مشتى عسير الدافئ — الحنيذ المحايلي الأصلي"]]],
+ ["عسير", [["أبها","منشورة","مدينة الضباب — جبل السودة، أعلى قمة في المملكة"],["خميس مشيط","منشورة","مدينة سوق الخميس التاريخي — قرية بن حمسان التراثية"],["رجال ألمع","منشورة","القرية التراثية المرشحة لليونسكو — بيوتها الحجرية الملونة"],["النماص","مجدولة","مدينة الضباب — قصر المقر التراثي"],["تنومة","قادمة","مدينة الشلالات والعرعر — شلال الدهناء"],["محايل عسير","قادمة","مشتى عسير الدافئ — الحنيذ المحايلي الأصلي"]]],
  ["الباحة", [["الباحة","قادمة","حديقة الحجاز — غابة رغدان وقرية ذي عين الرخامية"]]],
  ["المنطقة الشرقية", [["الخبر","قادمة","واجهة الخليج — جسر الملك فهد وكورنيش الخبر"],["الظهران","قادمة","مدينة النفط الأولى — بئر الخير ومركز إثراء"],["الدمام","قادمة","عاصمة المنطقة الشرقية — جزيرة المرجان والكورنيش"],["الجبيل","قادمة","مدينة الصناعة الحديثة — كورنيش الفناتير"],["الأحساء","قادمة","أكبر واحة نخيل في العالم، مسجلة في اليونسكو — جبل القارة"],["القطيف","قادمة","الواحة الساحلية التاريخية — قلعة جزيرة تاروت"]]],
  ["الشمالية", [["حائل","منشورة","مدينة حاتم الطائي — جبلا أجا وسلمى"],["تبوك","قادمة","بوابة الشمال ومدينة الورد — قلعة تبوك التاريخية"],["سكاكا","قادمة","عاصمة منطقة الجوف — قصر زعبل"],["عرعر","قادمة","عاصمة الحدود الشمالية — وادي عرعر"]]],
