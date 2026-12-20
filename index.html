@@ -19,6 +19,9 @@ header{padding:20px 16px 4px;text-align:center}
 header .falcon{font-size:30px}
 header h1{font-size:23px;color:var(--bronze-d);font-weight:700}
 header p{color:var(--muted);font-size:12.5px;margin-top:3px}
+.refresh-btn{margin-top:10px;background:var(--bronze-d,#8a6d2f);color:#fff;border:none;border-radius:999px;padding:8px 22px;font-size:14px;font-weight:700;cursor:pointer;font-family:inherit;box-shadow:0 2px 6px rgba(0,0,0,.18)}
+.refresh-btn:active{transform:scale(.96)}
+.refresh-btn:disabled{opacity:.65}
 main{padding:10px 14px 20px;max-width:660px;margin:0 auto}
 section.tab{display:none}
 section.tab.active{display:block}
@@ -110,6 +113,7 @@ td small, th small{display:block;color:var(--muted);font-size:10.5px;font-weight
   <div class="falcon">🦅</div>
   <h1>سعود وشقران</h1>
   <p>لوحة متابعة القناة الرسمية — @saudwashaqran</p>
+  <button class="refresh-btn" id="refresh-btn" onclick="refreshApp()">🔄 تحديث</button>
 </header>
 <main>
 
@@ -603,6 +607,20 @@ document.getElementById("notif-card").addEventListener("click", function(){
 
 fetch("data.json", {cache:"no-store"}).then(function(r){return r.json()}).then(render).catch(function(){});
 setInterval(function(){ fetch("data.json", {cache:"no-store"}).then(function(r){return r.json()}).then(render).catch(function(){}); }, 60000);
+
+function refreshApp(){
+  var btn = document.getElementById("refresh-btn");
+  if (btn) { btn.disabled = true; btn.textContent = "⏳ جارٍ التحديث…"; }
+  fetch("data.json?t=" + Date.now(), {cache:"no-store"})
+    .then(function(r){ return r.json(); })
+    .then(function(d){
+      render(d);
+      if (btn) { btn.textContent = "✅ تم التحديث"; setTimeout(function(){ btn.disabled = false; btn.textContent = "🔄 تحديث"; }, 2000); }
+    })
+    .catch(function(){
+      if (btn) { btn.textContent = "⚠️ تعذر التحديث — حاول مجددًا"; setTimeout(function(){ btn.disabled = false; btn.textContent = "🔄 تحديث"; }, 2500); }
+    });
+}
 
 
 /* regions (Sultan) */
