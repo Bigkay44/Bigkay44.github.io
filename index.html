@@ -141,7 +141,7 @@ td small, th small{display:block;color:var(--muted);font-size:10.5px;font-weight
     </div>
     <div class="bar"><i id="h-bar" style="width:0%"></i></div>
     <div class="src" id="h-src">—</div>
-    <div class="row" style="margin-top:6px"><span>🎬 حلقات Flow المتبقية</span><b id="flow-home">—</b></div>
+    <div class="row" style="margin-top:6px"><span>🎬 نقاط Flow المتبقية</span><b id="flow-home">—</b></div>
   </div>
   <div class="card">
     <h2>📈 نمو القناة <span class="sub">مشتركون ومشاهدات</span></h2>
@@ -402,17 +402,16 @@ function flowRemaining(d){
 function renderFlow(d){
   var rem = flowRemaining(d), el = document.getElementById("flow-home");
   if (el){
-    if (rem === null) el.textContent = "—";
-    else { el.textContent = rem + " حلقة"; el.style.color = rem <= 3 ? "var(--red)" : ""; }
+    if (!d.flow || d.flow.balance == null) el.textContent = "—";
+    else { el.textContent = fmt(d.flow.balance) + " نقطة"; el.style.color = (rem !== null && rem <= 3) ? "var(--red)" : ""; }
   }
   var fr = document.getElementById("flow-rows");
   if (fr && sqUnlocked() && d.flow){
     var f = d.flow;
     fr.innerHTML = '<div class="row"><span>رصيد Flow</span><b>' + fmt(f.balance) + ' نقطة</b></div>' +
       '<div class="row"><span>استهلاك الحلقة الواحدة (تقريبي)</span><b>' + fmt(f.per_episode) + ' نقطة</b></div>' +
-      '<div class="row"><span>حلقات متبقية بالرصيد</span><b style="color:' + (rem <= 3 ? "var(--red)" : "var(--green)") + '">' + rem + ' حلقة</b></div>' +
       '<div class="row"><span>آخر تحديث للرصيد</span><b>' + String(f.updated_at || "").replace("T", " ").slice(0, 16) + '</b></div>' +
-      (rem <= 3 ? '<div class="warn" style="margin-top:8px">⚠️ الرصيد يكفي ' + rem + ' حلقات فقط — يلزم قرار شحن أو خط احتياطي قبل نفاده.</div>' : "");
+      (rem <= 3 ? '<div class="warn" style="margin-top:8px">⚠️ الرصيد باقي فيه ' + fmt(f.balance) + ' نقطة فقط — يلزم قرار شحن أو خط احتياطي قبل نفاده.</div>' : "");
   }
 }
 function renderDecision(d){
@@ -435,7 +434,7 @@ function renderDecision(d){
   }
   var rem = flowRemaining(d);
   if (rem !== null && rem <= 3){
-    el.innerHTML = "⚠️ <b>تنبيه Flow:</b> الرصيد يكفي " + rem + " حلقات فقط — قرار الشحن أو الخط الاحتياطي قبل بدء السلسلة التالية.";
+    el.innerHTML = "⚠️ <b>تنبيه Flow:</b> الرصيد باقي فيه " + fmt((d.flow && d.flow.balance) || 0) + " نقطة فقط — قرار الشحن أو الخط الاحتياطي قبل بدء السلسلة التالية.";
     return;
   }
   el.innerHTML = "✅ <b>استمر على الخطة</b> — النشر التالي في موعده بالأسفل، ولا شيء يحتاج قرارًا الآن.";
