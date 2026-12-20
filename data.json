@@ -1,26 +1,26 @@
 {
- "updated_at": "2026-12-20T22:27:16+03:00",
+ "updated_at": "2026-12-20T22:27:58+03:00",
  "source": "GitHub Actions — YouTube API",
  "youtube": {
   "subscribers": 95,
   "goal_subscribers": 1000,
-  "total_views": 24348,
+  "total_views": 24410,
   "goal_views": 25000,
-  "total_likes": 540,
+  "total_likes": 541,
   "total_comments": 30,
   "growth_today": 817,
   "episodes": [
    {
     "city": "مكة المكرمة",
     "id": "Ixwk2FL60kw",
-    "views": 8952,
+    "views": 8946,
     "likes": 173,
     "comments": 9,
     "views_mark": 8948,
     "published_at": "2026-12-18T08:42:02Z",
-    "growth_24h": 670,
-    "vph": 152.4,
-    "outlier": 4.04
+    "growth_24h": 664,
+    "vph": 152.2,
+    "outlier": 4.03
    },
    {
     "city": "الرياض",
@@ -31,7 +31,7 @@
     "views_mark": 6479,
     "published_at": "2026-12-18T08:15:25Z",
     "growth_24h": 2022,
-    "vph": 110.1,
+    "vph": 110.0,
     "outlier": 2.94
    },
    {
@@ -49,60 +49,60 @@
    {
     "city": "أبها",
     "id": "hc1BZurOECQ",
-    "views": 1121,
+    "views": 1125,
     "likes": 30,
     "comments": 5,
     "views_mark": 1054,
     "published_at": "2026-12-19T09:45:17Z",
-    "growth_24h": 67,
-    "vph": 33.3,
+    "growth_24h": 71,
+    "vph": 33.4,
     "outlier": 0.51
    },
    {
     "city": "خميس مشيط",
     "id": "cO6x-VGAn9Q",
-    "views": 704,
+    "views": 705,
     "likes": 8,
     "comments": 0,
     "views_mark": 703,
     "published_at": "2026-12-19T16:45:38Z",
-    "growth_24h": 235,
+    "growth_24h": 236,
     "vph": 26.4,
     "outlier": 0.32
    },
    {
     "city": "حائل",
     "id": "VqyP_tjvxF0",
-    "views": 1137,
+    "views": 1146,
     "likes": 34,
     "comments": 4,
     "views_mark": 1096,
     "published_at": "2026-12-18T11:04:51Z",
-    "growth_24h": 1039,
-    "vph": 20.2,
-    "outlier": 0.51
+    "growth_24h": 1048,
+    "vph": 20.3,
+    "outlier": 0.52
    },
    {
     "city": "العلا",
     "id": "Xv6UJe9nz4I",
-    "views": 98,
+    "views": 99,
     "likes": 7,
     "comments": 0,
     "views_mark": 79,
     "published_at": "2026-12-18T09:12:27Z",
-    "growth_24h": 19,
+    "growth_24h": 20,
     "vph": 1.7,
     "outlier": 0.04
    },
    {
     "city": "الطائف",
     "id": "L4RAkPaUS3U",
-    "views": 354,
+    "views": 355,
     "likes": 9,
     "comments": 0,
     "views_mark": 267,
     "published_at": "2026-12-18T09:56:07Z",
-    "growth_24h": 278,
+    "growth_24h": 279,
     "vph": 6.2,
     "outlier": 0.16
    },
@@ -121,25 +121,25 @@
    {
     "city": "رجال ألمع",
     "id": "By5CDHDFRE4",
-    "views": 934,
+    "views": 965,
     "likes": 11,
     "comments": 0,
     "views_mark": 934,
     "published_at": "2026-12-20T09:45:34Z",
-    "growth_24h": 934,
-    "vph": 96.3,
-    "outlier": 0.42
+    "growth_24h": 965,
+    "vph": 99.4,
+    "outlier": 0.44
    },
    {
     "city": "النماص",
     "id": "6ZE4VpM1goE",
-    "views": 1,
-    "likes": 0,
+    "views": 2,
+    "likes": 1,
     "comments": 0,
     "views_mark": 1,
     "published_at": "2026-12-20T16:45:07Z",
-    "growth_24h": 1,
-    "vph": 0.4,
+    "growth_24h": 2,
+    "vph": 0.7,
     "outlier": 0.0
    }
   ],
@@ -150,6 +150,14 @@
  },
  "events_baseline": true,
  "events": [
+  {
+   "t": "2026-12-20T22:27:58+03:00",
+   "kind": "like",
+   "cat": "win",
+   "text": "❤️ إعجاب جديد على حلقة <b>النماص</b>.",
+   "video_id": "6ZE4VpM1goE",
+   "url": "https://www.youtube.com/watch?v=6ZE4VpM1goE"
+  },
   {
    "t": "2026-12-20T22:27:16+03:00",
    "kind": "comment",
@@ -607,14 +615,6 @@
    "kind": "like",
    "cat": "win",
    "text": "❤️ +3 إعجاب جديد على حلقة <b>رجال ألمع</b>.",
-   "video_id": "By5CDHDFRE4",
-   "url": "https://www.youtube.com/watch?v=By5CDHDFRE4"
-  },
-  {
-   "t": "2026-12-20T13:28:44+03:00",
-   "kind": "like",
-   "cat": "win",
-   "text": "❤️ +2 إعجاب جديد على حلقة <b>رجال ألمع</b>.",
    "video_id": "By5CDHDFRE4",
    "url": "https://www.youtube.com/watch?v=By5CDHDFRE4"
   }
@@ -1689,6 +1689,24 @@
     "yD0O3DseEns": 1300,
     "By5CDHDFRE4": 934,
     "6ZE4VpM1goE": 1
+   }
+  },
+  {
+   "t": "2026-12-20T22:27:58+03:00",
+   "subs": 95,
+   "views": 24410,
+   "eps": {
+    "Ixwk2FL60kw": 8946,
+    "SGbl689wejg": 6515,
+    "n92ZyajLqEI": 3232,
+    "hc1BZurOECQ": 1125,
+    "cO6x-VGAn9Q": 705,
+    "VqyP_tjvxF0": 1146,
+    "Xv6UJe9nz4I": 99,
+    "L4RAkPaUS3U": 355,
+    "yD0O3DseEns": 1300,
+    "By5CDHDFRE4": 965,
+    "6ZE4VpM1goE": 2
    }
   }
  ],
