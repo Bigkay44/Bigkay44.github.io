@@ -119,6 +119,22 @@ nav button.active .ic{transform:scale(1.12)}
 .locked-sec.unlocked .lock-body{display:block}
 .locked-sec.unlocked .lock-ui{display:none}
 td small, th small{display:block;color:var(--muted);font-size:10.5px;font-weight:400}
+
+.appr{border:1px solid var(--line);border-radius:12px;padding:11px;margin-bottom:9px;background:#fffdf7}
+.appr .ttl{font-weight:700;font-size:14px}
+.appr .meta{color:var(--muted);font-size:12px;margin-top:2px}
+.btn{border:none;border-radius:10px;padding:8px 16px;font-family:inherit;font-weight:700;cursor:pointer;font-size:13px}
+.btn-ok{background:var(--green);color:#fff}
+.btn-no{background:var(--red);color:#fff}
+.btn-ghost{background:#fff;border:1px solid var(--line);color:var(--ink)}
+.btn-bronze{background:var(--bronze);color:#fff}
+.note-in{width:100%;border:1px solid var(--line);border-radius:9px;padding:7px;font-family:inherit;font-size:13px;margin-top:7px}
+textarea.sc{width:100%;border:1px solid var(--line);border-radius:9px;padding:8px;font-family:inherit;font-size:13.5px;min-height:44px;margin-top:4px}
+.scene{border:1px solid var(--line);border-radius:12px;padding:11px;margin-bottom:10px;background:#fffdf7}
+.scene .hd{display:flex;justify-content:space-between;align-items:center}
+.secs{font-weight:700;font-size:12px}
+.secs.ok{color:var(--green)} .secs.warn{color:var(--red)}
+select.sc-sel{width:100%;border:1px solid var(--line);border-radius:9px;padding:9px;font-family:inherit;font-size:14px;background:#fff}
 </style>
 </head>
 <body>
@@ -312,6 +328,35 @@ td small, th small{display:block;color:var(--muted);font-size:10.5px;font-weight
   </div>
 </section>
 
+
+<!-- ============ الاعتماد والسيناريوهات ============ -->
+<section class="tab" id="tab-approve">
+  <div class="card">
+    <h2>✅ صندوق اعتماد خالد <span class="sub">كل ما ينتظر قرارك — اعتماد أو ردّ بضغطة</span></h2>
+    <div id="appr-list"></div>
+    <h2 style="margin-top:14px">سجل القرارات</h2>
+    <div id="appr-log"><p class="note">لا قرارات بعد.</p></div>
+  </div>
+  <div class="card">
+    <h2>✍️ محرّك سيناريوهات بدر <span class="sub">مشهدًا مشهدًا — وعدّاد 8 ثوانٍ لكل مشهد</span></h2>
+    <label class="note">اختر الحلقة</label>
+    <select class="sc-sel" id="sc-select"></select>
+    <div class="row"><span>حالة السيناريو</span><b id="sc-status">—</b></div>
+    <div id="sc-scenes" style="margin-top:8px"></div>
+    <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:6px">
+      <button class="btn btn-ghost" id="sc-add" type="button">+ مشهد جديد</button>
+      <button class="btn btn-bronze" id="sc-save" type="button">حفظ</button>
+      <button class="btn btn-ok" id="sc-submit" type="button">إرسال لاعتماد خالد</button>
+    </div>
+    <p class="note" id="sc-msg" style="margin-top:8px"></p>
+    <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:4px">
+      <button class="btn btn-ghost" id="ct-export" type="button">تصدير المحتوى (JSON)</button>
+      <button class="btn btn-ghost" id="ct-reset" type="button">تجاهل تعديلات هذا الجهاز</button>
+    </div>
+    <p class="note" style="margin-top:6px">الحفظ حاليًا على هذا الجهاز فورًا، والتصدير يجهّز ملف المحتوى للدفع إلى النسخة المنشورة. المزامنة التلقائية بين أجهزة الفريق تُفعَّل بخطوة وسيط النشر (عند زيزو).</p>
+  </div>
+</section>
+
 <!-- ============ الفريق ============ -->
 <section class="tab" id="tab-team">
   <div class="card">
@@ -345,6 +390,7 @@ td small, th small{display:block;color:var(--muted);font-size:10.5px;font-weight
   <button data-t="tab-eps"><span class="ic">🎬</span>الحلقات</button>
   <button data-t="tab-basma"><span class="ic">🖐️</span>بصمة</button>
   <button data-t="tab-perf"><span class="ic">📊</span>الأداء</button>
+  <button data-t="tab-approve"><span class="ic">✅</span>الاعتماد</button>
   <button data-t="tab-team"><span class="ic">👥</span>الفريق</button>
 </nav>
 
@@ -563,7 +609,114 @@ function render(d){
   }
   renderGrowth(d); renderFlow(d); renderDecision(d); renderCities(d); renderStudio(d); renderComments(d); renderEpisodes(d);
 }
+
+var CONTENT_FALLBACK = {"approvals": [{"at": "2026-12-19T22:23:00+03:00", "by": "عمر — البحث والمقارنة", "detail": "Veo 3.1 بصور مرجعية، 8 ثوانٍ عمودي بصوت — التجربة تحسم جودة العربية وثبات الشخصيات قبل أي التزام.", "id": "a-fal-test", "note": "", "status": "pending", "title": "تجربة fal.ai كخط إنتاج احتياطي (3.20$ لتجربة مشهد واحد)", "type": "decision"}], "scripts": [{"city": "تنومة", "episode_status": "جاهزة للإنتاج — الاثنين 12:45", "scenes": [], "status": "draft", "updated_at": "", "updated_by": ""}, {"city": "محايل عسير", "episode_status": "جاهزة للإنتاج — الاثنين 19:45 (ختام عسير)", "scenes": [], "status": "draft", "updated_at": "", "updated_by": ""}, {"city": "الباحة", "episode_status": "جاهزة للإنتاج — الثلاثاء", "scenes": [], "status": "draft", "updated_at": "", "updated_by": ""}, {"city": "الخبر", "episode_status": "في رصيد السيناريوهات — تفتتح سلسلة المنطقة الشرقية", "scenes": [], "status": "draft", "updated_at": "", "updated_by": ""}], "source": "محتوى الفريق — يُحرَّر من محرّك التطبيق ويُدفع إلى GitHub", "updated_at": "2026-12-21T01:10:00+03:00"};
+var WORKER_URL = ""; /* يُفعَّل عند نشر وسيط الحفظ (Cloudflare Worker) — بدونه الحفظ محلي + تصدير */
+window.__content = null; window.__scCity = null;
+function loadContent(){
+  var c = null;
+  try { var raw = localStorage.getItem("sq_content_v1"); if (raw) c = JSON.parse(raw); } catch(e){}
+  window.__content = c || JSON.parse(JSON.stringify(CONTENT_FALLBACK));
+  if (!window.__scCity && window.__content.scripts.length) window.__scCity = window.__content.scripts[0].city;
+  renderApprovals(); renderScriptEditor();
+}
+function saveContent(msg){
+  try { localStorage.setItem("sq_content_v1", JSON.stringify(window.__content)); } catch(e){}
+  if (WORKER_URL){ fetch(WORKER_URL, {method:"POST", headers:{"Content-Type":"application/json"}, body: JSON.stringify(window.__content)}).catch(function(){});
+ }
+  if (msg) { var m = document.getElementById("sc-msg"); if (m) m.textContent = msg; }
+}
+function escHtml(s){ return String(s||"").replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;"); }
+var APPR_TYPE = {script:"سيناريو", stamp:"ختم", cover:"غلاف", schedule:"جدول نشر", decision:"قرار"};
+function renderApprovals(){
+  var box = document.getElementById("appr-list"); if (!box || !window.__content) return;
+  var pend = window.__content.approvals.filter(function(a){ return a.status === "pending"; });
+  var done = window.__content.approvals.filter(function(a){ return a.status !== "pending"; });
+  box.innerHTML = pend.length ? pend.map(function(a){
+    return '<div class="appr" data-id="' + a.id + '"><div class="ttl">' + escHtml(a.title) + '</div>' +
+      '<div class="meta">' + (APPR_TYPE[a.type] || a.type) + ' · من: ' + escHtml(a.by || "") + (a.detail ? '<br>' + escHtml(a.detail) : "") + '</div>' +
+      '<input class="note-in appr-note" placeholder="ملاحظة (اختياري)">' +
+      '<div style="display:flex;gap:8px;margin-top:8px"><button class="btn btn-ok appr-ok" type="button">✓ اعتماد</button>' +
+      '<button class="btn btn-no appr-no" type="button">✗ ردّ</button></div></div>';
+  }).join("") : '<p class="note">لا شيء ينتظر قرارك الآن 🎉</p>';
+  var log = document.getElementById("appr-log");
+  if (log) log.innerHTML = done.length ? done.map(function(a){
+    return '<div class="row"><span>' + escHtml(a.title) + (a.note ? '<small style="display:block;color:var(--muted)">' + escHtml(a.note) + '</small>' : "") + '</span>' +
+      (a.status === "approved" ? '<span class="badge b-green">معتمد</span>' : '<span class="badge b-red">مردود</span>') + '</div>';
+  }).join("") : '<p class="note">لا قرارات بعد.</p>';
+  box.querySelectorAll(".appr").forEach(function(card){
+    var id = card.getAttribute("data-id");
+    function decide(st){
+      var a = window.__content.approvals.filter(function(x){ return x.id === id; })[0]; if (!a) return;
+      a.status = st; a.note = card.querySelector(".appr-note").value || "";
+      a.decided_at = new Date().toISOString();
+      if (a.type === "script" && a.script_city){
+        var s = window.__content.scripts.filter(function(x){ return x.city === a.script_city; })[0];
+        if (s) s.status = st;
+      }
+      saveContent(); renderApprovals(); renderScriptEditor();
+    }
+    card.querySelector(".appr-ok").addEventListener("click", function(){ decide("approved"); });
+    card.querySelector(".appr-no").addEventListener("click", function(){ decide("rejected"); });
+  });
+}
+function sceneSecs(sc){
+  var chars = (String(sc.saud||"").length + String(sc.shaqran||"").length);
+  return {chars: chars, secs: Math.ceil(chars / 12)};
+}
+function curScript(){ return window.__content.scripts.filter(function(s){ return s.city === window.__scCity; })[0]; }
+function renderScriptEditor(){
+  var sel = document.getElementById("sc-select"); if (!sel || !window.__content) return;
+  sel.innerHTML = window.__content.scripts.map(function(s){
+    return '<option value="' + escHtml(s.city) + '"' + (s.city === window.__scCity ? " selected" : "") + '>' + escHtml(s.city) + ' — ' + escHtml(s.episode_status || "") + '</option>';
+  }).join("");
+  var s = curScript(); if (!s) return;
+  var stTxt = {draft:"مسودة عند بدر", pending:"بانتظار اعتماد خالد", approved:"معتمد ✓", rejected:"مردود — بانتظار التعديل"}[s.status] || s.status;
+  document.getElementById("sc-status").textContent = stTxt;
+  var box = document.getElementById("sc-scenes");
+  box.innerHTML = s.scenes.length ? s.scenes.map(function(sc, i){
+    var e = sceneSecs(sc), cls = e.secs > 8 ? "warn" : "ok";
+    return '<div class="scene" data-i="' + i + '"><div class="hd"><b>مشهد ' + (i + 1) + '</b>' +
+      '<span class="secs ' + cls + '">الحوار ≈ ' + e.secs + ' ثوانٍ' + (e.secs > 8 ? ' ⚠️ يطول عن 8' : ' ✓') + '</span></div>' +
+      '<label class="note">حوار سعود</label><textarea class="sc f-saud">' + escHtml(sc.saud) + '</textarea>' +
+      '<label class="note">ردّ شقران</label><textarea class="sc f-shaqran">' + escHtml(sc.shaqran) + '</textarea>' +
+      '<label class="note">وصف المشهد (للمولّد)</label><textarea class="sc f-visual">' + escHtml(sc.visual) + '</textarea>' +
+      '<button class="btn btn-ghost sc-del" type="button" style="margin-top:6px">حذف المشهد</button></div>';
+  }).join("") : '<p class="note">لا مشاهد بعد — أضف أول مشهد بالزر بالأسفل.</p>';
+  box.querySelectorAll(".scene").forEach(function(card){
+    var i = Number(card.getAttribute("data-i"));
+    function sync(){
+      var sc = curScript().scenes[i]; if (!sc) return;
+      sc.saud = card.querySelector(".f-saud").value; sc.shaqran = card.querySelector(".f-shaqran").value; sc.visual = card.querySelector(".f-visual").value;
+      var e = sceneSecs(sc), el = card.querySelector(".secs");
+      el.className = "secs " + (e.secs > 8 ? "warn" : "ok");
+      el.textContent = "الحوار ≈ " + e.secs + " ثوانٍ" + (e.secs > 8 ? " ⚠️ يطول عن 8" : " ✓");
+    }
+    ["f-saud","f-shaqran","f-visual"].forEach(function(c){ card.querySelector("." + c).addEventListener("input", sync); });
+    card.querySelector(".sc-del").addEventListener("click", function(){ curScript().scenes.splice(i, 1); saveContent("حُذف المشهد — لا تنس الحفظ النهائي."); renderScriptEditor(); });
+  });
+}
+
 render(FALLBACK);
+loadContent();
+fetch("content.json", {cache:"no-store"}).then(function(r){return r.json()}).then(function(c){ if (!localStorage.getItem("sq_content_v1")) { window.__content = c; renderApprovals(); renderScriptEditor(); } }).catch(function(){});
+document.getElementById("sc-select").addEventListener("change", function(){ window.__scCity = this.value; renderScriptEditor(); });
+document.getElementById("sc-add").addEventListener("click", function(){ var s = curScript(); if (s){ s.scenes.push({saud:"", shaqran:"", visual:""}); renderScriptEditor(); } });
+document.getElementById("sc-save").addEventListener("click", function(){ var s = curScript(); if (s){ s.updated_by = "بدر — كاتب الحلقات"; s.updated_at = new Date().toISOString(); } saveContent("تم الحفظ على هذا الجهاز ✓"); });
+document.getElementById("sc-submit").addEventListener("click", function(){
+  var s = curScript(); if (!s) return;
+  if (!s.scenes.length){ saveContent("أضف مشهدًا واحدًا على الأقل قبل الإرسال."); return; }
+  s.status = "pending"; s.updated_at = new Date().toISOString();
+  window.__content.approvals.unshift({id: "sc-" + s.city + "-" + Date.now(), type: "script", script_city: s.city,
+    title: "سيناريو حلقة " + s.city + " (" + s.scenes.length + " مشاهد)", by: "بدر — كاتب الحلقات",
+    at: new Date().toISOString(), status: "pending", note: "", detail: s.episode_status || ""});
+  saveContent("أُرسل إلى صندوق اعتماد خالد ✓"); renderApprovals(); renderScriptEditor();
+});
+document.getElementById("ct-export").addEventListener("click", function(){
+  var blob = new Blob([JSON.stringify(window.__content, null, 1)], {type: "application/json"});
+  var a = document.createElement("a"); a.href = URL.createObjectURL(blob); a.download = "content.json"; a.click();
+});
+document.getElementById("ct-reset").addEventListener("click", function(){ try { localStorage.removeItem("sq_content_v1"); } catch(e){} location.reload(); });
 document.querySelectorAll("#notif-chips .chip").forEach(function(ch){
   ch.addEventListener("click", function(){
     document.querySelectorAll("#notif-chips .chip").forEach(function(c){ c.classList.remove("on"); });
