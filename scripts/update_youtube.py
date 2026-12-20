@@ -150,6 +150,7 @@ def refresh_comments(episodes):
                 "text": esc(sn.get("textDisplay", ""))[:300],
                 "city": e.get("city", ""),
                 "video_id": vid,
+                "cid": it["snippet"]["topLevelComment"].get("id", ""),
                 "t": sn.get("publishedAt", ""),
                 "likes": int(sn.get("likeCount", 0)),
             })

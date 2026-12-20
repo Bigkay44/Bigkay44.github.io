@@ -42,7 +42,7 @@ section.tab.active{display:block}
 .stat{flex:1;background:#fffdf7;border:1px solid var(--line);border-radius:12px;padding:11px 6px;text-align:center}
 .stat .num{font-size:21px;font-weight:700}
 .stat .lbl{font-size:11.5px;color:var(--muted);margin-top:2px}
-.cmt{padding:9px 2px;border-bottom:1px solid var(--line)}
+.cmt{display:block;padding:9px 2px;border-bottom:1px solid var(--line);text-decoration:none;color:inherit}
 .cmt:last-child{border-bottom:none}
 .cmt .who{font-weight:700;font-size:13.5px}
 .cmt .meta{color:var(--muted);font-size:11.5px}
@@ -628,7 +628,8 @@ function renderComments(d){
   if (!cs.length){ el.innerHTML = '<div class="note">لا توجد تعليقات بعد.</div>'; return; }
   el.innerHTML = cs.map(function(c){
     var when = c.t ? String(c.t).replace("T", " ").slice(0, 16) : "";
-    return '<div class="cmt"><span class="who">' + (c.author || "") + '</span> <span class="meta">على حلقة ' + (c.city || "") + (when ? ' · ' + when : '') + (c.likes ? ' · ❤️ ' + c.likes : '') + '</span><div class="txt">' + (c.text || "") + '</div></div>';
+    var url = "https://www.youtube.com/watch?v=" + (c.video_id || "") + (c.cid ? "&lc=" + c.cid : "");
+    return '<a class="cmt" href="' + url + '" target="_blank" rel="noopener"><span class="who">' + (c.author || "") + '</span> <span class="meta">على حلقة ' + (c.city || "") + (when ? ' · ' + when : '') + (c.likes ? ' · ❤️ ' + c.likes : '') + ' · اضغط للرد ↗</span><div class="txt">' + (c.text || "") + '</div></a>';
   }).join("");
 }
 
