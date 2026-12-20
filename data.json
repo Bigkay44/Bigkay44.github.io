@@ -1,61 +1,61 @@
 {
- "updated_at": "2026-12-20T08:10:47+03:00",
+ "updated_at": "2026-12-20T08:28:52+03:00",
  "source": "GitHub Actions — YouTube API",
  "youtube": {
   "subscribers": 80,
   "goal_subscribers": 1000,
-  "total_views": 18729,
+  "total_views": 18731,
   "goal_views": 25000,
-  "total_likes": 425,
+  "total_likes": 427,
   "total_comments": 28,
   "growth_today": 817,
   "episodes": [
    {
     "city": "مكة المكرمة",
     "id": "Ixwk2FL60kw",
-    "views": 8920,
+    "views": 8922,
     "likes": 170,
     "comments": 9,
     "views_mark": 8829,
     "published_at": "2026-12-18T08:42:02Z",
-    "growth_24h": 638,
-    "vph": 200.5,
-    "outlier": 4.29
+    "growth_24h": 640,
+    "vph": 199.2,
+    "outlier": 4.28
    },
    {
     "city": "الرياض",
     "id": "SGbl689wejg",
-    "views": 4706,
-    "likes": 82,
+    "views": 4715,
+    "likes": 83,
     "comments": 8,
     "views_mark": 4705,
     "published_at": "2026-12-18T08:15:25Z",
-    "growth_24h": 213,
-    "vph": 104.8,
+    "growth_24h": 222,
+    "vph": 104.3,
     "outlier": 2.26
    },
    {
     "city": "المدينة المنورة",
     "id": "n92ZyajLqEI",
-    "views": 2963,
-    "likes": 110,
+    "views": 2964,
+    "likes": 111,
     "comments": 2,
     "views_mark": 2958,
     "published_at": "2026-12-18T08:56:49Z",
-    "growth_24h": 121,
-    "vph": 67.0,
+    "growth_24h": 122,
+    "vph": 66.6,
     "outlier": 1.42
    },
    {
     "city": "أبها",
     "id": "hc1BZurOECQ",
-    "views": 1106,
+    "views": 1109,
     "likes": 30,
     "comments": 5,
     "views_mark": 1054,
     "published_at": "2026-12-19T09:45:17Z",
-    "growth_24h": 52,
-    "vph": 56.9,
+    "growth_24h": 55,
+    "vph": 56.2,
     "outlier": 0.53
    },
    {
@@ -67,7 +67,7 @@
     "views_mark": 703,
     "published_at": "2026-12-19T16:45:38Z",
     "growth_24h": 234,
-    "vph": 56.6,
+    "vph": 55.3,
     "outlier": 0.34
    },
    {
@@ -91,7 +91,7 @@
     "views_mark": 79,
     "published_at": "2026-12-18T09:12:27Z",
     "growth_24h": 7,
-    "vph": 2.0,
+    "vph": 1.9,
     "outlier": 0.04
    },
    {
@@ -146,6 +146,22 @@
  },
  "events_baseline": true,
  "events": [
+  {
+   "t": "2026-12-20T08:28:52+03:00",
+   "kind": "like",
+   "cat": "win",
+   "text": "❤️ إعجاب جديد على حلقة <b>الرياض</b>.",
+   "video_id": "SGbl689wejg",
+   "url": "https://www.youtube.com/watch?v=SGbl689wejg"
+  },
+  {
+   "t": "2026-12-20T08:28:52+03:00",
+   "kind": "like",
+   "cat": "win",
+   "text": "❤️ إعجاب جديد على حلقة <b>المدينة المنورة</b>.",
+   "video_id": "n92ZyajLqEI",
+   "url": "https://www.youtube.com/watch?v=n92ZyajLqEI"
+  },
   {
    "t": "2026-12-20T07:59:06+03:00",
    "kind": "views",
@@ -696,6 +712,24 @@
     "SGbl689wejg": 4706,
     "n92ZyajLqEI": 2963,
     "hc1BZurOECQ": 1106,
+    "cO6x-VGAn9Q": 703,
+    "VqyP_tjvxF0": 102,
+    "Xv6UJe9nz4I": 86,
+    "L4RAkPaUS3U": 81,
+    "yD0O3DseEns": 62,
+    "By5CDHDFRE4": 0,
+    "6ZE4VpM1goE": 0
+   }
+  },
+  {
+   "t": "2026-12-20T08:28:52+03:00",
+   "subs": 80,
+   "views": 18731,
+   "eps": {
+    "Ixwk2FL60kw": 8922,
+    "SGbl689wejg": 4715,
+    "n92ZyajLqEI": 2964,
+    "hc1BZurOECQ": 1109,
     "cO6x-VGAn9Q": 703,
     "VqyP_tjvxF0": 102,
     "Xv6UJe9nz4I": 86,
