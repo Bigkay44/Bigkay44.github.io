@@ -451,7 +451,8 @@ function renderStudio(d){
       '<p class="note" style="margin-top:6px">نسبة النقر (CTR) ومتوسط مدة المشاهدة لا يظهران في أي API عام — تُعبَّأ أسبوعيًا من ستوديو يوتيوب.</p>';
     return;
   }
-  el.innerHTML = '<div class="row"><span>نسبة النقر CTR</span><b>' + s.ctr + '%</b></div>' +
+  var ctrTxt = String(s.ctr).replace(/[%٪]/g, '').trim() + '%';
+  el.innerHTML = '<div class="row"><span>نسبة النقر CTR</span><b>' + ctrTxt + '</b></div>' +
     '<div class="row"><span>متوسط مدة المشاهدة</span><b>' + s.avg_view_duration + '</b></div>' +
     '<div class="row"><span>أسبوع اللقطة</span><b>' + (s.week || "—") + '</b></div>' +
     '<p class="note" style="margin-top:6px">آخر فحص: ' + String(s.checked_at || "").replace("T", " ").slice(0, 16) + " — " + (s.by || "") + "</p>";
