@@ -125,6 +125,38 @@ def newest_comments(video_id, count):
     return out
 
 
+def refresh_comments(episodes):
+    """Fetch the newest top-level comments across all episodes into one
+    unified list (newest first, cap 60) for the app's comments view."""
+    out = []
+    for e in episodes:
+        vid = e.get("id")
+        if not vid:
+            continue
+        try:
+            res = get("commentThreads", {
+                "part": "snippet", "videoId": vid,
+                "order": "time", "maxResults": 10,
+            })
+        except Exception as ex:  # comments disabled or API hiccup: skip episode
+            print(f"comments list failed for {vid}: {ex}", file=sys.stderr)
+            continue
+        for it in res.get("items", []):
+            sn = it["snippet"]["topLevelComment"]["snippet"]
+            if sn.get("authorChannelId", {}).get("value") == CHANNEL_ID:
+                continue
+            out.append({
+                "author": esc(sn.get("authorDisplayName", "")),
+                "text": esc(sn.get("textDisplay", ""))[:300],
+                "city": e.get("city", ""),
+                "video_id": vid,
+                "t": sn.get("publishedAt", ""),
+                "likes": int(sn.get("likeCount", 0)),
+            })
+    out.sort(key=lambda c: str(c.get("t", "")), reverse=True)
+    return out[:60]
+
+
 def ep_event(now, kind, cat, text, ep=None):
     ev = {"t": now, "kind": kind, "cat": cat, "text": text}
     if ep and ep.get("id"):
@@ -275,6 +307,8 @@ def main():
                  "eps": {e["id"]: e.get("views", 0) for e in episodes if e.get("id")}})
     data["history"] = prune_history(hist, now_dt)
     compute_episode_metrics(episodes, data["history"], now_dt)
+
+    data["comments"] = refresh_comments(episodes)
 
     data["updated_at"] = now
     data["source"] = "GitHub Actions — YouTube API"

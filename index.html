@@ -42,6 +42,11 @@ section.tab.active{display:block}
 .stat{flex:1;background:#fffdf7;border:1px solid var(--line);border-radius:12px;padding:11px 6px;text-align:center}
 .stat .num{font-size:21px;font-weight:700}
 .stat .lbl{font-size:11.5px;color:var(--muted);margin-top:2px}
+.cmt{padding:9px 2px;border-bottom:1px solid var(--line)}
+.cmt:last-child{border-bottom:none}
+.cmt .who{font-weight:700;font-size:13.5px}
+.cmt .meta{color:var(--muted);font-size:11.5px}
+.cmt .txt{font-size:14px;margin-top:2px;white-space:pre-wrap;word-break:break-word}
 .bar{height:8px;background:#f1e8d5;border-radius:99px;overflow:hidden;margin-top:8px}
 .bar i{display:block;height:100%;background:linear-gradient(90deg,var(--gold),#b45309)}
 .src{text-align:center;color:var(--muted);font-size:11.5px;margin-top:8px}
@@ -137,11 +142,15 @@ td small, th small{display:block;color:var(--muted);font-size:10.5px;font-weight
       <div class="stat"><div class="num" id="h-subs">—</div><div class="lbl">مشترك</div></div>
       <div class="stat"><div class="num" id="h-views">—</div><div class="lbl">مشاهدة</div></div>
       <div class="stat"><div class="num" id="h-likes">—</div><div class="lbl">إعجاب</div></div>
-      <div class="stat"><div class="num" id="h-comments">—</div><div class="lbl">تعليق</div></div>
+      <div class="stat" style="cursor:pointer" onclick="toggleComments()"><div class="num" id="h-comments">—</div><div class="lbl">تعليق 💬 اضغط لعرضها</div></div>
     </div>
     <div class="bar"><i id="h-bar" style="width:0%"></i></div>
     <div class="src" id="h-src">—</div>
     <div class="row" style="margin-top:6px"><span>🎬 نقاط Flow المتبقية</span><b id="flow-home">—</b></div>
+  </div>
+  <div class="card" id="comments-card" style="display:none">
+    <h2>💬 كل التعليقات</h2>
+    <div id="comments-list"><div class="note">جارٍ التحميل…</div></div>
   </div>
   <div class="card">
     <h2>📈 نمو القناة <span class="sub">مشتركون ومشاهدات</span></h2>
@@ -564,7 +573,7 @@ function render(d){
     document.getElementById("next-tt").textContent = d.tiktok.next.title || "—";
     document.getElementById("next-tt-when").textContent = d.tiktok.next.when || "";
   }
-  renderGrowth(d); renderFlow(d); renderDecision(d); renderCities(d); renderStudio(d);
+  renderGrowth(d); renderFlow(d); renderDecision(d); renderCities(d); renderStudio(d); renderComments(d);
 }
 render(FALLBACK);
 document.querySelectorAll("#notif-chips .chip").forEach(function(ch){
@@ -606,6 +615,22 @@ document.getElementById("notif-card").addEventListener("click", function(){
 
 fetch("data.json", {cache:"no-store"}).then(function(r){return r.json()}).then(render).catch(function(){});
 setInterval(function(){ fetch("data.json", {cache:"no-store"}).then(function(r){return r.json()}).then(render).catch(function(){}); }, 60000);
+
+function toggleComments(){
+  var c = document.getElementById("comments-card"); if (!c) return;
+  var show = c.style.display === "none";
+  c.style.display = show ? "" : "none";
+  if (show) c.scrollIntoView({behavior:"smooth", block:"start"});
+}
+function renderComments(d){
+  var el = document.getElementById("comments-list"); if (!el) return;
+  var cs = d.comments || [];
+  if (!cs.length){ el.innerHTML = '<div class="note">لا توجد تعليقات بعد.</div>'; return; }
+  el.innerHTML = cs.map(function(c){
+    var when = c.t ? String(c.t).replace("T", " ").slice(0, 16) : "";
+    return '<div class="cmt"><span class="who">' + (c.author || "") + '</span> <span class="meta">على حلقة ' + (c.city || "") + (when ? ' · ' + when : '') + (c.likes ? ' · ❤️ ' + c.likes : '') + '</span><div class="txt">' + (c.text || "") + '</div></div>';
+  }).join("");
+}
 
 function refreshApp(){
   var btn = document.getElementById("refresh-btn");
