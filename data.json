@@ -1,12 +1,12 @@
 {
- "updated_at": "2026-12-20T13:27:23+03:00",
+ "updated_at": "2026-12-20T13:28:44+03:00",
  "source": "GitHub Actions — YouTube API",
  "youtube": {
   "subscribers": 84,
   "goal_subscribers": 1000,
-  "total_views": 20712,
+  "total_views": 20749,
   "goal_views": 25000,
-  "total_likes": 482,
+  "total_likes": 484,
   "total_comments": 29,
   "growth_today": 817,
   "episodes": [
@@ -19,8 +19,8 @@
     "views_mark": 8829,
     "published_at": "2026-12-18T08:42:02Z",
     "growth_24h": 645,
-    "vph": 179.4,
-    "outlier": 4.31
+    "vph": 179.3,
+    "outlier": 4.3
    },
    {
     "city": "الرياض",
@@ -43,7 +43,7 @@
     "views_mark": 2958,
     "published_at": "2026-12-18T08:56:49Z",
     "growth_24h": 157,
-    "vph": 60.6,
+    "vph": 60.5,
     "outlier": 1.45
    },
    {
@@ -55,7 +55,7 @@
     "views_mark": 1054,
     "published_at": "2026-12-19T09:45:17Z",
     "growth_24h": 59,
-    "vph": 45.1,
+    "vph": 45.0,
     "outlier": 0.54
    },
    {
@@ -73,14 +73,14 @@
    {
     "city": "حائل",
     "id": "VqyP_tjvxF0",
-    "views": 508,
+    "views": 535,
     "likes": 20,
     "comments": 4,
     "views_mark": 508,
     "published_at": "2026-12-18T11:04:51Z",
-    "growth_24h": 410,
-    "vph": 10.7,
-    "outlier": 0.25
+    "growth_24h": 437,
+    "vph": 11.3,
+    "outlier": 0.26
    },
    {
     "city": "العلا",
@@ -97,38 +97,38 @@
    {
     "city": "الطائف",
     "id": "L4RAkPaUS3U",
-    "views": 277,
+    "views": 267,
     "likes": 9,
     "comments": 0,
     "views_mark": 267,
     "published_at": "2026-12-18T09:56:07Z",
-    "growth_24h": 201,
-    "vph": 5.7,
+    "growth_24h": 191,
+    "vph": 5.5,
     "outlier": 0.13
    },
    {
     "city": "جدة",
     "id": "yD0O3DseEns",
-    "views": 597,
+    "views": 610,
     "likes": 21,
     "comments": 1,
     "views_mark": 597,
     "published_at": "2026-12-18T16:45:11Z",
-    "growth_24h": 541,
-    "vph": 14.3,
+    "growth_24h": 554,
+    "vph": 14.6,
     "outlier": 0.29
    },
    {
     "city": "رجال ألمع",
     "id": "By5CDHDFRE4",
-    "views": 481,
-    "likes": 5,
+    "views": 491,
+    "likes": 7,
     "comments": 0,
     "views_mark": 481,
     "published_at": "2026-12-20T09:45:34Z",
-    "growth_24h": 481,
-    "vph": 689.9,
-    "outlier": 0.23
+    "growth_24h": 491,
+    "vph": 682.2,
+    "outlier": 0.24
    },
    {
     "city": "النماص",
@@ -146,6 +146,14 @@
  },
  "events_baseline": true,
  "events": [
+  {
+   "t": "2026-12-20T13:28:44+03:00",
+   "kind": "like",
+   "cat": "win",
+   "text": "❤️ +2 إعجاب جديد على حلقة <b>رجال ألمع</b>.",
+   "video_id": "By5CDHDFRE4",
+   "url": "https://www.youtube.com/watch?v=By5CDHDFRE4"
+  },
   {
    "t": "2026-12-20T13:27:23+03:00",
    "kind": "subs",
@@ -1244,6 +1252,24 @@
     "L4RAkPaUS3U": 277,
     "yD0O3DseEns": 597,
     "By5CDHDFRE4": 481,
+    "6ZE4VpM1goE": 0
+   }
+  },
+  {
+   "t": "2026-12-20T13:28:44+03:00",
+   "subs": 84,
+   "views": 20749,
+   "eps": {
+    "Ixwk2FL60kw": 8927,
+    "SGbl689wejg": 5016,
+    "n92ZyajLqEI": 2999,
+    "hc1BZurOECQ": 1113,
+    "cO6x-VGAn9Q": 703,
+    "VqyP_tjvxF0": 535,
+    "Xv6UJe9nz4I": 91,
+    "L4RAkPaUS3U": 267,
+    "yD0O3DseEns": 610,
+    "By5CDHDFRE4": 491,
     "6ZE4VpM1goE": 0
    }
   }
