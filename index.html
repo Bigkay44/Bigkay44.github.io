@@ -776,12 +776,23 @@ function renderEpisodes(d){
     var rows = [];
     REGIONS.forEach(function(r){
       (r[1] || []).forEach(function(c){
-        if (c[1] !== "منشورة" && !done[c[0]]) rows.push({city: c[0], region: r[0], desc: c[2] || ""});
+        if (c[1] !== "منشورة" && !done[c[0]]) rows.push({city: c[0], region: r[0], desc: c[2] || "", status: c[1]});
       });
     });
+    var NEXT3 = {
+      "تنومة": {st: "قيد الإنتاج الآن", when: "الاثنين 12:45"},
+      "محايل عسير": {st: "جاهزة للإنتاج", when: "الاثنين 19:45"},
+      "الباحة": {st: "جاهزة للإنتاج", when: "الثلاثاء"}
+    };
     if (!rows.length) up.innerHTML = '<div class="note">لا توجد حلقات قادمة مجدولة.</div>';
     else up.innerHTML = rows.map(function(x){
-      return '<div class="ep-up"><span class="ep-city">' + x.city + '</span><span class="ep-region">' + x.region + (x.desc ? ' — ' + x.desc : '') + '</span></div>';
+      var n = NEXT3[x.city];
+      var st = n ? n.st : (x.status === "مجدولة" ? "مجدولة" : "بانتظار دورها");
+      var when = n ? n.when : "يُحدد لاحقًا";
+      return '<div class="ep-card"><div class="ep-city">🎬 ' + x.city + '</div>' +
+        '<div class="cnt-row"><span>🗂️ السلسلة</span><b>' + x.region + '</b></div>' +
+        '<div class="cnt-row"><span>📌 الحالة</span><b>' + st + '</b></div>' +
+        '<div class="cnt-row"><span>🗓️ موعد النشر</span><b>' + when + '</b></div></div>';
     }).join("");
   }
 }
