@@ -1,12 +1,12 @@
 {
- "updated_at": "2026-12-21T23:37:45+03:00",
+ "updated_at": "2026-12-22T00:09:29+03:00",
  "source": "GitHub Actions — YouTube API",
  "youtube": {
   "subscribers": 107,
   "goal_subscribers": 1000,
-  "total_views": 26738,
+  "total_views": 26795,
   "goal_views": 25000,
-  "total_likes": 574,
+  "total_likes": 575,
   "total_comments": 34,
   "growth_today": 817,
   "episodes": [
@@ -19,7 +19,7 @@
     "views_mark": 8948,
     "published_at": "2026-12-18T08:42:02Z",
     "growth_24h": 27,
-    "vph": 107.0,
+    "vph": 106.3,
     "outlier": 3.87
    },
    {
@@ -31,20 +31,20 @@
     "views_mark": 6793,
     "published_at": "2026-12-18T08:15:25Z",
     "growth_24h": 388,
-    "vph": 80.7,
-    "outlier": 2.94
+    "vph": 80.2,
+    "outlier": 2.93
    },
    {
     "city": "المدينة المنورة",
     "id": "n92ZyajLqEI",
-    "views": 3685,
-    "likes": 133,
+    "views": 3703,
+    "likes": 134,
     "comments": 2,
     "views_mark": 3618,
     "published_at": "2026-12-18T08:56:49Z",
-    "growth_24h": 539,
+    "growth_24h": 557,
     "vph": 44.0,
-    "outlier": 1.59
+    "outlier": 1.6
    },
    {
     "city": "أبها",
@@ -55,8 +55,8 @@
     "views_mark": 1203,
     "published_at": "2026-12-19T09:45:17Z",
     "growth_24h": 97,
-    "vph": 20.7,
-    "outlier": 0.53
+    "vph": 20.5,
+    "outlier": 0.52
    },
    {
     "city": "خميس مشيط",
@@ -67,7 +67,7 @@
     "views_mark": 703,
     "published_at": "2026-12-19T16:45:38Z",
     "growth_24h": 17,
-    "vph": 13.9,
+    "vph": 13.8,
     "outlier": 0.31
    },
    {
@@ -79,7 +79,7 @@
     "views_mark": 1202,
     "published_at": "2026-12-18T11:04:51Z",
     "growth_24h": 91,
-    "vph": 15.1,
+    "vph": 15.0,
     "outlier": 0.53
    },
    {
@@ -115,7 +115,7 @@
     "views_mark": 1265,
     "published_at": "2026-12-18T16:45:11Z",
     "growth_24h": 76,
-    "vph": 17.9,
+    "vph": 17.8,
     "outlier": 0.59
    },
    {
@@ -127,7 +127,7 @@
     "views_mark": 934,
     "published_at": "2026-12-20T09:45:34Z",
     "growth_24h": 49,
-    "vph": 28.2,
+    "vph": 27.8,
     "outlier": 0.42
    },
    {
@@ -150,6 +150,14 @@
  },
  "events_baseline": true,
  "events": [
+  {
+   "t": "2026-12-22T00:09:29+03:00",
+   "kind": "like",
+   "cat": "win",
+   "text": "❤️ إعجاب جديد على حلقة <b>المدينة المنورة</b>.",
+   "video_id": "n92ZyajLqEI",
+   "url": "https://www.youtube.com/watch?v=n92ZyajLqEI"
+  },
   {
    "t": "2026-12-21T23:01:57+03:00",
    "kind": "like",
@@ -603,14 +611,6 @@
    "text": "❤️ +2 إعجاب جديد على حلقة <b>النماص</b>.",
    "video_id": "6ZE4VpM1goE",
    "url": "https://www.youtube.com/watch?v=6ZE4VpM1goE"
-  },
-  {
-   "t": "2026-12-20T21:09:04+03:00",
-   "kind": "views",
-   "cat": "win",
-   "text": "📈 حلقة <b>المدينة المنورة</b> زادت <b>105 مشاهدة</b> — وصلت 3165.",
-   "video_id": "n92ZyajLqEI",
-   "url": "https://www.youtube.com/watch?v=n92ZyajLqEI"
   }
  ],
  "tiktok": {
@@ -1755,6 +1755,24 @@
     "Ixwk2FL60kw": 8979,
     "SGbl689wejg": 6808,
     "n92ZyajLqEI": 3685,
+    "hc1BZurOECQ": 1218,
+    "cO6x-VGAn9Q": 721,
+    "VqyP_tjvxF0": 1228,
+    "Xv6UJe9nz4I": 110,
+    "L4RAkPaUS3U": 379,
+    "yD0O3DseEns": 1361,
+    "By5CDHDFRE4": 983,
+    "6ZE4VpM1goE": 31
+   }
+  },
+  {
+   "t": "2026-12-22T00:09:29+03:00",
+   "subs": 107,
+   "views": 26795,
+   "eps": {
+    "Ixwk2FL60kw": 8979,
+    "SGbl689wejg": 6808,
+    "n92ZyajLqEI": 3703,
     "hc1BZurOECQ": 1218,
     "cO6x-VGAn9Q": 721,
     "VqyP_tjvxF0": 1228,
