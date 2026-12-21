@@ -1,10 +1,10 @@
 {
- "updated_at": "2026-12-21T21:00:13+03:00",
+ "updated_at": "2026-12-21T21:20:53+03:00",
  "source": "GitHub Actions — YouTube API",
  "youtube": {
   "subscribers": 107,
   "goal_subscribers": 1000,
-  "total_views": 26601,
+  "total_views": 26613,
   "goal_views": 25000,
   "total_likes": 573,
   "total_comments": 34,
@@ -19,19 +19,19 @@
     "views_mark": 8948,
     "published_at": "2026-12-18T08:42:02Z",
     "growth_24h": 27,
-    "vph": 110.4,
+    "vph": 110.0,
     "outlier": 3.89
    },
    {
     "city": "الرياض",
     "id": "SGbl689wejg",
-    "views": 6807,
+    "views": 6808,
     "likes": 112,
     "comments": 11,
     "views_mark": 6793,
     "published_at": "2026-12-18T08:15:25Z",
-    "growth_24h": 434,
-    "vph": 83.3,
+    "growth_24h": 388,
+    "vph": 82.9,
     "outlier": 2.95
    },
    {
@@ -43,7 +43,7 @@
     "views_mark": 3618,
     "published_at": "2026-12-18T08:56:49Z",
     "growth_24h": 483,
-    "vph": 44.8,
+    "vph": 44.6,
     "outlier": 1.57
    },
    {
@@ -55,7 +55,7 @@
     "views_mark": 1203,
     "published_at": "2026-12-19T09:45:17Z",
     "growth_24h": 85,
-    "vph": 21.4,
+    "vph": 21.3,
     "outlier": 0.52
    },
    {
@@ -67,7 +67,7 @@
     "views_mark": 703,
     "published_at": "2026-12-19T16:45:38Z",
     "growth_24h": 12,
-    "vph": 14.5,
+    "vph": 14.4,
     "outlier": 0.31
    },
    {
@@ -78,8 +78,8 @@
     "comments": 4,
     "views_mark": 1202,
     "published_at": "2026-12-18T11:04:51Z",
-    "growth_24h": 51,
-    "vph": 15.5,
+    "growth_24h": 84,
+    "vph": 15.4,
     "outlier": 0.53
    },
    {
@@ -90,19 +90,19 @@
     "comments": 0,
     "views_mark": 79,
     "published_at": "2026-12-18T09:12:27Z",
-    "growth_24h": 10,
+    "growth_24h": 15,
     "vph": 1.3,
     "outlier": 0.05
    },
    {
     "city": "الطائف",
     "id": "L4RAkPaUS3U",
-    "views": 374,
+    "views": 377,
     "likes": 11,
     "comments": 1,
     "views_mark": 367,
     "published_at": "2026-12-18T09:56:07Z",
-    "growth_24h": 20,
+    "growth_24h": 51,
     "vph": 4.7,
     "outlier": 0.16
    },
@@ -115,7 +115,7 @@
     "views_mark": 1265,
     "published_at": "2026-12-18T16:45:11Z",
     "growth_24h": 74,
-    "vph": 18.6,
+    "vph": 18.5,
     "outlier": 0.59
    },
    {
@@ -126,8 +126,8 @@
     "comments": 0,
     "views_mark": 934,
     "published_at": "2026-12-20T09:45:34Z",
-    "growth_24h": 25,
-    "vph": 30.4,
+    "growth_24h": 47,
+    "vph": 30.1,
     "outlier": 0.42
    },
    {
@@ -1006,24 +1006,6 @@
    }
   },
   {
-   "t": "2026-12-20T21:09:04+03:00",
-   "subs": 94,
-   "views": 24151,
-   "eps": {
-    "Ixwk2FL60kw": 8946,
-    "SGbl689wejg": 6416,
-    "n92ZyajLqEI": 3165,
-    "hc1BZurOECQ": 1125,
-    "cO6x-VGAn9Q": 703,
-    "VqyP_tjvxF0": 1146,
-    "Xv6UJe9nz4I": 93,
-    "L4RAkPaUS3U": 326,
-    "yD0O3DseEns": 1296,
-    "By5CDHDFRE4": 934,
-    "6ZE4VpM1goE": 1
-   }
-  },
-  {
    "t": "2026-12-20T21:10:08+03:00",
    "subs": 94,
    "views": 24076,
@@ -1630,6 +1612,24 @@
     "VqyP_tjvxF0": 1221,
     "Xv6UJe9nz4I": 108,
     "L4RAkPaUS3U": 374,
+    "yD0O3DseEns": 1359,
+    "By5CDHDFRE4": 981,
+    "6ZE4VpM1goE": 29
+   }
+  },
+  {
+   "t": "2026-12-21T21:20:53+03:00",
+   "subs": 107,
+   "views": 26613,
+   "eps": {
+    "Ixwk2FL60kw": 8979,
+    "SGbl689wejg": 6808,
+    "n92ZyajLqEI": 3629,
+    "hc1BZurOECQ": 1206,
+    "cO6x-VGAn9Q": 716,
+    "VqyP_tjvxF0": 1221,
+    "Xv6UJe9nz4I": 108,
+    "L4RAkPaUS3U": 377,
     "yD0O3DseEns": 1359,
     "By5CDHDFRE4": 981,
     "6ZE4VpM1goE": 29
