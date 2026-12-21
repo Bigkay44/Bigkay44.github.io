@@ -1,26 +1,26 @@
 {
- "updated_at": "2026-12-21T03:41:50+03:00",
+ "updated_at": "2026-12-21T04:31:32+03:00",
  "source": "GitHub Actions — YouTube API",
  "youtube": {
   "subscribers": 97,
   "goal_subscribers": 1000,
-  "total_views": 24684,
+  "total_views": 24757,
   "goal_views": 25000,
-  "total_likes": 557,
+  "total_likes": 556,
   "total_comments": 32,
   "growth_today": 817,
   "episodes": [
    {
     "city": "مكة المكرمة",
     "id": "Ixwk2FL60kw",
-    "views": 8962,
+    "views": 8965,
     "likes": 174,
     "comments": 9,
     "views_mark": 8948,
     "published_at": "2026-12-18T08:42:02Z",
-    "growth_24h": 133,
-    "vph": 140.0,
-    "outlier": 3.99
+    "growth_24h": 136,
+    "vph": 138.3,
+    "outlier": 3.98
    },
    {
     "city": "الرياض",
@@ -31,31 +31,31 @@
     "views_mark": 6578,
     "published_at": "2026-12-18T08:15:25Z",
     "growth_24h": 2078,
-    "vph": 103.0,
-    "outlier": 2.96
+    "vph": 101.7,
+    "outlier": 2.95
    },
    {
     "city": "المدينة المنورة",
     "id": "n92ZyajLqEI",
-    "views": 3307,
-    "likes": 129,
+    "views": 3346,
+    "likes": 128,
     "comments": 2,
     "views_mark": 3304,
     "published_at": "2026-12-18T08:56:49Z",
-    "growth_24h": 500,
-    "vph": 51.9,
-    "outlier": 1.47
+    "growth_24h": 539,
+    "vph": 51.8,
+    "outlier": 1.49
    },
    {
     "city": "أبها",
     "id": "hc1BZurOECQ",
-    "views": 1129,
+    "views": 1134,
     "likes": 31,
     "comments": 5,
     "views_mark": 1054,
     "published_at": "2026-12-19T09:45:17Z",
-    "growth_24h": 68,
-    "vph": 29.0,
+    "growth_24h": 73,
+    "vph": 28.5,
     "outlier": 0.5
    },
    {
@@ -67,67 +67,67 @@
     "views_mark": 703,
     "published_at": "2026-12-19T16:45:38Z",
     "growth_24h": 136,
-    "vph": 22.2,
-    "outlier": 0.32
+    "vph": 21.6,
+    "outlier": 0.31
    },
    {
     "city": "حائل",
     "id": "VqyP_tjvxF0",
-    "views": 1185,
+    "views": 1202,
     "likes": 36,
     "comments": 4,
     "views_mark": 1202,
     "published_at": "2026-12-18T11:04:51Z",
-    "growth_24h": 1086,
+    "growth_24h": 1103,
     "vph": 19.2,
     "outlier": 0.53
    },
    {
     "city": "العلا",
     "id": "Xv6UJe9nz4I",
-    "views": 100,
+    "views": 103,
     "likes": 8,
     "comments": 0,
     "views_mark": 79,
     "published_at": "2026-12-18T09:12:27Z",
-    "growth_24h": 19,
+    "growth_24h": 22,
     "vph": 1.6,
-    "outlier": 0.04
+    "outlier": 0.05
    },
    {
     "city": "الطائف",
     "id": "L4RAkPaUS3U",
-    "views": 362,
+    "views": 364,
     "likes": 10,
     "comments": 0,
     "views_mark": 267,
     "published_at": "2026-12-18T09:56:07Z",
-    "growth_24h": 287,
-    "vph": 5.8,
+    "growth_24h": 289,
+    "vph": 5.7,
     "outlier": 0.16
    },
    {
     "city": "جدة",
     "id": "yD0O3DseEns",
-    "views": 1320,
+    "views": 1323,
     "likes": 36,
     "comments": 1,
     "views_mark": 1265,
     "published_at": "2026-12-18T16:45:11Z",
-    "growth_24h": 1264,
-    "vph": 23.6,
+    "growth_24h": 1267,
+    "vph": 23.3,
     "outlier": 0.59
    },
    {
     "city": "رجال ألمع",
     "id": "By5CDHDFRE4",
-    "views": 969,
+    "views": 970,
     "likes": 12,
     "comments": 0,
     "views_mark": 934,
     "published_at": "2026-12-20T09:45:34Z",
-    "growth_24h": 969,
-    "vph": 64.9,
+    "growth_24h": 970,
+    "vph": 61.5,
     "outlier": 0.43
    },
    {
@@ -139,7 +139,7 @@
     "views_mark": 1,
     "published_at": "2026-12-20T16:45:07Z",
     "growth_24h": 6,
-    "vph": 0.8,
+    "vph": 0.7,
     "outlier": 0.0
    }
   ],
@@ -1690,6 +1690,24 @@
     "L4RAkPaUS3U": 362,
     "yD0O3DseEns": 1320,
     "By5CDHDFRE4": 969,
+    "6ZE4VpM1goE": 6
+   }
+  },
+  {
+   "t": "2026-12-21T04:31:32+03:00",
+   "subs": 97,
+   "views": 24757,
+   "eps": {
+    "Ixwk2FL60kw": 8965,
+    "SGbl689wejg": 6636,
+    "n92ZyajLqEI": 3346,
+    "hc1BZurOECQ": 1134,
+    "cO6x-VGAn9Q": 708,
+    "VqyP_tjvxF0": 1202,
+    "Xv6UJe9nz4I": 103,
+    "L4RAkPaUS3U": 364,
+    "yD0O3DseEns": 1323,
+    "By5CDHDFRE4": 970,
     "6ZE4VpM1goE": 6
    }
   }
