@@ -1,10 +1,10 @@
 {
- "updated_at": "2026-12-21T07:25:08+03:00",
+ "updated_at": "2026-12-21T07:38:43+03:00",
  "source": "GitHub Actions — YouTube API",
  "youtube": {
-  "subscribers": 97,
+  "subscribers": 98,
   "goal_subscribers": 1000,
-  "total_views": 24814,
+  "total_views": 24812,
   "goal_views": 25000,
   "total_likes": 556,
   "total_comments": 32,
@@ -18,8 +18,8 @@
     "comments": 9,
     "views_mark": 8948,
     "published_at": "2026-12-18T08:42:02Z",
-    "growth_24h": 84,
-    "vph": 132.4,
+    "growth_24h": 46,
+    "vph": 132.0,
     "outlier": 3.97
    },
    {
@@ -30,8 +30,8 @@
     "comments": 11,
     "views_mark": 6578,
     "published_at": "2026-12-18T08:15:25Z",
-    "growth_24h": 1967,
-    "vph": 97.6,
+    "growth_24h": 1970,
+    "vph": 97.3,
     "outlier": 2.95
    },
    {
@@ -42,8 +42,8 @@
     "comments": 2,
     "views_mark": 3304,
     "published_at": "2026-12-18T08:56:49Z",
-    "growth_24h": 406,
-    "vph": 49.9,
+    "growth_24h": 407,
+    "vph": 49.8,
     "outlier": 1.49
    },
    {
@@ -54,8 +54,8 @@
     "comments": 5,
     "views_mark": 1054,
     "published_at": "2026-12-19T09:45:17Z",
-    "growth_24h": 39,
-    "vph": 26.6,
+    "growth_24h": 29,
+    "vph": 26.5,
     "outlier": 0.5
    },
    {
@@ -67,7 +67,7 @@
     "views_mark": 703,
     "published_at": "2026-12-19T16:45:38Z",
     "growth_24h": 7,
-    "vph": 19.9,
+    "vph": 19.8,
     "outlier": 0.31
    },
    {
@@ -78,7 +78,7 @@
     "comments": 4,
     "views_mark": 1202,
     "published_at": "2026-12-18T11:04:51Z",
-    "growth_24h": 1103,
+    "growth_24h": 1102,
     "vph": 18.4,
     "outlier": 0.53
    },
@@ -90,7 +90,7 @@
     "comments": 0,
     "views_mark": 79,
     "published_at": "2026-12-18T09:12:27Z",
-    "growth_24h": 19,
+    "growth_24h": 18,
     "vph": 1.5,
     "outlier": 0.05
    },
@@ -114,8 +114,8 @@
     "comments": 1,
     "views_mark": 1265,
     "published_at": "2026-12-18T16:45:11Z",
-    "growth_24h": 1267,
-    "vph": 22.3,
+    "growth_24h": 1266,
+    "vph": 22.2,
     "outlier": 0.59
    },
    {
@@ -127,7 +127,7 @@
     "views_mark": 934,
     "published_at": "2026-12-20T09:45:34Z",
     "growth_24h": 971,
-    "vph": 52.0,
+    "vph": 51.4,
     "outlier": 0.43
    },
    {
@@ -150,6 +150,12 @@
  },
  "events_baseline": true,
  "events": [
+  {
+   "t": "2026-12-21T07:38:43+03:00",
+   "kind": "subs",
+   "cat": "win",
+   "text": "🎉 مشترك جديد! صار عدد المشتركين <b>98</b>"
+  },
   {
    "t": "2026-12-21T07:25:08+03:00",
    "kind": "views",
@@ -611,14 +617,6 @@
    "kind": "subs",
    "cat": "win",
    "text": "🎉 مشترك جديد! صار عدد المشتركين <b>89</b>"
-  },
-  {
-   "t": "2026-12-20T13:58:19+03:00",
-   "kind": "like",
-   "cat": "win",
-   "text": "❤️ إعجاب جديد على حلقة <b>مكة المكرمة</b>.",
-   "video_id": "Ixwk2FL60kw",
-   "url": "https://www.youtube.com/watch?v=Ixwk2FL60kw"
   }
  ],
  "tiktok": {
@@ -765,24 +763,6 @@
     "Ixwk2FL60kw": 8882,
     "SGbl689wejg": 4684,
     "n92ZyajLqEI": 2958,
-    "hc1BZurOECQ": 1096,
-    "cO6x-VGAn9Q": 703,
-    "VqyP_tjvxF0": 101,
-    "Xv6UJe9nz4I": 85,
-    "L4RAkPaUS3U": 81,
-    "yD0O3DseEns": 61,
-    "By5CDHDFRE4": 0,
-    "6ZE4VpM1goE": 0
-   }
-  },
-  {
-   "t": "2026-12-20T07:14:34+03:00",
-   "subs": 80,
-   "views": 18657,
-   "eps": {
-    "Ixwk2FL60kw": 8882,
-    "SGbl689wejg": 4684,
-    "n92ZyajLqEI": 2964,
     "hc1BZurOECQ": 1096,
     "cO6x-VGAn9Q": 703,
     "VqyP_tjvxF0": 101,
@@ -1607,6 +1587,24 @@
    "t": "2026-12-21T07:25:08+03:00",
    "subs": 97,
    "views": 24814,
+   "eps": {
+    "Ixwk2FL60kw": 8966,
+    "SGbl689wejg": 6651,
+    "n92ZyajLqEI": 3370,
+    "hc1BZurOECQ": 1135,
+    "cO6x-VGAn9Q": 710,
+    "VqyP_tjvxF0": 1204,
+    "Xv6UJe9nz4I": 104,
+    "L4RAkPaUS3U": 367,
+    "yD0O3DseEns": 1328,
+    "By5CDHDFRE4": 971,
+    "6ZE4VpM1goE": 6
+   }
+  },
+  {
+   "t": "2026-12-21T07:38:43+03:00",
+   "subs": 98,
+   "views": 24812,
    "eps": {
     "Ixwk2FL60kw": 8966,
     "SGbl689wejg": 6651,
