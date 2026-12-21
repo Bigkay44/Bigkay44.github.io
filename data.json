@@ -1,50 +1,50 @@
 {
- "updated_at": "2026-12-21T14:19:46+03:00",
+ "updated_at": "2026-12-21T14:58:41+03:00",
  "source": "GitHub Actions — YouTube API",
  "youtube": {
-  "subscribers": 103,
+  "subscribers": 104,
   "goal_subscribers": 1000,
-  "total_views": 25229,
+  "total_views": 25589,
   "goal_views": 25000,
-  "total_likes": 562,
-  "total_comments": 32,
+  "total_likes": 563,
+  "total_comments": 33,
   "growth_today": 817,
   "episodes": [
    {
     "city": "مكة المكرمة",
     "id": "Ixwk2FL60kw",
-    "views": 8968,
+    "views": 8972,
     "likes": 174,
     "comments": 9,
     "views_mark": 8948,
     "published_at": "2026-12-18T08:42:02Z",
-    "growth_24h": 41,
-    "vph": 120.2,
-    "outlier": 3.96
+    "growth_24h": 46,
+    "vph": 119.2,
+    "outlier": 3.95
    },
    {
     "city": "الرياض",
     "id": "SGbl689wejg",
-    "views": 6687,
+    "views": 6710,
     "likes": 111,
     "comments": 11,
     "views_mark": 6680,
     "published_at": "2026-12-18T08:15:25Z",
-    "growth_24h": 1399,
-    "vph": 89.1,
+    "growth_24h": 1413,
+    "vph": 88.6,
     "outlier": 2.95
    },
    {
     "city": "المدينة المنورة",
     "id": "n92ZyajLqEI",
-    "views": 3406,
-    "likes": 129,
+    "views": 3421,
+    "likes": 128,
     "comments": 2,
     "views_mark": 3406,
     "published_at": "2026-12-18T08:56:49Z",
-    "growth_24h": 366,
-    "vph": 45.8,
-    "outlier": 1.5
+    "growth_24h": 380,
+    "vph": 45.6,
+    "outlier": 1.51
    },
    {
     "city": "أبها",
@@ -55,7 +55,7 @@
     "views_mark": 1054,
     "published_at": "2026-12-19T09:45:17Z",
     "growth_24h": 35,
-    "vph": 23.2,
+    "vph": 22.9,
     "outlier": 0.51
    },
    {
@@ -67,7 +67,7 @@
     "views_mark": 703,
     "published_at": "2026-12-19T16:45:38Z",
     "growth_24h": 10,
-    "vph": 16.7,
+    "vph": 16.5,
     "outlier": 0.31
    },
    {
@@ -78,8 +78,8 @@
     "comments": 4,
     "views_mark": 1202,
     "published_at": "2026-12-18T11:04:51Z",
-    "growth_24h": 447,
-    "vph": 16.8,
+    "growth_24h": 352,
+    "vph": 16.6,
     "outlier": 0.53
    },
    {
@@ -97,50 +97,50 @@
    {
     "city": "الطائف",
     "id": "L4RAkPaUS3U",
-    "views": 369,
-    "likes": 10,
-    "comments": 0,
+    "views": 372,
+    "likes": 11,
+    "comments": 1,
     "views_mark": 367,
     "published_at": "2026-12-18T09:56:07Z",
-    "growth_24h": 92,
+    "growth_24h": 285,
     "vph": 5.0,
     "outlier": 0.16
    },
    {
     "city": "جدة",
     "id": "yD0O3DseEns",
-    "views": 1345,
-    "likes": 36,
+    "views": 1349,
+    "likes": 37,
     "comments": 1,
     "views_mark": 1265,
     "published_at": "2026-12-18T16:45:11Z",
-    "growth_24h": 415,
-    "vph": 20.2,
+    "growth_24h": 500,
+    "vph": 20.1,
     "outlier": 0.59
    },
    {
     "city": "رجال ألمع",
     "id": "By5CDHDFRE4",
-    "views": 977,
+    "views": 975,
     "likes": 12,
     "comments": 0,
     "views_mark": 934,
     "published_at": "2026-12-20T09:45:34Z",
-    "growth_24h": 211,
-    "vph": 38.2,
+    "growth_24h": 249,
+    "vph": 37.2,
     "outlier": 0.43
    },
    {
     "city": "النماص",
     "id": "6ZE4VpM1goE",
-    "views": 10,
+    "views": 15,
     "likes": 2,
     "comments": 0,
     "views_mark": 1,
     "published_at": "2026-12-20T16:45:07Z",
-    "growth_24h": 10,
-    "vph": 0.5,
-    "outlier": 0.0
+    "growth_24h": 15,
+    "vph": 0.8,
+    "outlier": 0.01
    }
   ],
   "next": {
@@ -150,6 +150,36 @@
  },
  "events_baseline": true,
  "events": [
+  {
+   "t": "2026-12-21T14:58:41+03:00",
+   "kind": "subs",
+   "cat": "win",
+   "text": "🎉 مشترك جديد! صار عدد المشتركين <b>104</b>"
+  },
+  {
+   "t": "2026-12-21T14:58:41+03:00",
+   "kind": "like",
+   "cat": "win",
+   "text": "❤️ إعجاب جديد على حلقة <b>الطائف</b>.",
+   "video_id": "L4RAkPaUS3U",
+   "url": "https://www.youtube.com/watch?v=L4RAkPaUS3U"
+  },
+  {
+   "t": "2026-12-21T14:58:41+03:00",
+   "kind": "comment",
+   "cat": "action",
+   "text": "💬 تعليق جديد من <b>@منيرهعلي-ك6ث</b> على حلقة <b>الطائف</b>: «❤❤❤❤❤❤❤😊😊😊😊😊😊»",
+   "video_id": "L4RAkPaUS3U",
+   "url": "https://www.youtube.com/watch?v=L4RAkPaUS3U"
+  },
+  {
+   "t": "2026-12-21T14:58:41+03:00",
+   "kind": "like",
+   "cat": "win",
+   "text": "❤️ إعجاب جديد على حلقة <b>جدة</b>.",
+   "video_id": "yD0O3DseEns",
+   "url": "https://www.youtube.com/watch?v=yD0O3DseEns"
+  },
   {
    "t": "2026-12-21T14:19:46+03:00",
    "kind": "like",
@@ -583,38 +613,6 @@
    "kind": "flow",
    "cat": "alert",
    "text": "⚠️ رصيد Flow يكفي <b>0 حلقات</b> فقط — يلزم قرار شحن أو خط احتياطي."
-  },
-  {
-   "t": "2026-12-20T16:26:42+03:00",
-   "kind": "views",
-   "cat": "win",
-   "text": "📈 حلقة <b>الرياض</b> زادت <b>101 مشاهدة</b> — وصلت 5564.",
-   "video_id": "SGbl689wejg",
-   "url": "https://www.youtube.com/watch?v=SGbl689wejg"
-  },
-  {
-   "t": "2026-12-20T16:26:42+03:00",
-   "kind": "views",
-   "cat": "win",
-   "text": "📈 حلقة <b>المدينة المنورة</b> زادت <b>102 مشاهدة</b> — وصلت 3060.",
-   "video_id": "n92ZyajLqEI",
-   "url": "https://www.youtube.com/watch?v=n92ZyajLqEI"
-  },
-  {
-   "t": "2026-12-20T16:26:42+03:00",
-   "kind": "like",
-   "cat": "win",
-   "text": "❤️ إعجاب جديد على حلقة <b>المدينة المنورة</b>.",
-   "video_id": "n92ZyajLqEI",
-   "url": "https://www.youtube.com/watch?v=n92ZyajLqEI"
-  },
-  {
-   "t": "2026-12-20T16:26:42+03:00",
-   "kind": "like",
-   "cat": "win",
-   "text": "❤️ إعجاب جديد على حلقة <b>حائل</b>.",
-   "video_id": "VqyP_tjvxF0",
-   "url": "https://www.youtube.com/watch?v=VqyP_tjvxF0"
   }
  ],
  "tiktok": {
@@ -894,60 +892,6 @@
     "L4RAkPaUS3U": 277,
     "yD0O3DseEns": 930,
     "By5CDHDFRE4": 766,
-    "6ZE4VpM1goE": 0
-   }
-  },
-  {
-   "t": "2026-12-20T14:20:08+03:00",
-   "subs": 91,
-   "views": 21955,
-   "eps": {
-    "Ixwk2FL60kw": 8927,
-    "SGbl689wejg": 5293,
-    "n92ZyajLqEI": 3040,
-    "hc1BZurOECQ": 1113,
-    "cO6x-VGAn9Q": 703,
-    "VqyP_tjvxF0": 764,
-    "Xv6UJe9nz4I": 92,
-    "L4RAkPaUS3U": 267,
-    "yD0O3DseEns": 930,
-    "By5CDHDFRE4": 826,
-    "6ZE4VpM1goE": 0
-   }
-  },
-  {
-   "t": "2026-12-20T14:24:43+03:00",
-   "subs": 91,
-   "views": 21979,
-   "eps": {
-    "Ixwk2FL60kw": 8924,
-    "SGbl689wejg": 5293,
-    "n92ZyajLqEI": 3040,
-    "hc1BZurOECQ": 1113,
-    "cO6x-VGAn9Q": 703,
-    "VqyP_tjvxF0": 764,
-    "Xv6UJe9nz4I": 92,
-    "L4RAkPaUS3U": 267,
-    "yD0O3DseEns": 930,
-    "By5CDHDFRE4": 826,
-    "6ZE4VpM1goE": 0
-   }
-  },
-  {
-   "t": "2026-12-20T14:50:49+03:00",
-   "subs": 91,
-   "views": 22063,
-   "eps": {
-    "Ixwk2FL60kw": 8927,
-    "SGbl689wejg": 5293,
-    "n92ZyajLqEI": 3041,
-    "hc1BZurOECQ": 1113,
-    "cO6x-VGAn9Q": 703,
-    "VqyP_tjvxF0": 859,
-    "Xv6UJe9nz4I": 92,
-    "L4RAkPaUS3U": 277,
-    "yD0O3DseEns": 932,
-    "By5CDHDFRE4": 826,
     "6ZE4VpM1goE": 0
    }
   },
@@ -1526,6 +1470,24 @@
     "By5CDHDFRE4": 977,
     "6ZE4VpM1goE": 10
    }
+  },
+  {
+   "t": "2026-12-21T14:58:41+03:00",
+   "subs": 104,
+   "views": 25589,
+   "eps": {
+    "Ixwk2FL60kw": 8972,
+    "SGbl689wejg": 6710,
+    "n92ZyajLqEI": 3421,
+    "hc1BZurOECQ": 1148,
+    "cO6x-VGAn9Q": 713,
+    "VqyP_tjvxF0": 1211,
+    "Xv6UJe9nz4I": 106,
+    "L4RAkPaUS3U": 372,
+    "yD0O3DseEns": 1349,
+    "By5CDHDFRE4": 975,
+    "6ZE4VpM1goE": 15
+   }
   }
  ],
  "flow": {
@@ -1543,6 +1505,15 @@
   "status": "تم التحديث"
  },
  "comments": [
+  {
+   "author": "@منيرهعلي-ك6ث",
+   "text": "❤❤❤❤❤❤❤😊😊😊😊😊😊",
+   "city": "الطائف",
+   "video_id": "L4RAkPaUS3U",
+   "cid": "UgxUZS_kcQbk10_7Swd4AaABAg",
+   "t": "2026-12-21T11:21:16Z",
+   "likes": 1
+  },
   {
    "author": "@MUHANNA169",
    "text": "حائل تكفة",
