@@ -1,10 +1,10 @@
 {
- "updated_at": "2026-12-22T23:02:01+03:00",
+ "updated_at": "2026-12-22T23:19:22+03:00",
  "source": "GitHub Actions — YouTube API",
  "youtube": {
   "subscribers": 116,
   "goal_subscribers": 1000,
-  "total_views": 28937,
+  "total_views": 28945,
   "goal_views": 25000,
   "total_likes": 586,
   "total_comments": 34,
@@ -13,13 +13,13 @@
    {
     "city": "مكة المكرمة",
     "id": "Ixwk2FL60kw",
-    "views": 8984,
+    "views": 8986,
     "likes": 174,
     "comments": 9,
     "views_mark": 8948,
     "published_at": "2026-12-18T08:42:02Z",
-    "growth_24h": 5,
-    "vph": 83.7,
+    "growth_24h": 7,
+    "vph": 83.5,
     "outlier": 3.78
    },
    {
@@ -31,19 +31,19 @@
     "views_mark": 6793,
     "published_at": "2026-12-18T08:15:25Z",
     "growth_24h": 73,
-    "vph": 63.8,
+    "vph": 63.7,
     "outlier": 2.9
    },
    {
     "city": "المدينة المنورة",
     "id": "n92ZyajLqEI",
-    "views": 3798,
+    "views": 3796,
     "likes": 136,
     "comments": 2,
     "views_mark": 3718,
     "published_at": "2026-12-18T08:56:49Z",
-    "growth_24h": 113,
-    "vph": 35.5,
+    "growth_24h": 111,
+    "vph": 35.4,
     "outlier": 1.6
    },
    {
@@ -55,7 +55,7 @@
     "views_mark": 1203,
     "published_at": "2026-12-19T09:45:17Z",
     "growth_24h": 22,
-    "vph": 15.1,
+    "vph": 15.0,
     "outlier": 0.52
    },
    {
@@ -115,19 +115,19 @@
     "views_mark": 1368,
     "published_at": "2026-12-18T16:45:11Z",
     "growth_24h": 28,
-    "vph": 14.0,
+    "vph": 13.9,
     "outlier": 0.58
    },
    {
     "city": "رجال ألمع",
     "id": "By5CDHDFRE4",
-    "views": 1328,
+    "views": 1325,
     "likes": 17,
     "comments": 0,
     "views_mark": 1268,
     "published_at": "2026-12-20T09:45:34Z",
-    "growth_24h": 347,
-    "vph": 22.8,
+    "growth_24h": 344,
+    "vph": 22.6,
     "outlier": 0.56
    },
    {
@@ -2440,6 +2440,24 @@
     "L4RAkPaUS3U": 393,
     "yD0O3DseEns": 1387,
     "By5CDHDFRE4": 1328,
+    "6ZE4VpM1goE": 47
+   }
+  },
+  {
+   "t": "2026-12-22T23:19:22+03:00",
+   "subs": 116,
+   "views": 28945,
+   "eps": {
+    "Ixwk2FL60kw": 8986,
+    "SGbl689wejg": 6881,
+    "n92ZyajLqEI": 3796,
+    "hc1BZurOECQ": 1240,
+    "cO6x-VGAn9Q": 725,
+    "VqyP_tjvxF0": 1240,
+    "Xv6UJe9nz4I": 118,
+    "L4RAkPaUS3U": 393,
+    "yD0O3DseEns": 1387,
+    "By5CDHDFRE4": 1325,
     "6ZE4VpM1goE": 47
    }
   }
