@@ -1,10 +1,10 @@
 {
- "updated_at": "2026-12-22T04:10:57+03:00",
+ "updated_at": "2026-12-22T05:08:14+03:00",
  "source": "GitHub Actions — YouTube API",
  "youtube": {
   "subscribers": 106,
   "goal_subscribers": 1000,
-  "total_views": 26887,
+  "total_views": 26903,
   "goal_views": 25000,
   "total_likes": 574,
   "total_comments": 34,
@@ -19,7 +19,7 @@
     "views_mark": 8948,
     "published_at": "2026-12-18T08:42:02Z",
     "growth_24h": 11,
-    "vph": 101.4,
+    "vph": 100.4,
     "outlier": 3.86
    },
    {
@@ -31,7 +31,7 @@
     "views_mark": 6793,
     "published_at": "2026-12-18T08:15:25Z",
     "growth_24h": 185,
-    "vph": 76.8,
+    "vph": 76.0,
     "outlier": 2.94
    },
    {
@@ -43,7 +43,7 @@
     "views_mark": 3718,
     "published_at": "2026-12-18T08:56:49Z",
     "growth_24h": 378,
-    "vph": 42.1,
+    "vph": 41.7,
     "outlier": 1.6
    },
    {
@@ -55,19 +55,19 @@
     "views_mark": 1203,
     "published_at": "2026-12-19T09:45:17Z",
     "growth_24h": 88,
-    "vph": 19.3,
+    "vph": 19.0,
     "outlier": 0.53
    },
    {
     "city": "خميس مشيط",
     "id": "cO6x-VGAn9Q",
-    "views": 721,
+    "views": 722,
     "likes": 10,
     "comments": 0,
     "views_mark": 703,
     "published_at": "2026-12-19T16:45:38Z",
-    "growth_24h": 12,
-    "vph": 12.8,
+    "growth_24h": 13,
+    "vph": 12.6,
     "outlier": 0.31
    },
    {
@@ -79,7 +79,7 @@
     "views_mark": 1202,
     "published_at": "2026-12-18T11:04:51Z",
     "growth_24h": 28,
-    "vph": 14.3,
+    "vph": 14.1,
     "outlier": 0.53
    },
    {
@@ -91,20 +91,20 @@
     "views_mark": 79,
     "published_at": "2026-12-18T09:12:27Z",
     "growth_24h": 8,
-    "vph": 1.3,
+    "vph": 1.2,
     "outlier": 0.05
    },
    {
     "city": "الطائف",
     "id": "L4RAkPaUS3U",
-    "views": 383,
+    "views": 384,
     "likes": 11,
     "comments": 1,
     "views_mark": 367,
     "published_at": "2026-12-18T09:56:07Z",
-    "growth_24h": 21,
+    "growth_24h": 22,
     "vph": 4.4,
-    "outlier": 0.16
+    "outlier": 0.17
    },
    {
     "city": "جدة",
@@ -115,7 +115,7 @@
     "views_mark": 1265,
     "published_at": "2026-12-18T16:45:11Z",
     "growth_24h": 40,
-    "vph": 16.9,
+    "vph": 16.7,
     "outlier": 0.59
    },
    {
@@ -127,7 +127,7 @@
     "views_mark": 934,
     "published_at": "2026-12-20T09:45:34Z",
     "growth_24h": 14,
-    "vph": 25.0,
+    "vph": 24.4,
     "outlier": 0.42
    },
    {
@@ -1976,6 +1976,24 @@
     "VqyP_tjvxF0": 1230,
     "Xv6UJe9nz4I": 111,
     "L4RAkPaUS3U": 383,
+    "yD0O3DseEns": 1363,
+    "By5CDHDFRE4": 984,
+    "6ZE4VpM1goE": 37
+   }
+  },
+  {
+   "t": "2026-12-22T05:08:14+03:00",
+   "subs": 106,
+   "views": 26903,
+   "eps": {
+    "Ixwk2FL60kw": 8976,
+    "SGbl689wejg": 6827,
+    "n92ZyajLqEI": 3718,
+    "hc1BZurOECQ": 1222,
+    "cO6x-VGAn9Q": 722,
+    "VqyP_tjvxF0": 1230,
+    "Xv6UJe9nz4I": 111,
+    "L4RAkPaUS3U": 384,
     "yD0O3DseEns": 1363,
     "By5CDHDFRE4": 984,
     "6ZE4VpM1goE": 37
