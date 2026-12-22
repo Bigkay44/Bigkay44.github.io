@@ -1,10 +1,10 @@
 {
- "updated_at": "2026-12-22T14:24:58+03:00",
+ "updated_at": "2026-12-22T14:58:32+03:00",
  "source": "GitHub Actions — YouTube API",
  "youtube": {
-  "subscribers": 107,
+  "subscribers": 108,
   "goal_subscribers": 1000,
-  "total_views": 27750,
+  "total_views": 27925,
   "goal_views": 25000,
   "total_likes": 583,
   "total_comments": 34,
@@ -13,49 +13,49 @@
    {
     "city": "مكة المكرمة",
     "id": "Ixwk2FL60kw",
-    "views": 8979,
+    "views": 8980,
     "likes": 174,
     "comments": 9,
     "views_mark": 8948,
     "published_at": "2026-12-18T08:42:02Z",
-    "growth_24h": 11,
-    "vph": 91.0,
+    "growth_24h": 12,
+    "vph": 90.5,
     "outlier": 3.8
    },
    {
     "city": "الرياض",
     "id": "SGbl689wejg",
-    "views": 6848,
+    "views": 6857,
     "likes": 112,
     "comments": 11,
     "views_mark": 6793,
     "published_at": "2026-12-18T08:15:25Z",
-    "growth_24h": 161,
-    "vph": 69.1,
+    "growth_24h": 170,
+    "vph": 68.8,
     "outlier": 2.9
    },
    {
     "city": "المدينة المنورة",
     "id": "n92ZyajLqEI",
-    "views": 3756,
+    "views": 3762,
     "likes": 136,
     "comments": 2,
     "views_mark": 3718,
     "published_at": "2026-12-18T08:56:49Z",
-    "growth_24h": 350,
-    "vph": 38.1,
+    "growth_24h": 356,
+    "vph": 38.0,
     "outlier": 1.59
    },
    {
     "city": "أبها",
     "id": "hc1BZurOECQ",
-    "views": 1231,
+    "views": 1232,
     "likes": 35,
     "comments": 5,
     "views_mark": 1203,
     "published_at": "2026-12-19T09:45:17Z",
-    "growth_24h": 83,
-    "vph": 16.7,
+    "growth_24h": 84,
+    "vph": 16.6,
     "outlier": 0.52
    },
    {
@@ -73,12 +73,12 @@
    {
     "city": "حائل",
     "id": "VqyP_tjvxF0",
-    "views": 1236,
+    "views": 1238,
     "likes": 40,
     "comments": 4,
     "views_mark": 1202,
     "published_at": "2026-12-18T11:04:51Z",
-    "growth_24h": 25,
+    "growth_24h": 27,
     "vph": 12.8,
     "outlier": 0.52
    },
@@ -91,18 +91,18 @@
     "views_mark": 79,
     "published_at": "2026-12-18T09:12:27Z",
     "growth_24h": 7,
-    "vph": 1.2,
+    "vph": 1.1,
     "outlier": 0.05
    },
    {
     "city": "الطائف",
     "id": "L4RAkPaUS3U",
-    "views": 388,
+    "views": 389,
     "likes": 11,
     "comments": 1,
     "views_mark": 367,
     "published_at": "2026-12-18T09:56:07Z",
-    "growth_24h": 19,
+    "growth_24h": 20,
     "vph": 4.0,
     "outlier": 0.16
    },
@@ -115,19 +115,19 @@
     "views_mark": 1368,
     "published_at": "2026-12-18T16:45:11Z",
     "growth_24h": 31,
-    "vph": 15.2,
+    "vph": 15.1,
     "outlier": 0.58
    },
    {
     "city": "رجال ألمع",
     "id": "By5CDHDFRE4",
-    "views": 1308,
+    "views": 1309,
     "likes": 16,
     "comments": 0,
     "views_mark": 1268,
     "published_at": "2026-12-20T09:45:34Z",
-    "growth_24h": 331,
-    "vph": 26.3,
+    "growth_24h": 332,
+    "vph": 26.1,
     "outlier": 0.55
    },
    {
@@ -150,6 +150,12 @@
  },
  "events_baseline": true,
  "events": [
+  {
+   "t": "2026-12-22T14:58:32+03:00",
+   "kind": "subs",
+   "cat": "win",
+   "text": "🎉 مشترك جديد! صار عدد المشتركين <b>108</b>"
+  },
   {
    "t": "2026-12-22T12:17:20+03:00",
    "kind": "views",
@@ -601,14 +607,6 @@
    "text": "❤️ إعجاب جديد على حلقة <b>مكة المكرمة</b>.",
    "video_id": "Ixwk2FL60kw",
    "url": "https://www.youtube.com/watch?v=Ixwk2FL60kw"
-  },
-  {
-   "t": "2026-12-21T02:20:05+03:00",
-   "kind": "views",
-   "cat": "win",
-   "text": "📈 حلقة <b>الرياض</b> زادت <b>205 مشاهدة</b> — وصلت 6578.",
-   "video_id": "SGbl689wejg",
-   "url": "https://www.youtube.com/watch?v=SGbl689wejg"
   }
  ],
  "tiktok": {
@@ -2304,6 +2302,24 @@
     "L4RAkPaUS3U": 388,
     "yD0O3DseEns": 1376,
     "By5CDHDFRE4": 1308,
+    "6ZE4VpM1goE": 43
+   }
+  },
+  {
+   "t": "2026-12-22T14:58:32+03:00",
+   "subs": 108,
+   "views": 27925,
+   "eps": {
+    "Ixwk2FL60kw": 8980,
+    "SGbl689wejg": 6857,
+    "n92ZyajLqEI": 3762,
+    "hc1BZurOECQ": 1232,
+    "cO6x-VGAn9Q": 723,
+    "VqyP_tjvxF0": 1238,
+    "Xv6UJe9nz4I": 113,
+    "L4RAkPaUS3U": 389,
+    "yD0O3DseEns": 1376,
+    "By5CDHDFRE4": 1309,
     "6ZE4VpM1goE": 43
    }
   }
