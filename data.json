@@ -1,36 +1,36 @@
 {
- "updated_at": "2026-12-23T02:41:06+03:00",
+ "updated_at": "2026-12-23T02:47:37+03:00",
  "source": "GitHub Actions — YouTube API",
  "youtube": {
   "subscribers": 116,
   "goal_subscribers": 1000,
-  "total_views": 29084,
+  "total_views": 29110,
   "goal_views": 25000,
-  "total_likes": 594,
+  "total_likes": 591,
   "total_comments": 34,
   "growth_today": 817,
   "episodes": [
    {
     "city": "مكة المكرمة",
     "id": "Ixwk2FL60kw",
-    "views": 8994,
-    "likes": 175,
+    "views": 8989,
+    "likes": 174,
     "comments": 9,
     "views_mark": 8948,
     "published_at": "2026-12-18T08:42:02Z",
-    "growth_24h": 18,
-    "vph": 81.0,
+    "growth_24h": 13,
+    "vph": 80.9,
     "outlier": 3.78
    },
    {
     "city": "الرياض",
     "id": "SGbl689wejg",
-    "views": 6891,
-    "likes": 114,
+    "views": 6888,
+    "likes": 113,
     "comments": 11,
     "views_mark": 6793,
     "published_at": "2026-12-18T08:15:25Z",
-    "growth_24h": 70,
+    "growth_24h": 67,
     "vph": 61.8,
     "outlier": 2.9
    },
@@ -50,12 +50,12 @@
     "city": "أبها",
     "id": "hc1BZurOECQ",
     "views": 1242,
-    "likes": 36,
+    "likes": 35,
     "comments": 5,
     "views_mark": 1203,
     "published_at": "2026-12-19T09:45:17Z",
     "growth_24h": 20,
-    "vph": 14.5,
+    "vph": 14.4,
     "outlier": 0.52
    },
    {
@@ -121,13 +121,13 @@
    {
     "city": "رجال ألمع",
     "id": "By5CDHDFRE4",
-    "views": 1329,
+    "views": 1330,
     "likes": 18,
     "comments": 0,
     "views_mark": 1268,
     "published_at": "2026-12-20T09:45:34Z",
-    "growth_24h": 346,
-    "vph": 21.5,
+    "growth_24h": 347,
+    "vph": 21.4,
     "outlier": 0.56
    },
    {
@@ -2448,6 +2448,24 @@
     "L4RAkPaUS3U": 394,
     "yD0O3DseEns": 1388,
     "By5CDHDFRE4": 1329,
+    "6ZE4VpM1goE": 49
+   }
+  },
+  {
+   "t": "2026-12-23T02:47:37+03:00",
+   "subs": 116,
+   "views": 29110,
+   "eps": {
+    "Ixwk2FL60kw": 8989,
+    "SGbl689wejg": 6888,
+    "n92ZyajLqEI": 3799,
+    "hc1BZurOECQ": 1242,
+    "cO6x-VGAn9Q": 727,
+    "VqyP_tjvxF0": 1242,
+    "Xv6UJe9nz4I": 119,
+    "L4RAkPaUS3U": 394,
+    "yD0O3DseEns": 1388,
+    "By5CDHDFRE4": 1330,
     "6ZE4VpM1goE": 49
    }
   }
