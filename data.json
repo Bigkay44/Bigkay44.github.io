@@ -1,10 +1,10 @@
 {
- "updated_at": "2026-12-22T11:12:50+03:00",
+ "updated_at": "2026-12-22T11:30:02+03:00",
  "source": "GitHub Actions — YouTube API",
  "youtube": {
   "subscribers": 107,
   "goal_subscribers": 1000,
-  "total_views": 26987,
+  "total_views": 26996,
   "goal_views": 25000,
   "total_likes": 584,
   "total_comments": 34,
@@ -19,7 +19,7 @@
     "views_mark": 8948,
     "published_at": "2026-12-18T08:42:02Z",
     "growth_24h": 13,
-    "vph": 94.0,
+    "vph": 93.7,
     "outlier": 3.85
    },
    {
@@ -31,43 +31,43 @@
     "views_mark": 6793,
     "published_at": "2026-12-18T08:15:25Z",
     "growth_24h": 181,
-    "vph": 71.4,
+    "vph": 71.2,
     "outlier": 2.94
    },
    {
     "city": "المدينة المنورة",
     "id": "n92ZyajLqEI",
-    "views": 3733,
-    "likes": 136,
+    "views": 3731,
+    "likes": 135,
     "comments": 2,
     "views_mark": 3718,
     "published_at": "2026-12-18T08:56:49Z",
-    "growth_24h": 354,
-    "vph": 39.2,
+    "growth_24h": 352,
+    "vph": 39.0,
     "outlier": 1.6
    },
    {
     "city": "أبها",
     "id": "hc1BZurOECQ",
-    "views": 1230,
+    "views": 1231,
     "likes": 35,
     "comments": 5,
     "views_mark": 1203,
     "published_at": "2026-12-19T09:45:17Z",
-    "growth_24h": 90,
-    "vph": 17.5,
+    "growth_24h": 91,
+    "vph": 17.4,
     "outlier": 0.53
    },
    {
     "city": "خميس مشيط",
     "id": "cO6x-VGAn9Q",
-    "views": 723,
+    "views": 722,
     "likes": 10,
     "comments": 0,
     "views_mark": 703,
     "published_at": "2026-12-19T16:45:38Z",
-    "growth_24h": 13,
-    "vph": 11.4,
+    "growth_24h": 12,
+    "vph": 11.3,
     "outlier": 0.31
    },
    {
@@ -79,7 +79,7 @@
     "views_mark": 1202,
     "published_at": "2026-12-18T11:04:51Z",
     "growth_24h": 25,
-    "vph": 13.3,
+    "vph": 13.2,
     "outlier": 0.53
    },
    {
@@ -109,37 +109,37 @@
    {
     "city": "جدة",
     "id": "yD0O3DseEns",
-    "views": 1375,
-    "likes": 37,
+    "views": 1376,
+    "likes": 38,
     "comments": 1,
     "views_mark": 1368,
     "published_at": "2026-12-18T16:45:11Z",
-    "growth_24h": 47,
+    "growth_24h": 48,
     "vph": 15.7,
     "outlier": 0.59
    },
    {
     "city": "رجال ألمع",
     "id": "By5CDHDFRE4",
-    "views": 989,
+    "views": 999,
     "likes": 18,
     "comments": 0,
     "views_mark": 934,
     "published_at": "2026-12-20T09:45:34Z",
-    "growth_24h": 18,
-    "vph": 21.3,
-    "outlier": 0.42
+    "growth_24h": 28,
+    "vph": 21.4,
+    "outlier": 0.43
    },
    {
     "city": "النماص",
     "id": "6ZE4VpM1goE",
-    "views": 42,
+    "views": 39,
     "likes": 3,
     "comments": 1,
     "views_mark": 1,
     "published_at": "2026-12-20T16:45:07Z",
-    "growth_24h": 36,
-    "vph": 1.1,
+    "growth_24h": 33,
+    "vph": 1.0,
     "outlier": 0.02
    }
   ],
@@ -150,6 +150,14 @@
  },
  "events_baseline": true,
  "events": [
+  {
+   "t": "2026-12-22T11:30:02+03:00",
+   "kind": "like",
+   "cat": "win",
+   "text": "❤️ إعجاب جديد على حلقة <b>جدة</b>.",
+   "video_id": "yD0O3DseEns",
+   "url": "https://www.youtube.com/watch?v=yD0O3DseEns"
+  },
   {
    "t": "2026-12-22T10:39:05+03:00",
    "kind": "like",
@@ -599,14 +607,6 @@
    "kind": "comment",
    "cat": "action",
    "text": "💬 تعليق جديد من <b>@JwMa-qu9ry</b> على حلقة <b>الرياض</b>: «🇨🇮🇨🇮»",
-   "video_id": "SGbl689wejg",
-   "url": "https://www.youtube.com/watch?v=SGbl689wejg"
-  },
-  {
-   "t": "2026-12-21T02:20:05+03:00",
-   "kind": "comment",
-   "cat": "action",
-   "text": "💬 تعليق جديد من <b>@faisalalobayian6708</b> على حلقة <b>الرياض</b>: «Kuwait 🇰🇼🇰🇼🇰🇼🇰🇼🇰🇼🇰🇼🇰🇼»",
    "video_id": "SGbl689wejg",
    "url": "https://www.youtube.com/watch?v=SGbl689wejg"
   }
@@ -2193,6 +2193,24 @@
     "yD0O3DseEns": 1375,
     "By5CDHDFRE4": 989,
     "6ZE4VpM1goE": 42
+   }
+  },
+  {
+   "t": "2026-12-22T11:30:02+03:00",
+   "subs": 107,
+   "views": 26996,
+   "eps": {
+    "Ixwk2FL60kw": 8979,
+    "SGbl689wejg": 6848,
+    "n92ZyajLqEI": 3731,
+    "hc1BZurOECQ": 1231,
+    "cO6x-VGAn9Q": 722,
+    "VqyP_tjvxF0": 1235,
+    "Xv6UJe9nz4I": 113,
+    "L4RAkPaUS3U": 388,
+    "yD0O3DseEns": 1376,
+    "By5CDHDFRE4": 999,
+    "6ZE4VpM1goE": 39
    }
   }
  ],
