@@ -664,8 +664,8 @@
   }
  ],
  "tiktok": {
-  "followers": 3,
-  "total_likes": 2,
+  "followers": 5,
+  "total_likes": 4,
   "status": "سليم — لا قيود",
   "videos": [
    {
@@ -691,11 +691,17 @@
     "views": 3,
     "shares": 0,
     "likes": 0
+   },
+   {
+    "city": "حائل",
+    "views": 64,
+    "shares": 0,
+    "likes": 2
    }
   ],
   "warmup": "جارية — إيقاف نشر مؤقت",
   "test": "بانتظار التحديد",
-  "checked_at": "2026-12-22T15:40:00+03:00",
+  "checked_at": "2026-12-23T09:40:00+03:00",
   "by": "سعود، مسؤول تيك توك"
  },
  "x": {
