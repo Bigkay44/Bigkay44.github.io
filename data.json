@@ -1,12 +1,12 @@
 {
- "updated_at": "2026-12-23T08:34:43+03:00",
+ "updated_at": "2026-12-23T09:10:29+03:00",
  "source": "GitHub Actions — YouTube API",
  "youtube": {
   "subscribers": 116,
   "goal_subscribers": 1000,
-  "total_views": 29193,
+  "total_views": 29202,
   "goal_views": 25000,
-  "total_likes": 687,
+  "total_likes": 688,
   "total_comments": 41,
   "growth_today": 817,
   "episodes": [
@@ -18,8 +18,8 @@
     "comments": 9,
     "views_mark": 8948,
     "published_at": "2026-12-18T08:42:02Z",
-    "growth_24h": 29,
-    "vph": 77.0,
+    "growth_24h": 28,
+    "vph": 76.7,
     "outlier": 4.63
    },
    {
@@ -30,20 +30,20 @@
     "comments": 11,
     "views_mark": 6899,
     "published_at": "2026-12-18T08:15:25Z",
-    "growth_24h": 75,
-    "vph": 58.9,
+    "growth_24h": 73,
+    "vph": 58.6,
     "outlier": 3.55
    },
    {
     "city": "المدينة المنورة",
     "id": "n92ZyajLqEI",
-    "views": 3799,
+    "views": 3804,
     "likes": 136,
     "comments": 2,
     "views_mark": 3718,
     "published_at": "2026-12-18T08:56:49Z",
-    "growth_24h": 68,
-    "vph": 32.6,
+    "growth_24h": 73,
+    "vph": 32.4,
     "outlier": 1.95
    },
    {
@@ -61,14 +61,14 @@
    {
     "city": "خميس مشيط",
     "id": "cO6x-VGAn9Q",
-    "views": 729,
-    "likes": 10,
+    "views": 731,
+    "likes": 11,
     "comments": 0,
     "views_mark": 703,
     "published_at": "2026-12-19T16:45:38Z",
-    "growth_24h": 7,
+    "growth_24h": 9,
     "vph": 8.6,
-    "outlier": 0.37
+    "outlier": 0.38
    },
    {
     "city": "حائل",
@@ -79,7 +79,7 @@
     "views_mark": 1202,
     "published_at": "2026-12-18T11:04:51Z",
     "growth_24h": 14,
-    "vph": 10.9,
+    "vph": 10.8,
     "outlier": 0.64
    },
    {
@@ -114,8 +114,8 @@
     "comments": 1,
     "views_mark": 1368,
     "published_at": "2026-12-18T16:45:11Z",
-    "growth_24h": 22,
-    "vph": 12.8,
+    "growth_24h": 27,
+    "vph": 12.7,
     "outlier": 0.71
    },
    {
@@ -126,8 +126,8 @@
     "comments": 0,
     "views_mark": 1268,
     "published_at": "2026-12-20T09:45:34Z",
-    "growth_24h": 347,
-    "vph": 19.6,
+    "growth_24h": 345,
+    "vph": 19.5,
     "outlier": 0.68
    },
    {
@@ -138,8 +138,8 @@
     "comments": 1,
     "views_mark": 1,
     "published_at": "2026-12-20T16:45:07Z",
-    "growth_24h": 15,
-    "vph": 0.9,
+    "growth_24h": 14,
+    "vph": 0.8,
     "outlier": 0.03
    },
    {
@@ -151,43 +151,43 @@
     "views_mark": 1318,
     "published_at": "2026-12-21T09:45:27Z",
     "growth_24h": null,
-    "vph": 30.8,
+    "vph": 30.3,
     "outlier": 0.69
    },
    {
     "city": "محايل عسير",
     "id": "zkckgAmNsU8",
-    "views": 34,
+    "views": 37,
     "likes": 5,
     "comments": 2,
     "views_mark": 9,
     "published_at": "2026-12-21T17:33:58Z",
     "growth_24h": null,
-    "vph": 0.9,
+    "vph": 1.0,
     "outlier": 0.02
    },
    {
     "city": "الباحة",
     "id": "U5ihJXYO86g",
-    "views": 1478,
+    "views": 1492,
     "likes": 48,
     "comments": 1,
     "views_mark": 1477,
     "published_at": "2026-12-22T09:45:22Z",
     "growth_24h": null,
-    "vph": 74.6,
-    "outlier": 0.76
+    "vph": 73.1,
+    "outlier": 0.77
    },
    {
     "city": "الخبر",
     "id": "ATSIikGedCA",
-    "views": 99,
+    "views": 100,
     "likes": 5,
     "comments": 3,
     "views_mark": 99,
     "published_at": "2026-12-22T16:45:10Z",
     "growth_24h": null,
-    "vph": 7.7,
+    "vph": 7.5,
     "outlier": 0.05
    }
   ],
@@ -198,6 +198,14 @@
  },
  "events_baseline": true,
  "events": [
+  {
+   "t": "2026-12-23T09:10:29+03:00",
+   "kind": "like",
+   "cat": "win",
+   "text": "❤️ إعجاب جديد على حلقة <b>خميس مشيط</b>.",
+   "video_id": "cO6x-VGAn9Q",
+   "url": "https://www.youtube.com/watch?v=cO6x-VGAn9Q"
+  },
   {
    "t": "2026-12-23T08:34:43+03:00",
    "kind": "like",
@@ -653,14 +661,6 @@
    "text": "❤️ +2 إعجاب جديد على حلقة <b>المدينة المنورة</b>.",
    "video_id": "n92ZyajLqEI",
    "url": "https://www.youtube.com/watch?v=n92ZyajLqEI"
-  },
-  {
-   "t": "2026-12-21T20:05:12+03:00",
-   "kind": "views",
-   "cat": "win",
-   "text": "📈 حلقة <b>الرياض</b> زادت <b>113 مشاهدة</b> — وصلت 6793.",
-   "video_id": "SGbl689wejg",
-   "url": "https://www.youtube.com/watch?v=SGbl689wejg"
   }
  ],
  "tiktok": {
@@ -1569,24 +1569,6 @@
     "yD0O3DseEns": 1363,
     "By5CDHDFRE4": 984,
     "6ZE4VpM1goE": 38
-   }
-  },
-  {
-   "t": "2026-12-22T08:21:56+03:00",
-   "subs": 106,
-   "views": 26923,
-   "eps": {
-    "Ixwk2FL60kw": 8976,
-    "SGbl689wejg": 6831,
-    "n92ZyajLqEI": 3731,
-    "hc1BZurOECQ": 1227,
-    "cO6x-VGAn9Q": 722,
-    "VqyP_tjvxF0": 1231,
-    "Xv6UJe9nz4I": 111,
-    "L4RAkPaUS3U": 385,
-    "yD0O3DseEns": 1368,
-    "By5CDHDFRE4": 984,
-    "6ZE4VpM1goE": 37
    }
   },
   {
@@ -2651,6 +2633,28 @@
     "zkckgAmNsU8": 34,
     "U5ihJXYO86g": 1478,
     "ATSIikGedCA": 99
+   }
+  },
+  {
+   "t": "2026-12-23T09:10:29+03:00",
+   "subs": 116,
+   "views": 29202,
+   "eps": {
+    "Ixwk2FL60kw": 9005,
+    "SGbl689wejg": 6906,
+    "n92ZyajLqEI": 3804,
+    "hc1BZurOECQ": 1244,
+    "cO6x-VGAn9Q": 731,
+    "VqyP_tjvxF0": 1245,
+    "Xv6UJe9nz4I": 119,
+    "L4RAkPaUS3U": 398,
+    "yD0O3DseEns": 1390,
+    "By5CDHDFRE4": 1331,
+    "6ZE4VpM1goE": 52,
+    "y9tCiRjAZvc": 1348,
+    "zkckgAmNsU8": 37,
+    "U5ihJXYO86g": 1492,
+    "ATSIikGedCA": 100
    }
   }
  ],
