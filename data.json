@@ -1,10 +1,10 @@
 {
- "updated_at": "2026-12-23T07:36:22+03:00",
+ "updated_at": "2026-12-23T07:45:00+03:00",
  "source": "GitHub Actions — YouTube API",
  "youtube": {
   "subscribers": 116,
   "goal_subscribers": 1000,
-  "total_views": 29169,
+  "total_views": 29165,
   "goal_views": 25000,
   "total_likes": 687,
   "total_comments": 41,
@@ -19,7 +19,7 @@
     "views_mark": 8948,
     "published_at": "2026-12-18T08:42:02Z",
     "growth_24h": 28,
-    "vph": 77.7,
+    "vph": 77.6,
     "outlier": 4.63
    },
    {
@@ -31,7 +31,7 @@
     "views_mark": 6899,
     "published_at": "2026-12-18T08:15:25Z",
     "growth_24h": 66,
-    "vph": 59.3,
+    "vph": 59.2,
     "outlier": 3.55
    },
    {
@@ -121,14 +121,14 @@
    {
     "city": "رجال ألمع",
     "id": "By5CDHDFRE4",
-    "views": 1331,
-    "likes": 18,
+    "views": 1332,
+    "likes": 19,
     "comments": 0,
     "views_mark": 1268,
     "published_at": "2026-12-20T09:45:34Z",
-    "growth_24h": 345,
+    "growth_24h": 346,
     "vph": 19.9,
-    "outlier": 0.68
+    "outlier": 0.69
    },
    {
     "city": "النماص",
@@ -145,13 +145,13 @@
    {
     "city": "تنومة",
     "id": "y9tCiRjAZvc",
-    "views": 1348,
-    "likes": 31,
+    "views": 1347,
+    "likes": 30,
     "comments": 1,
     "views_mark": 1318,
     "published_at": "2026-12-21T09:45:27Z",
     "growth_24h": null,
-    "vph": 31.5,
+    "vph": 31.3,
     "outlier": 0.69
    },
    {
@@ -175,7 +175,7 @@
     "views_mark": 1477,
     "published_at": "2026-12-22T09:45:22Z",
     "growth_24h": null,
-    "vph": 78.4,
+    "vph": 77.8,
     "outlier": 0.76
    },
    {
@@ -187,7 +187,7 @@
     "views_mark": 99,
     "published_at": "2026-12-22T16:45:10Z",
     "growth_24h": null,
-    "vph": 8.4,
+    "vph": 8.3,
     "outlier": 0.05
    }
   ],
@@ -198,6 +198,14 @@
  },
  "events_baseline": true,
  "events": [
+  {
+   "t": "2026-12-23T07:45:00+03:00",
+   "kind": "like",
+   "cat": "win",
+   "text": "❤️ إعجاب جديد على حلقة <b>رجال ألمع</b>.",
+   "video_id": "By5CDHDFRE4",
+   "url": "https://www.youtube.com/watch?v=By5CDHDFRE4"
+  },
   {
    "t": "2026-12-23T07:36:22+03:00",
    "kind": "like",
@@ -651,14 +659,6 @@
    "kind": "subs",
    "cat": "win",
    "text": "🎉 مشترك جديد! صار عدد المشتركين <b>107</b>"
-  },
-  {
-   "t": "2026-12-21T19:45:06+03:00",
-   "kind": "like",
-   "cat": "win",
-   "text": "❤️ إعجاب جديد على حلقة <b>المدينة المنورة</b>.",
-   "video_id": "n92ZyajLqEI",
-   "url": "https://www.youtube.com/watch?v=n92ZyajLqEI"
   }
  ],
  "tiktok": {
@@ -2598,6 +2598,28 @@
     "By5CDHDFRE4": 1331,
     "6ZE4VpM1goE": 51,
     "y9tCiRjAZvc": 1348,
+    "zkckgAmNsU8": 34,
+    "U5ihJXYO86g": 1478,
+    "ATSIikGedCA": 99
+   }
+  },
+  {
+   "t": "2026-12-23T07:45:00+03:00",
+   "subs": 116,
+   "views": 29165,
+   "eps": {
+    "Ixwk2FL60kw": 9005,
+    "SGbl689wejg": 6899,
+    "n92ZyajLqEI": 3799,
+    "hc1BZurOECQ": 1244,
+    "cO6x-VGAn9Q": 729,
+    "VqyP_tjvxF0": 1242,
+    "Xv6UJe9nz4I": 119,
+    "L4RAkPaUS3U": 398,
+    "yD0O3DseEns": 1389,
+    "By5CDHDFRE4": 1332,
+    "6ZE4VpM1goE": 51,
+    "y9tCiRjAZvc": 1347,
     "zkckgAmNsU8": 34,
     "U5ihJXYO86g": 1478,
     "ATSIikGedCA": 99
