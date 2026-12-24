@@ -1,10 +1,10 @@
 {
- "updated_at": "2026-12-24T21:22:18+03:00",
+ "updated_at": "2026-12-24T21:38:05+03:00",
  "source": "GitHub Actions — YouTube API",
  "youtube": {
   "subscribers": 118,
   "goal_subscribers": 1000,
-  "total_views": 31056,
+  "total_views": 31073,
   "goal_views": 25000,
   "total_likes": 699,
   "total_comments": 43,
@@ -19,7 +19,7 @@
     "views_mark": 9302,
     "published_at": "2026-12-18T08:42:02Z",
     "growth_24h": 175,
-    "vph": 60.6,
+    "vph": 60.5,
     "outlier": 4.67
    },
    {
@@ -31,7 +31,7 @@
     "views_mark": 7001,
     "published_at": "2026-12-18T08:15:25Z",
     "growth_24h": 61,
-    "vph": 45.7,
+    "vph": 45.6,
     "outlier": 3.52
    },
    {
@@ -175,7 +175,7 @@
     "views_mark": 1581,
     "published_at": "2026-12-22T09:45:22Z",
     "growth_24h": 54,
-    "vph": 28.1,
+    "vph": 28.0,
     "outlier": 0.8
    },
    {
@@ -187,7 +187,7 @@
     "views_mark": 99,
     "published_at": "2026-12-22T16:45:10Z",
     "growth_24h": 10,
-    "vph": 2.3,
+    "vph": 2.2,
     "outlier": 0.06
    }
   ],
@@ -3585,6 +3585,28 @@
    "t": "2026-12-24T21:22:18+03:00",
    "subs": 118,
    "views": 31056,
+   "eps": {
+    "Ixwk2FL60kw": 9318,
+    "SGbl689wejg": 7040,
+    "n92ZyajLqEI": 3824,
+    "hc1BZurOECQ": 1264,
+    "cO6x-VGAn9Q": 743,
+    "VqyP_tjvxF0": 1258,
+    "Xv6UJe9nz4I": 133,
+    "L4RAkPaUS3U": 415,
+    "yD0O3DseEns": 1419,
+    "By5CDHDFRE4": 1343,
+    "6ZE4VpM1goE": 62,
+    "y9tCiRjAZvc": 1379,
+    "zkckgAmNsU8": 58,
+    "U5ihJXYO86g": 1590,
+    "ATSIikGedCA": 112
+   }
+  },
+  {
+   "t": "2026-12-24T21:38:05+03:00",
+   "subs": 118,
+   "views": 31073,
    "eps": {
     "Ixwk2FL60kw": 9318,
     "SGbl689wejg": 7040,
