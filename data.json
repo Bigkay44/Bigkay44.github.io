@@ -1,10 +1,10 @@
 {
- "updated_at": "2026-12-25T02:25:36+03:00",
+ "updated_at": "2026-12-25T02:52:10+03:00",
  "source": "GitHub Actions — YouTube API",
  "youtube": {
   "subscribers": 120,
   "goal_subscribers": 1000,
-  "total_views": 31285,
+  "total_views": 31325,
   "goal_views": 25000,
   "total_likes": 702,
   "total_comments": 43,
@@ -13,12 +13,12 @@
    {
     "city": "مكة المكرمة",
     "id": "Ixwk2FL60kw",
-    "views": 9435,
+    "views": 9461,
     "likes": 182,
     "comments": 11,
     "views_mark": 9419,
     "published_at": "2026-12-18T08:42:02Z",
-    "growth_24h": 279,
+    "growth_24h": 304,
     "vph": 59.4,
     "outlier": 4.7
    },
@@ -30,19 +30,19 @@
     "comments": 11,
     "views_mark": 7001,
     "published_at": "2026-12-18T08:15:25Z",
-    "growth_24h": 78,
-    "vph": 44.4,
-    "outlier": 3.52
+    "growth_24h": 70,
+    "vph": 44.3,
+    "outlier": 3.51
    },
    {
     "city": "المدينة المنورة",
     "id": "n92ZyajLqEI",
-    "views": 3826,
+    "views": 3827,
     "likes": 136,
     "comments": 2,
     "views_mark": 3819,
     "published_at": "2026-12-18T08:56:49Z",
-    "growth_24h": 14,
+    "growth_24h": 16,
     "vph": 24.1,
     "outlier": 1.9
    },
@@ -54,44 +54,44 @@
     "comments": 5,
     "views_mark": 1203,
     "published_at": "2026-12-19T09:45:17Z",
-    "growth_24h": 8,
-    "vph": 9.5,
+    "growth_24h": 10,
+    "vph": 9.4,
     "outlier": 0.63
    },
    {
     "city": "خميس مشيط",
     "id": "cO6x-VGAn9Q",
-    "views": 746,
+    "views": 747,
     "likes": 11,
     "comments": 0,
     "views_mark": 703,
     "published_at": "2026-12-19T16:45:38Z",
-    "growth_24h": 9,
+    "growth_24h": 11,
     "vph": 5.9,
     "outlier": 0.37
    },
    {
     "city": "حائل",
     "id": "VqyP_tjvxF0",
-    "views": 1258,
+    "views": 1261,
     "likes": 41,
     "comments": 4,
     "views_mark": 1202,
     "published_at": "2026-12-18T11:04:51Z",
-    "growth_24h": 8,
+    "growth_24h": 12,
     "vph": 8.0,
     "outlier": 0.63
    },
    {
     "city": "العلا",
     "id": "Xv6UJe9nz4I",
-    "views": 135,
+    "views": 133,
     "likes": 9,
     "comments": 0,
     "views_mark": 79,
     "published_at": "2026-12-18T09:12:27Z",
-    "growth_24h": 10,
-    "vph": 0.9,
+    "growth_24h": 8,
+    "vph": 0.8,
     "outlier": 0.07
    },
    {
@@ -102,7 +102,7 @@
     "comments": 1,
     "views_mark": 367,
     "published_at": "2026-12-18T09:56:07Z",
-    "growth_24h": 11,
+    "growth_24h": 10,
     "vph": 2.6,
     "outlier": 0.21
    },
@@ -114,7 +114,7 @@
     "comments": 1,
     "views_mark": 1368,
     "published_at": "2026-12-18T16:45:11Z",
-    "growth_24h": 24,
+    "growth_24h": 9,
     "vph": 9.4,
     "outlier": 0.71
    },
@@ -126,14 +126,14 @@
     "comments": 0,
     "views_mark": 1268,
     "published_at": "2026-12-20T09:45:34Z",
-    "growth_24h": 9,
-    "vph": 12.3,
+    "growth_24h": 10,
+    "vph": 12.2,
     "outlier": 0.67
    },
    {
     "city": "النماص",
     "id": "6ZE4VpM1goE",
-    "views": 63,
+    "views": 64,
     "likes": 4,
     "comments": 1,
     "views_mark": 1,
@@ -145,24 +145,24 @@
    {
     "city": "تنومة",
     "id": "y9tCiRjAZvc",
-    "views": 1381,
+    "views": 1382,
     "likes": 32,
     "comments": 1,
     "views_mark": 1318,
     "published_at": "2026-12-21T09:45:27Z",
-    "growth_24h": 11,
-    "vph": 16.1,
+    "growth_24h": 12,
+    "vph": 16.0,
     "outlier": 0.69
    },
    {
     "city": "محايل عسير",
     "id": "zkckgAmNsU8",
-    "views": 62,
+    "views": 63,
     "likes": 6,
     "comments": 2,
     "views_mark": 9,
     "published_at": "2026-12-21T17:33:58Z",
-    "growth_24h": 16,
+    "growth_24h": 18,
     "vph": 0.8,
     "outlier": 0.03
    },
@@ -175,18 +175,18 @@
     "views_mark": 1581,
     "published_at": "2026-12-22T09:45:22Z",
     "growth_24h": 47,
-    "vph": 26.0,
+    "vph": 25.8,
     "outlier": 0.8
    },
    {
     "city": "الخبر",
     "id": "ATSIikGedCA",
-    "views": 115,
+    "views": 116,
     "likes": 5,
     "comments": 3,
     "views_mark": 99,
     "published_at": "2026-12-22T16:45:10Z",
-    "growth_24h": 12,
+    "growth_24h": 13,
     "vph": 2.1,
     "outlier": 0.06
    }
@@ -2414,50 +2414,6 @@
    }
   },
   {
-   "t": "2026-12-24T02:06:18+03:00",
-   "subs": 117,
-   "views": 30453,
-   "eps": {
-    "Ixwk2FL60kw": 9156,
-    "SGbl689wejg": 6986,
-    "n92ZyajLqEI": 3812,
-    "hc1BZurOECQ": 1257,
-    "cO6x-VGAn9Q": 737,
-    "VqyP_tjvxF0": 1250,
-    "Xv6UJe9nz4I": 125,
-    "L4RAkPaUS3U": 406,
-    "yD0O3DseEns": 1396,
-    "By5CDHDFRE4": 1337,
-    "6ZE4VpM1goE": 57,
-    "y9tCiRjAZvc": 1370,
-    "zkckgAmNsU8": 46,
-    "U5ihJXYO86g": 1554,
-    "ATSIikGedCA": 103
-   }
-  },
-  {
-   "t": "2026-12-24T02:40:25+03:00",
-   "subs": 117,
-   "views": 30481,
-   "eps": {
-    "Ixwk2FL60kw": 9152,
-    "SGbl689wejg": 6986,
-    "n92ZyajLqEI": 3811,
-    "hc1BZurOECQ": 1255,
-    "cO6x-VGAn9Q": 736,
-    "VqyP_tjvxF0": 1249,
-    "Xv6UJe9nz4I": 124,
-    "L4RAkPaUS3U": 406,
-    "yD0O3DseEns": 1395,
-    "By5CDHDFRE4": 1336,
-    "6ZE4VpM1goE": 58,
-    "y9tCiRjAZvc": 1366,
-    "zkckgAmNsU8": 45,
-    "U5ihJXYO86g": 1554,
-    "ATSIikGedCA": 106
-   }
-  },
-  {
    "t": "2026-12-24T02:43:08+03:00",
    "subs": 117,
    "views": 30523,
@@ -3665,6 +3621,28 @@
     "zkckgAmNsU8": 62,
     "U5ihJXYO86g": 1601,
     "ATSIikGedCA": 115
+   }
+  },
+  {
+   "t": "2026-12-25T02:52:10+03:00",
+   "subs": 120,
+   "views": 31325,
+   "eps": {
+    "Ixwk2FL60kw": 9461,
+    "SGbl689wejg": 7064,
+    "n92ZyajLqEI": 3827,
+    "hc1BZurOECQ": 1265,
+    "cO6x-VGAn9Q": 747,
+    "VqyP_tjvxF0": 1261,
+    "Xv6UJe9nz4I": 133,
+    "L4RAkPaUS3U": 417,
+    "yD0O3DseEns": 1420,
+    "By5CDHDFRE4": 1346,
+    "6ZE4VpM1goE": 64,
+    "y9tCiRjAZvc": 1382,
+    "zkckgAmNsU8": 63,
+    "U5ihJXYO86g": 1601,
+    "ATSIikGedCA": 116
    }
   }
  ],
