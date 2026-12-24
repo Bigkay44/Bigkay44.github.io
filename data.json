@@ -1,10 +1,10 @@
 {
- "updated_at": "2026-12-24T14:13:11+03:00",
+ "updated_at": "2026-12-24T14:50:14+03:00",
  "source": "GitHub Actions — YouTube API",
  "youtube": {
-  "subscribers": 117,
+  "subscribers": 118,
   "goal_subscribers": 1000,
-  "total_views": 30813,
+  "total_views": 30855,
   "goal_views": 25000,
   "total_likes": 697,
   "total_comments": 43,
@@ -13,37 +13,37 @@
    {
     "city": "مكة المكرمة",
     "id": "Ixwk2FL60kw",
-    "views": 9264,
+    "views": 9262,
     "likes": 178,
     "comments": 11,
     "views_mark": 9174,
     "published_at": "2026-12-18T08:42:02Z",
-    "growth_24h": 227,
-    "vph": 63.2,
-    "outlier": 4.66
+    "growth_24h": 203,
+    "vph": 62.9,
+    "outlier": 4.65
    },
    {
     "city": "الرياض",
     "id": "SGbl689wejg",
-    "views": 7017,
+    "views": 7023,
     "likes": 115,
     "comments": 11,
     "views_mark": 7001,
     "published_at": "2026-12-18T08:15:25Z",
-    "growth_24h": 97,
-    "vph": 47.7,
+    "growth_24h": 113,
+    "vph": 47.6,
     "outlier": 3.53
    },
    {
     "city": "المدينة المنورة",
     "id": "n92ZyajLqEI",
-    "views": 3822,
+    "views": 3819,
     "likes": 136,
     "comments": 2,
     "views_mark": 3819,
     "published_at": "2026-12-18T08:56:49Z",
-    "growth_24h": 16,
-    "vph": 26.1,
+    "growth_24h": 13,
+    "vph": 26.0,
     "outlier": 1.92
    },
    {
@@ -54,20 +54,20 @@
     "comments": 5,
     "views_mark": 1203,
     "published_at": "2026-12-19T09:45:17Z",
-    "growth_24h": 11,
-    "vph": 10.4,
+    "growth_24h": 12,
+    "vph": 10.3,
     "outlier": 0.63
    },
    {
     "city": "خميس مشيط",
     "id": "cO6x-VGAn9Q",
-    "views": 741,
+    "views": 740,
     "likes": 11,
     "comments": 0,
     "views_mark": 703,
     "published_at": "2026-12-19T16:45:38Z",
-    "growth_24h": 8,
-    "vph": 6.5,
+    "growth_24h": 7,
+    "vph": 6.4,
     "outlier": 0.37
    },
    {
@@ -85,14 +85,14 @@
    {
     "city": "العلا",
     "id": "Xv6UJe9nz4I",
-    "views": 129,
+    "views": 131,
     "likes": 9,
     "comments": 0,
     "views_mark": 79,
     "published_at": "2026-12-18T09:12:27Z",
-    "growth_24h": 8,
+    "growth_24h": 10,
     "vph": 0.9,
-    "outlier": 0.06
+    "outlier": 0.07
    },
    {
     "city": "الطائف",
@@ -121,24 +121,24 @@
    {
     "city": "رجال ألمع",
     "id": "By5CDHDFRE4",
-    "views": 1341,
+    "views": 1340,
     "likes": 19,
     "comments": 0,
     "views_mark": 1268,
     "published_at": "2026-12-20T09:45:34Z",
-    "growth_24h": 6,
-    "vph": 13.8,
+    "growth_24h": 5,
+    "vph": 13.7,
     "outlier": 0.67
    },
    {
     "city": "النماص",
     "id": "6ZE4VpM1goE",
-    "views": 60,
+    "views": 61,
     "likes": 4,
     "comments": 1,
     "views_mark": 1,
     "published_at": "2026-12-20T16:45:07Z",
-    "growth_24h": 6,
+    "growth_24h": 7,
     "vph": 0.7,
     "outlier": 0.03
    },
@@ -150,8 +150,8 @@
     "comments": 1,
     "views_mark": 1318,
     "published_at": "2026-12-21T09:45:27Z",
-    "growth_24h": 23,
-    "vph": 18.8,
+    "growth_24h": 21,
+    "vph": 18.6,
     "outlier": 0.69
    },
    {
@@ -162,20 +162,20 @@
     "comments": 2,
     "views_mark": 9,
     "published_at": "2026-12-21T17:33:58Z",
-    "growth_24h": 14,
+    "growth_24h": 15,
     "vph": 0.9,
     "outlier": 0.03
    },
    {
     "city": "الباحة",
     "id": "U5ihJXYO86g",
-    "views": 1568,
+    "views": 1581,
     "likes": 52,
     "comments": 1,
-    "views_mark": 1477,
+    "views_mark": 1581,
     "published_at": "2026-12-22T09:45:22Z",
-    "growth_24h": 54,
-    "vph": 31.7,
+    "growth_24h": 67,
+    "vph": 31.6,
     "outlier": 0.79
    },
    {
@@ -198,6 +198,20 @@
  },
  "events_baseline": true,
  "events": [
+  {
+   "t": "2026-12-24T14:50:14+03:00",
+   "kind": "subs",
+   "cat": "win",
+   "text": "🎉 مشترك جديد! صار عدد المشتركين <b>118</b>"
+  },
+  {
+   "t": "2026-12-24T14:50:14+03:00",
+   "kind": "views",
+   "cat": "win",
+   "text": "📈 حلقة <b>الباحة</b> زادت <b>104 مشاهدة</b> — وصلت 1581.",
+   "video_id": "U5ihJXYO86g",
+   "url": "https://www.youtube.com/watch?v=U5ihJXYO86g"
+  },
   {
    "t": "2026-12-24T14:09:38+03:00",
    "kind": "like",
@@ -649,18 +663,6 @@
    "kind": "subs",
    "cat": "win",
    "text": "🎉 +2 مشتركين جدد! صار العدد <b>112</b>"
-  },
-  {
-   "t": "2026-12-22T16:46:33+03:00",
-   "kind": "subs",
-   "cat": "win",
-   "text": "🎉 مشترك جديد! صار عدد المشتركين <b>110</b>"
-  },
-  {
-   "t": "2026-12-22T15:52:56+03:00",
-   "kind": "subs",
-   "cat": "win",
-   "text": "🎉 مشترك جديد! صار عدد المشتركين <b>109</b>"
   }
  ],
  "tiktok": {
@@ -2140,28 +2142,6 @@
    }
   },
   {
-   "t": "2026-12-23T14:12:07+03:00",
-   "subs": 116,
-   "views": 29327,
-   "eps": {
-    "Ixwk2FL60kw": 9037,
-    "SGbl689wejg": 6920,
-    "n92ZyajLqEI": 3806,
-    "hc1BZurOECQ": 1252,
-    "cO6x-VGAn9Q": 733,
-    "VqyP_tjvxF0": 1247,
-    "Xv6UJe9nz4I": 121,
-    "L4RAkPaUS3U": 402,
-    "yD0O3DseEns": 1393,
-    "By5CDHDFRE4": 1335,
-    "6ZE4VpM1goE": 54,
-    "y9tCiRjAZvc": 1355,
-    "zkckgAmNsU8": 43,
-    "U5ihJXYO86g": 1514,
-    "ATSIikGedCA": 100
-   }
-  },
-  {
    "t": "2026-12-23T14:49:46+03:00",
    "subs": 116,
    "views": 29349,
@@ -3390,6 +3370,28 @@
     "y9tCiRjAZvc": 1378,
     "zkckgAmNsU8": 57,
     "U5ihJXYO86g": 1568,
+    "ATSIikGedCA": 111
+   }
+  },
+  {
+   "t": "2026-12-24T14:50:14+03:00",
+   "subs": 118,
+   "views": 30855,
+   "eps": {
+    "Ixwk2FL60kw": 9262,
+    "SGbl689wejg": 7023,
+    "n92ZyajLqEI": 3819,
+    "hc1BZurOECQ": 1263,
+    "cO6x-VGAn9Q": 740,
+    "VqyP_tjvxF0": 1257,
+    "Xv6UJe9nz4I": 131,
+    "L4RAkPaUS3U": 413,
+    "yD0O3DseEns": 1417,
+    "By5CDHDFRE4": 1340,
+    "6ZE4VpM1goE": 61,
+    "y9tCiRjAZvc": 1378,
+    "zkckgAmNsU8": 57,
+    "U5ihJXYO86g": 1581,
     "ATSIikGedCA": 111
    }
   }
