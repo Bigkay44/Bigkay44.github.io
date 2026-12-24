@@ -1,26 +1,26 @@
 {
- "updated_at": "2026-12-24T20:22:02+03:00",
+ "updated_at": "2026-12-24T20:51:26+03:00",
  "source": "GitHub Actions — YouTube API",
  "youtube": {
   "subscribers": 118,
   "goal_subscribers": 1000,
-  "total_views": 30979,
+  "total_views": 30999,
   "goal_views": 25000,
-  "total_likes": 698,
+  "total_likes": 699,
   "total_comments": 43,
   "growth_today": 817,
   "episodes": [
    {
     "city": "مكة المكرمة",
     "id": "Ixwk2FL60kw",
-    "views": 9310,
-    "likes": 178,
+    "views": 9318,
+    "likes": 179,
     "comments": 11,
     "views_mark": 9302,
     "published_at": "2026-12-18T08:42:02Z",
-    "growth_24h": 167,
-    "vph": 61.0,
-    "outlier": 4.66
+    "growth_24h": 172,
+    "vph": 60.8,
+    "outlier": 4.67
    },
    {
     "city": "الرياض",
@@ -30,8 +30,8 @@
     "comments": 11,
     "views_mark": 7001,
     "published_at": "2026-12-18T08:15:25Z",
-    "growth_24h": 54,
-    "vph": 45.9,
+    "growth_24h": 51,
+    "vph": 45.8,
     "outlier": 3.52
    },
    {
@@ -43,7 +43,7 @@
     "views_mark": 3819,
     "published_at": "2026-12-18T08:56:49Z",
     "growth_24h": 16,
-    "vph": 25.1,
+    "vph": 25.0,
     "outlier": 1.92
    },
    {
@@ -67,7 +67,7 @@
     "views_mark": 703,
     "published_at": "2026-12-19T16:45:38Z",
     "growth_24h": 9,
-    "vph": 6.2,
+    "vph": 6.1,
     "outlier": 0.37
    },
    {
@@ -79,7 +79,7 @@
     "views_mark": 1202,
     "published_at": "2026-12-18T11:04:51Z",
     "growth_24h": 10,
-    "vph": 8.4,
+    "vph": 8.3,
     "outlier": 0.63
    },
    {
@@ -126,8 +126,8 @@
     "comments": 0,
     "views_mark": 1268,
     "published_at": "2026-12-20T09:45:34Z",
-    "growth_24h": 7,
-    "vph": 13.0,
+    "growth_24h": 8,
+    "vph": 12.9,
     "outlier": 0.67
    },
    {
@@ -150,8 +150,8 @@
     "comments": 1,
     "views_mark": 1318,
     "published_at": "2026-12-21T09:45:27Z",
-    "growth_24h": 16,
-    "vph": 17.3,
+    "growth_24h": 14,
+    "vph": 17.2,
     "outlier": 0.69
    },
    {
@@ -174,8 +174,8 @@
     "comments": 1,
     "views_mark": 1581,
     "published_at": "2026-12-22T09:45:22Z",
-    "growth_24h": 67,
-    "vph": 28.6,
+    "growth_24h": 46,
+    "vph": 28.3,
     "outlier": 0.8
    },
    {
@@ -198,6 +198,14 @@
  },
  "events_baseline": true,
  "events": [
+  {
+   "t": "2026-12-24T20:51:26+03:00",
+   "kind": "like",
+   "cat": "win",
+   "text": "❤️ إعجاب جديد على حلقة <b>مكة المكرمة</b>.",
+   "video_id": "Ixwk2FL60kw",
+   "url": "https://www.youtube.com/watch?v=Ixwk2FL60kw"
+  },
   {
    "t": "2026-12-24T20:14:35+03:00",
    "kind": "like",
@@ -657,14 +665,6 @@
    "kind": "subs",
    "cat": "win",
    "text": "🎉 مشترك جديد! صار عدد المشتركين <b>113</b>"
-  },
-  {
-   "t": "2026-12-22T19:08:43+03:00",
-   "kind": "like",
-   "cat": "win",
-   "text": "❤️ إعجاب جديد على حلقة <b>المدينة المنورة</b>.",
-   "video_id": "n92ZyajLqEI",
-   "url": "https://www.youtube.com/watch?v=n92ZyajLqEI"
   }
  ],
  "tiktok": {
@@ -2280,28 +2280,6 @@
    }
   },
   {
-   "t": "2026-12-23T20:25:30+03:00",
-   "subs": 116,
-   "views": 29636,
-   "eps": {
-    "Ixwk2FL60kw": 9146,
-    "SGbl689wejg": 6979,
-    "n92ZyajLqEI": 3808,
-    "hc1BZurOECQ": 1254,
-    "cO6x-VGAn9Q": 734,
-    "VqyP_tjvxF0": 1248,
-    "Xv6UJe9nz4I": 122,
-    "L4RAkPaUS3U": 403,
-    "yD0O3DseEns": 1394,
-    "By5CDHDFRE4": 1335,
-    "6ZE4VpM1goE": 56,
-    "y9tCiRjAZvc": 1363,
-    "zkckgAmNsU8": 44,
-    "U5ihJXYO86g": 1546,
-    "ATSIikGedCA": 102
-   }
-  },
-  {
    "t": "2026-12-23T20:38:12+03:00",
    "subs": 116,
    "views": 29666,
@@ -3561,6 +3539,28 @@
    "views": 30979,
    "eps": {
     "Ixwk2FL60kw": 9310,
+    "SGbl689wejg": 7032,
+    "n92ZyajLqEI": 3824,
+    "hc1BZurOECQ": 1264,
+    "cO6x-VGAn9Q": 743,
+    "VqyP_tjvxF0": 1258,
+    "Xv6UJe9nz4I": 133,
+    "L4RAkPaUS3U": 415,
+    "yD0O3DseEns": 1419,
+    "By5CDHDFRE4": 1343,
+    "6ZE4VpM1goE": 62,
+    "y9tCiRjAZvc": 1379,
+    "zkckgAmNsU8": 58,
+    "U5ihJXYO86g": 1590,
+    "ATSIikGedCA": 112
+   }
+  },
+  {
+   "t": "2026-12-24T20:51:26+03:00",
+   "subs": 118,
+   "views": 30999,
+   "eps": {
+    "Ixwk2FL60kw": 9318,
     "SGbl689wejg": 7032,
     "n92ZyajLqEI": 3824,
     "hc1BZurOECQ": 1264,
