@@ -1,3896 +1,3852 @@
 {
- "updated_at": "2026-12-24T23:25:32+03:00",
- "source": "GitHub Actions — YouTube API",
- "youtube": {
-  "subscribers": 118,
-  "goal_subscribers": 1000,
-  "total_views": 31103,
-  "goal_views": 25000,
-  "total_likes": 699,
-  "total_comments": 43,
-  "growth_today": 817,
-  "episodes": [
-   {
-    "city": "مكة المكرمة",
-    "id": "Ixwk2FL60kw",
-    "views": 9325,
-    "likes": 179,
-    "comments": 11,
-    "views_mark": 9302,
-    "published_at": "2026-12-18T08:42:02Z",
-    "growth_24h": 178,
-    "vph": 59.9,
-    "outlier": 4.67
-   },
-   {
-    "city": "الرياض",
-    "id": "SGbl689wejg",
-    "views": 7037,
-    "likes": 115,
-    "comments": 11,
-    "views_mark": 7001,
-    "published_at": "2026-12-18T08:15:25Z",
-    "growth_24h": 56,
-    "vph": 45.1,
-    "outlier": 3.52
-   },
-   {
-    "city": "المدينة المنورة",
-    "id": "n92ZyajLqEI",
-    "views": 3824,
-    "likes": 136,
-    "comments": 2,
-    "views_mark": 3819,
-    "published_at": "2026-12-18T08:56:49Z",
-    "growth_24h": 16,
-    "vph": 24.6,
-    "outlier": 1.91
-   },
-   {
-    "city": "أبها",
-    "id": "hc1BZurOECQ",
-    "views": 1264,
-    "likes": 36,
-    "comments": 5,
-    "views_mark": 1203,
-    "published_at": "2026-12-19T09:45:17Z",
-    "growth_24h": 10,
-    "vph": 9.7,
-    "outlier": 0.63
-   },
-   {
-    "city": "خميس مشيط",
-    "id": "cO6x-VGAn9Q",
-    "views": 743,
-    "likes": 11,
-    "comments": 0,
-    "views_mark": 703,
-    "published_at": "2026-12-19T16:45:38Z",
-    "growth_24h": 9,
-    "vph": 6.0,
-    "outlier": 0.37
-   },
-   {
-    "city": "حائل",
-    "id": "VqyP_tjvxF0",
-    "views": 1258,
-    "likes": 41,
-    "comments": 4,
-    "views_mark": 1202,
-    "published_at": "2026-12-18T11:04:51Z",
-    "growth_24h": 9,
-    "vph": 8.2,
-    "outlier": 0.63
-   },
-   {
-    "city": "العلا",
-    "id": "Xv6UJe9nz4I",
-    "views": 133,
-    "likes": 9,
-    "comments": 0,
-    "views_mark": 79,
-    "published_at": "2026-12-18T09:12:27Z",
-    "growth_24h": 11,
-    "vph": 0.9,
-    "outlier": 0.07
-   },
-   {
-    "city": "الطائف",
-    "id": "L4RAkPaUS3U",
-    "views": 416,
-    "likes": 12,
-    "comments": 1,
-    "views_mark": 367,
-    "published_at": "2026-12-18T09:56:07Z",
-    "growth_24h": 10,
-    "vph": 2.7,
-    "outlier": 0.21
-   },
-   {
-    "city": "جدة",
-    "id": "yD0O3DseEns",
-    "views": 1419,
-    "likes": 41,
-    "comments": 1,
-    "views_mark": 1368,
-    "published_at": "2026-12-18T16:45:11Z",
-    "growth_24h": 25,
-    "vph": 9.6,
-    "outlier": 0.71
-   },
-   {
-    "city": "رجال ألمع",
-    "id": "By5CDHDFRE4",
-    "views": 1345,
-    "likes": 19,
-    "comments": 0,
-    "views_mark": 1268,
-    "published_at": "2026-12-20T09:45:34Z",
-    "growth_24h": 10,
-    "vph": 12.6,
-    "outlier": 0.67
-   },
-   {
-    "city": "النماص",
-    "id": "6ZE4VpM1goE",
-    "views": 63,
-    "likes": 4,
-    "comments": 1,
-    "views_mark": 1,
-    "published_at": "2026-12-20T16:45:07Z",
-    "growth_24h": 7,
-    "vph": 0.6,
-    "outlier": 0.03
-   },
-   {
-    "city": "تنومة",
-    "id": "y9tCiRjAZvc",
-    "views": 1379,
-    "likes": 32,
-    "comments": 1,
-    "views_mark": 1318,
-    "published_at": "2026-12-21T09:45:27Z",
-    "growth_24h": 13,
-    "vph": 16.7,
-    "outlier": 0.69
-   },
-   {
-    "city": "محايل عسير",
-    "id": "zkckgAmNsU8",
-    "views": 58,
-    "likes": 6,
-    "comments": 2,
-    "views_mark": 9,
-    "published_at": "2026-12-21T17:33:58Z",
-    "growth_24h": 14,
-    "vph": 0.8,
-    "outlier": 0.03
-   },
-   {
-    "city": "الباحة",
-    "id": "U5ihJXYO86g",
-    "views": 1590,
-    "likes": 53,
-    "comments": 1,
-    "views_mark": 1581,
-    "published_at": "2026-12-22T09:45:22Z",
-    "growth_24h": 41,
-    "vph": 27.1,
-    "outlier": 0.8
-   },
-   {
-    "city": "الخبر",
-    "id": "ATSIikGedCA",
-    "views": 113,
-    "likes": 5,
-    "comments": 3,
-    "views_mark": 99,
-    "published_at": "2026-12-22T16:45:10Z",
-    "growth_24h": 11,
-    "vph": 2.2,
-    "outlier": 0.06
-   }
+  "updated_at": "2026-12-24T21:38:05+03:00",
+  "source": "GitHub Actions — YouTube API",
+  "youtube": {
+    "subscribers": 118,
+    "goal_subscribers": 1000,
+    "total_views": 31073,
+    "goal_views": 25000,
+    "total_likes": 699,
+    "total_comments": 43,
+    "growth_today": 817,
+    "episodes": [
+      {
+        "city": "مكة المكرمة",
+        "id": "Ixwk2FL60kw",
+        "views": 9318,
+        "likes": 179,
+        "comments": 11,
+        "views_mark": 9302,
+        "published_at": "2026-12-18T08:42:02Z",
+        "growth_24h": 175,
+        "vph": 60.5,
+        "outlier": 4.67
+      },
+      {
+        "city": "الرياض",
+        "id": "SGbl689wejg",
+        "views": 7040,
+        "likes": 115,
+        "comments": 11,
+        "views_mark": 7001,
+        "published_at": "2026-12-18T08:15:25Z",
+        "growth_24h": 61,
+        "vph": 45.6,
+        "outlier": 3.52
+      },
+      {
+        "city": "المدينة المنورة",
+        "id": "n92ZyajLqEI",
+        "views": 3824,
+        "likes": 136,
+        "comments": 2,
+        "views_mark": 3819,
+        "published_at": "2026-12-18T08:56:49Z",
+        "growth_24h": 16,
+        "vph": 24.9,
+        "outlier": 1.91
+      },
+      {
+        "city": "أبها",
+        "id": "hc1BZurOECQ",
+        "views": 1264,
+        "likes": 36,
+        "comments": 5,
+        "views_mark": 1203,
+        "published_at": "2026-12-19T09:45:17Z",
+        "growth_24h": 10,
+        "vph": 9.8,
+        "outlier": 0.63
+      },
+      {
+        "city": "خميس مشيط",
+        "id": "cO6x-VGAn9Q",
+        "views": 743,
+        "likes": 11,
+        "comments": 0,
+        "views_mark": 703,
+        "published_at": "2026-12-19T16:45:38Z",
+        "growth_24h": 9,
+        "vph": 6.1,
+        "outlier": 0.37
+      },
+      {
+        "city": "حائل",
+        "id": "VqyP_tjvxF0",
+        "views": 1258,
+        "likes": 41,
+        "comments": 4,
+        "views_mark": 1202,
+        "published_at": "2026-12-18T11:04:51Z",
+        "growth_24h": 10,
+        "vph": 8.3,
+        "outlier": 0.63
+      },
+      {
+        "city": "العلا",
+        "id": "Xv6UJe9nz4I",
+        "views": 133,
+        "likes": 9,
+        "comments": 0,
+        "views_mark": 79,
+        "published_at": "2026-12-18T09:12:27Z",
+        "growth_24h": 11,
+        "vph": 0.9,
+        "outlier": 0.07
+      },
+      {
+        "city": "الطائف",
+        "id": "L4RAkPaUS3U",
+        "views": 415,
+        "likes": 12,
+        "comments": 1,
+        "views_mark": 367,
+        "published_at": "2026-12-18T09:56:07Z",
+        "growth_24h": 12,
+        "vph": 2.7,
+        "outlier": 0.21
+      },
+      {
+        "city": "جدة",
+        "id": "yD0O3DseEns",
+        "views": 1419,
+        "likes": 41,
+        "comments": 1,
+        "views_mark": 1368,
+        "published_at": "2026-12-18T16:45:11Z",
+        "growth_24h": 25,
+        "vph": 9.7,
+        "outlier": 0.71
+      },
+      {
+        "city": "رجال ألمع",
+        "id": "By5CDHDFRE4",
+        "views": 1343,
+        "likes": 19,
+        "comments": 0,
+        "views_mark": 1268,
+        "published_at": "2026-12-20T09:45:34Z",
+        "growth_24h": 7,
+        "vph": 12.8,
+        "outlier": 0.67
+      },
+      {
+        "city": "النماص",
+        "id": "6ZE4VpM1goE",
+        "views": 62,
+        "likes": 4,
+        "comments": 1,
+        "views_mark": 1,
+        "published_at": "2026-12-20T16:45:07Z",
+        "growth_24h": 6,
+        "vph": 0.6,
+        "outlier": 0.03
+      },
+      {
+        "city": "تنومة",
+        "id": "y9tCiRjAZvc",
+        "views": 1379,
+        "likes": 32,
+        "comments": 1,
+        "views_mark": 1318,
+        "published_at": "2026-12-21T09:45:27Z",
+        "growth_24h": 17,
+        "vph": 17.1,
+        "outlier": 0.69
+      },
+      {
+        "city": "محايل عسير",
+        "id": "zkckgAmNsU8",
+        "views": 58,
+        "likes": 6,
+        "comments": 2,
+        "views_mark": 9,
+        "published_at": "2026-12-21T17:33:58Z",
+        "growth_24h": 14,
+        "vph": 0.8,
+        "outlier": 0.03
+      },
+      {
+        "city": "الباحة",
+        "id": "U5ihJXYO86g",
+        "views": 1590,
+        "likes": 53,
+        "comments": 1,
+        "views_mark": 1581,
+        "published_at": "2026-12-22T09:45:22Z",
+        "growth_24h": 54,
+        "vph": 28.0,
+        "outlier": 0.8
+      },
+      {
+        "city": "الخبر",
+        "id": "ATSIikGedCA",
+        "views": 112,
+        "likes": 5,
+        "comments": 3,
+        "views_mark": 99,
+        "published_at": "2026-12-22T16:45:10Z",
+        "growth_24h": 10,
+        "vph": 2.2,
+        "outlier": 0.06
+      }
+    ],
+    "next": {
+      "title": "الظهران",
+      "when": "اليوم الأربعاء 12:45"
+    }
+  },
+  "events_baseline": true,
+  "events": [
+    {
+      "t": "2026-12-24T21:22:18+03:00",
+      "kind": "like",
+      "cat": "win",
+      "text": "❤️ إعجاب جديد على حلقة <b>مكة المكرمة</b>.",
+      "video_id": "Ixwk2FL60kw",
+      "url": "https://www.youtube.com/watch?v=Ixwk2FL60kw"
+    },
+    {
+      "t": "2026-12-24T20:59:18+03:00",
+      "kind": "like",
+      "cat": "win",
+      "text": "❤️ إعجاب جديد على حلقة <b>الباحة</b>.",
+      "video_id": "U5ihJXYO86g",
+      "url": "https://www.youtube.com/watch?v=U5ihJXYO86g"
+    },
+    {
+      "t": "2026-12-24T20:51:26+03:00",
+      "kind": "like",
+      "cat": "win",
+      "text": "❤️ إعجاب جديد على حلقة <b>مكة المكرمة</b>.",
+      "video_id": "Ixwk2FL60kw",
+      "url": "https://www.youtube.com/watch?v=Ixwk2FL60kw"
+    },
+    {
+      "t": "2026-12-24T20:14:35+03:00",
+      "kind": "like",
+      "cat": "win",
+      "text": "❤️ إعجاب جديد على حلقة <b>الرياض</b>.",
+      "video_id": "SGbl689wejg",
+      "url": "https://www.youtube.com/watch?v=SGbl689wejg"
+    },
+    {
+      "t": "2026-12-24T18:09:32+03:00",
+      "kind": "views",
+      "cat": "win",
+      "text": "📈 حلقة <b>مكة المكرمة</b> زادت <b>128 مشاهدة</b> — وصلت 9302.",
+      "video_id": "Ixwk2FL60kw",
+      "url": "https://www.youtube.com/watch?v=Ixwk2FL60kw"
+    },
+    {
+      "t": "2026-12-24T14:50:14+03:00",
+      "kind": "subs",
+      "cat": "win",
+      "text": "🎉 مشترك جديد! صار عدد المشتركين <b>118</b>"
+    },
+    {
+      "t": "2026-12-24T14:50:14+03:00",
+      "kind": "views",
+      "cat": "win",
+      "text": "📈 حلقة <b>الباحة</b> زادت <b>104 مشاهدة</b> — وصلت 1581.",
+      "video_id": "U5ihJXYO86g",
+      "url": "https://www.youtube.com/watch?v=U5ihJXYO86g"
+    },
+    {
+      "t": "2026-12-24T14:09:38+03:00",
+      "kind": "like",
+      "cat": "win",
+      "text": "❤️ إعجاب جديد على حلقة <b>مكة المكرمة</b>.",
+      "video_id": "Ixwk2FL60kw",
+      "url": "https://www.youtube.com/watch?v=Ixwk2FL60kw"
+    },
+    {
+      "t": "2026-12-24T13:16:19+03:00",
+      "kind": "subs",
+      "cat": "win",
+      "text": "🎉 مشترك جديد! صار عدد المشتركين <b>118</b>"
+    },
+    {
+      "t": "2026-12-24T12:34:47+03:00",
+      "kind": "like",
+      "cat": "win",
+      "text": "❤️ إعجاب جديد على حلقة <b>الباحة</b>.",
+      "video_id": "U5ihJXYO86g",
+      "url": "https://www.youtube.com/watch?v=U5ihJXYO86g"
+    },
+    {
+      "t": "2026-12-24T11:36:30+03:00",
+      "kind": "like",
+      "cat": "win",
+      "text": "❤️ إعجاب جديد على حلقة <b>مكة المكرمة</b>.",
+      "video_id": "Ixwk2FL60kw",
+      "url": "https://www.youtube.com/watch?v=Ixwk2FL60kw"
+    },
+    {
+      "t": "2026-12-24T11:36:30+03:00",
+      "kind": "like",
+      "cat": "win",
+      "text": "❤️ +2 إعجاب جديد على حلقة <b>الباحة</b>.",
+      "video_id": "U5ihJXYO86g",
+      "url": "https://www.youtube.com/watch?v=U5ihJXYO86g"
+    },
+    {
+      "t": "2026-12-24T10:40:47+03:00",
+      "kind": "views",
+      "cat": "win",
+      "text": "📈 حلقة <b>المدينة المنورة</b> زادت <b>101 مشاهدة</b> — وصلت 3819.",
+      "video_id": "n92ZyajLqEI",
+      "url": "https://www.youtube.com/watch?v=n92ZyajLqEI"
+    },
+    {
+      "t": "2026-12-24T10:40:47+03:00",
+      "kind": "like",
+      "cat": "win",
+      "text": "❤️ إعجاب جديد على حلقة <b>تنومة</b>.",
+      "video_id": "y9tCiRjAZvc",
+      "url": "https://www.youtube.com/watch?v=y9tCiRjAZvc"
+    },
+    {
+      "t": "2026-12-24T09:59:43+03:00",
+      "kind": "comment",
+      "cat": "action",
+      "text": "💬 تعليق جديد من <b>@YusefIbrahim-f4v</b> على حلقة <b>مكة المكرمة</b>: «الرياض و المدينة المنورة»",
+      "video_id": "Ixwk2FL60kw",
+      "url": "https://www.youtube.com/watch?v=Ixwk2FL60kw"
+    },
+    {
+      "t": "2026-12-24T08:18:10+03:00",
+      "kind": "comment",
+      "cat": "action",
+      "text": "💬 تعليق جديد من <b>@YusefIbrahim-f4v</b> على حلقة <b>مكة المكرمة</b>: «الرياض و المدينة المنورة»",
+      "video_id": "Ixwk2FL60kw",
+      "url": "https://www.youtube.com/watch?v=Ixwk2FL60kw"
+    },
+    {
+      "t": "2026-12-24T06:55:55+03:00",
+      "kind": "comment",
+      "cat": "action",
+      "text": "💬 تعليق جديد من <b>@YusefIbrahim-f4v</b> على حلقة <b>مكة المكرمة</b>: «الرياض و المدينة المنورة»",
+      "video_id": "Ixwk2FL60kw",
+      "url": "https://www.youtube.com/watch?v=Ixwk2FL60kw"
+    },
+    {
+      "t": "2026-12-24T05:00:23+03:00",
+      "kind": "comment",
+      "cat": "action",
+      "text": "💬 تعليق جديد من <b>@YusefIbrahim-f4v</b> على حلقة <b>مكة المكرمة</b>: «الرياض و المدينة المنورة»",
+      "video_id": "Ixwk2FL60kw",
+      "url": "https://www.youtube.com/watch?v=Ixwk2FL60kw"
+    },
+    {
+      "t": "2026-12-24T03:11:14+03:00",
+      "kind": "views",
+      "cat": "win",
+      "text": "📈 حلقة <b>مكة المكرمة</b> زادت <b>115 مشاهدة</b> — وصلت 9174.",
+      "video_id": "Ixwk2FL60kw",
+      "url": "https://www.youtube.com/watch?v=Ixwk2FL60kw"
+    },
+    {
+      "t": "2026-12-24T03:11:14+03:00",
+      "kind": "views",
+      "cat": "win",
+      "text": "📈 حلقة <b>الرياض</b> زادت <b>102 مشاهدة</b> — وصلت 7001.",
+      "video_id": "SGbl689wejg",
+      "url": "https://www.youtube.com/watch?v=SGbl689wejg"
+    },
+    {
+      "t": "2026-12-24T02:43:08+03:00",
+      "kind": "comment",
+      "cat": "action",
+      "text": "💬 تعليق جديد من <b>@YusefIbrahim-f4v</b> على حلقة <b>مكة المكرمة</b>: «الرياض و المدينة المنورة»",
+      "video_id": "Ixwk2FL60kw",
+      "url": "https://www.youtube.com/watch?v=Ixwk2FL60kw"
+    },
+    {
+      "t": "2026-12-24T01:24:34+03:00",
+      "kind": "comment",
+      "cat": "action",
+      "text": "💬 تعليق جديد من <b>@YusefIbrahim-f4v</b> على حلقة <b>مكة المكرمة</b>: «الرياض و المدينة المنورة»",
+      "video_id": "Ixwk2FL60kw",
+      "url": "https://www.youtube.com/watch?v=Ixwk2FL60kw"
+    },
+    {
+      "t": "2026-12-23T23:29:58+03:00",
+      "kind": "like",
+      "cat": "win",
+      "text": "❤️ إعجاب جديد على حلقة <b>الباحة</b>.",
+      "video_id": "U5ihJXYO86g",
+      "url": "https://www.youtube.com/watch?v=U5ihJXYO86g"
+    },
+    {
+      "t": "2026-12-23T21:49:00+03:00",
+      "kind": "subs",
+      "cat": "win",
+      "text": "🎉 مشترك جديد! صار عدد المشتركين <b>117</b>"
+    },
+    {
+      "t": "2026-12-23T18:13:46+03:00",
+      "kind": "like",
+      "cat": "win",
+      "text": "❤️ إعجاب جديد على حلقة <b>الباحة</b>.",
+      "video_id": "U5ihJXYO86g",
+      "url": "https://www.youtube.com/watch?v=U5ihJXYO86g"
+    },
+    {
+      "t": "2026-12-23T14:49:46+03:00",
+      "kind": "views",
+      "cat": "win",
+      "text": "📈 حلقة <b>مكة المكرمة</b> زادت <b>111 مشاهدة</b> — وصلت 9059.",
+      "video_id": "Ixwk2FL60kw",
+      "url": "https://www.youtube.com/watch?v=Ixwk2FL60kw"
+    },
+    {
+      "t": "2026-12-23T09:27:23+03:00",
+      "kind": "like",
+      "cat": "win",
+      "text": "❤️ إعجاب جديد على حلقة <b>رجال ألمع</b>.",
+      "video_id": "By5CDHDFRE4",
+      "url": "https://www.youtube.com/watch?v=By5CDHDFRE4"
+    },
+    {
+      "t": "2026-12-23T09:27:23+03:00",
+      "kind": "like",
+      "cat": "win",
+      "text": "❤️ إعجاب جديد على حلقة <b>محايل عسير</b>.",
+      "video_id": "zkckgAmNsU8",
+      "url": "https://www.youtube.com/watch?v=zkckgAmNsU8"
+    },
+    {
+      "t": "2026-12-23T09:10:29+03:00",
+      "kind": "like",
+      "cat": "win",
+      "text": "❤️ إعجاب جديد على حلقة <b>خميس مشيط</b>.",
+      "video_id": "cO6x-VGAn9Q",
+      "url": "https://www.youtube.com/watch?v=cO6x-VGAn9Q"
+    },
+    {
+      "t": "2026-12-23T08:34:43+03:00",
+      "kind": "like",
+      "cat": "win",
+      "text": "❤️ إعجاب جديد على حلقة <b>تنومة</b>.",
+      "video_id": "y9tCiRjAZvc",
+      "url": "https://www.youtube.com/watch?v=y9tCiRjAZvc"
+    },
+    {
+      "t": "2026-12-23T07:45:00+03:00",
+      "kind": "like",
+      "cat": "win",
+      "text": "❤️ إعجاب جديد على حلقة <b>رجال ألمع</b>.",
+      "video_id": "By5CDHDFRE4",
+      "url": "https://www.youtube.com/watch?v=By5CDHDFRE4"
+    },
+    {
+      "t": "2026-12-23T07:36:22+03:00",
+      "kind": "like",
+      "cat": "win",
+      "text": "❤️ إعجاب جديد على حلقة <b>مكة المكرمة</b>.",
+      "video_id": "Ixwk2FL60kw",
+      "url": "https://www.youtube.com/watch?v=Ixwk2FL60kw"
+    },
+    {
+      "t": "2026-12-23T07:36:22+03:00",
+      "kind": "like",
+      "cat": "win",
+      "text": "❤️ إعجاب جديد على حلقة <b>جدة</b>.",
+      "video_id": "yD0O3DseEns",
+      "url": "https://www.youtube.com/watch?v=yD0O3DseEns"
+    },
+    {
+      "t": "2026-12-23T06:54:18+03:00",
+      "kind": "like",
+      "cat": "win",
+      "text": "❤️ إعجاب جديد على حلقة <b>النماص</b>.",
+      "video_id": "6ZE4VpM1goE",
+      "url": "https://www.youtube.com/watch?v=6ZE4VpM1goE"
+    },
+    {
+      "t": "2026-12-23T06:54:18+03:00",
+      "kind": "like",
+      "cat": "win",
+      "text": "❤️ +31 إعجاب جديد على حلقة <b>تنومة</b>.",
+      "video_id": "y9tCiRjAZvc",
+      "url": "https://www.youtube.com/watch?v=y9tCiRjAZvc"
+    },
+    {
+      "t": "2026-12-23T06:54:18+03:00",
+      "kind": "comment",
+      "cat": "action",
+      "text": "💬 1 تعليق جديد على حلقة <b>تنومة</b>.",
+      "video_id": "y9tCiRjAZvc",
+      "url": "https://www.youtube.com/watch?v=y9tCiRjAZvc"
+    },
+    {
+      "t": "2026-12-23T06:54:18+03:00",
+      "kind": "like",
+      "cat": "win",
+      "text": "❤️ +5 إعجاب جديد على حلقة <b>محايل عسير</b>.",
+      "video_id": "zkckgAmNsU8",
+      "url": "https://www.youtube.com/watch?v=zkckgAmNsU8"
+    },
+    {
+      "t": "2026-12-23T06:54:18+03:00",
+      "kind": "comment",
+      "cat": "action",
+      "text": "💬 تعليق جديد من <b>@FAHADAlasmari-p9w</b> على حلقة <b>محايل عسير</b>: «اهه ي الديره 🥲❤️»",
+      "video_id": "zkckgAmNsU8",
+      "url": "https://www.youtube.com/watch?v=zkckgAmNsU8"
+    },
+    {
+      "t": "2026-12-23T06:54:18+03:00",
+      "kind": "comment",
+      "cat": "action",
+      "text": "💬 1 تعليق جديد على حلقة <b>الباحة</b>.",
+      "video_id": "U5ihJXYO86g",
+      "url": "https://www.youtube.com/watch?v=U5ihJXYO86g"
+    },
+    {
+      "t": "2026-12-23T06:54:18+03:00",
+      "kind": "comment",
+      "cat": "action",
+      "text": "💬 تعليق جديد من <b>@MUHANNA169</b> على حلقة <b>الخبر</b>: «تكفى مريفق»",
+      "video_id": "ATSIikGedCA",
+      "url": "https://www.youtube.com/watch?v=ATSIikGedCA"
+    },
+    {
+      "t": "2026-12-23T06:06:09+03:00",
+      "kind": "like",
+      "cat": "win",
+      "text": "❤️ إعجاب جديد على حلقة <b>رجال ألمع</b>.",
+      "video_id": "By5CDHDFRE4",
+      "url": "https://www.youtube.com/watch?v=By5CDHDFRE4"
+    },
+    {
+      "t": "2026-12-23T05:17:32+03:00",
+      "kind": "like",
+      "cat": "win",
+      "text": "❤️ إعجاب جديد على حلقة <b>مكة المكرمة</b>.",
+      "video_id": "Ixwk2FL60kw",
+      "url": "https://www.youtube.com/watch?v=Ixwk2FL60kw"
+    },
+    {
+      "t": "2026-12-23T05:17:32+03:00",
+      "kind": "like",
+      "cat": "win",
+      "text": "❤️ إعجاب جديد على حلقة <b>أبها</b>.",
+      "video_id": "hc1BZurOECQ",
+      "url": "https://www.youtube.com/watch?v=hc1BZurOECQ"
+    },
+    {
+      "t": "2026-12-23T05:17:32+03:00",
+      "kind": "like",
+      "cat": "win",
+      "text": "❤️ إعجاب جديد على حلقة <b>رجال ألمع</b>.",
+      "video_id": "By5CDHDFRE4",
+      "url": "https://www.youtube.com/watch?v=By5CDHDFRE4"
+    },
+    {
+      "t": "2026-12-23T04:27:18+03:00",
+      "kind": "views",
+      "cat": "win",
+      "text": "📈 حلقة <b>الرياض</b> زادت <b>106 مشاهدة</b> — وصلت 6899.",
+      "video_id": "SGbl689wejg",
+      "url": "https://www.youtube.com/watch?v=SGbl689wejg"
+    },
+    {
+      "t": "2026-12-23T04:27:18+03:00",
+      "kind": "like",
+      "cat": "win",
+      "text": "❤️ إعجاب جديد على حلقة <b>الرياض</b>.",
+      "video_id": "SGbl689wejg",
+      "url": "https://www.youtube.com/watch?v=SGbl689wejg"
+    },
+    {
+      "t": "2026-12-23T03:12:43+03:00",
+      "kind": "like",
+      "cat": "win",
+      "text": "❤️ إعجاب جديد على حلقة <b>مكة المكرمة</b>.",
+      "video_id": "Ixwk2FL60kw",
+      "url": "https://www.youtube.com/watch?v=Ixwk2FL60kw"
+    },
+    {
+      "t": "2026-12-23T03:12:43+03:00",
+      "kind": "like",
+      "cat": "win",
+      "text": "❤️ إعجاب جديد على حلقة <b>الرياض</b>.",
+      "video_id": "SGbl689wejg",
+      "url": "https://www.youtube.com/watch?v=SGbl689wejg"
+    },
+    {
+      "t": "2026-12-23T03:12:43+03:00",
+      "kind": "like",
+      "cat": "win",
+      "text": "❤️ إعجاب جديد على حلقة <b>أبها</b>.",
+      "video_id": "hc1BZurOECQ",
+      "url": "https://www.youtube.com/watch?v=hc1BZurOECQ"
+    },
+    {
+      "t": "2026-12-23T02:41:06+03:00",
+      "kind": "like",
+      "cat": "win",
+      "text": "❤️ إعجاب جديد على حلقة <b>مكة المكرمة</b>.",
+      "video_id": "Ixwk2FL60kw",
+      "url": "https://www.youtube.com/watch?v=Ixwk2FL60kw"
+    },
+    {
+      "t": "2026-12-23T02:41:06+03:00",
+      "kind": "like",
+      "cat": "win",
+      "text": "❤️ إعجاب جديد على حلقة <b>الرياض</b>.",
+      "video_id": "SGbl689wejg",
+      "url": "https://www.youtube.com/watch?v=SGbl689wejg"
+    },
+    {
+      "t": "2026-12-23T02:41:06+03:00",
+      "kind": "like",
+      "cat": "win",
+      "text": "❤️ إعجاب جديد على حلقة <b>أبها</b>.",
+      "video_id": "hc1BZurOECQ",
+      "url": "https://www.youtube.com/watch?v=hc1BZurOECQ"
+    },
+    {
+      "t": "2026-12-23T02:41:06+03:00",
+      "kind": "like",
+      "cat": "win",
+      "text": "❤️ إعجاب جديد على حلقة <b>حائل</b>.",
+      "video_id": "VqyP_tjvxF0",
+      "url": "https://www.youtube.com/watch?v=VqyP_tjvxF0"
+    },
+    {
+      "t": "2026-12-23T02:41:06+03:00",
+      "kind": "like",
+      "cat": "win",
+      "text": "❤️ إعجاب جديد على حلقة <b>العلا</b>.",
+      "video_id": "Xv6UJe9nz4I",
+      "url": "https://www.youtube.com/watch?v=Xv6UJe9nz4I"
+    },
+    {
+      "t": "2026-12-23T02:41:06+03:00",
+      "kind": "like",
+      "cat": "win",
+      "text": "❤️ إعجاب جديد على حلقة <b>الطائف</b>.",
+      "video_id": "L4RAkPaUS3U",
+      "url": "https://www.youtube.com/watch?v=L4RAkPaUS3U"
+    },
+    {
+      "t": "2026-12-23T02:41:06+03:00",
+      "kind": "like",
+      "cat": "win",
+      "text": "❤️ إعجاب جديد على حلقة <b>جدة</b>.",
+      "video_id": "yD0O3DseEns",
+      "url": "https://www.youtube.com/watch?v=yD0O3DseEns"
+    },
+    {
+      "t": "2026-12-23T02:41:06+03:00",
+      "kind": "like",
+      "cat": "win",
+      "text": "❤️ إعجاب جديد على حلقة <b>رجال ألمع</b>.",
+      "video_id": "By5CDHDFRE4",
+      "url": "https://www.youtube.com/watch?v=By5CDHDFRE4"
+    },
+    {
+      "t": "2026-12-22T21:06:50+03:00",
+      "kind": "like",
+      "cat": "win",
+      "text": "❤️ إعجاب جديد على حلقة <b>رجال ألمع</b>.",
+      "video_id": "By5CDHDFRE4",
+      "url": "https://www.youtube.com/watch?v=By5CDHDFRE4"
+    },
+    {
+      "t": "2026-12-22T20:37:16+03:00",
+      "kind": "subs",
+      "cat": "win",
+      "text": "🎉 مشترك جديد! صار عدد المشتركين <b>116</b>"
+    },
+    {
+      "t": "2026-12-22T20:37:16+03:00",
+      "kind": "like",
+      "cat": "win",
+      "text": "❤️ إعجاب جديد على حلقة <b>الرياض</b>.",
+      "video_id": "SGbl689wejg",
+      "url": "https://www.youtube.com/watch?v=SGbl689wejg"
+    }
   ],
-  "next": {
-   "title": "الظهران",
-   "when": "اليوم الأربعاء 12:45"
-  }
- },
- "events_baseline": true,
- "events": [
-  {
-   "t": "2026-12-24T22:25:06+03:00",
-   "kind": "like",
-   "cat": "win",
-   "text": "❤️ إعجاب جديد على حلقة <b>مكة المكرمة</b>.",
-   "video_id": "Ixwk2FL60kw",
-   "url": "https://www.youtube.com/watch?v=Ixwk2FL60kw"
+  "tiktok": {
+    "followers": 5,
+    "total_likes": 8,
+    "status": "سليم — لا قيود",
+    "videos": [
+      {
+        "city": "الرياض",
+        "views": 8,
+        "shares": 9,
+        "likes": 1
+      },
+      {
+        "city": "مكة",
+        "views": 5,
+        "shares": 6,
+        "likes": 1
+      },
+      {
+        "city": "المدينة",
+        "views": 3,
+        "shares": 0,
+        "likes": 1
+      },
+      {
+        "city": "العلا",
+        "views": 5,
+        "shares": 0,
+        "likes": 1
+      },
+      {
+        "city": "حائل",
+        "views": 93,
+        "shares": 0,
+        "likes": 4
+      }
+    ],
+    "warmup": "جارية — إيقاف نشر مؤقت",
+    "test": "بانتظار التحديد",
+    "checked_at": "2026-12-24T21:40:00+03:00",
+    "by": "سعود، مسؤول تيك توك"
   },
-  {
-   "t": "2026-12-24T21:22:18+03:00",
-   "kind": "like",
-   "cat": "win",
-   "text": "❤️ إعجاب جديد على حلقة <b>مكة المكرمة</b>.",
-   "video_id": "Ixwk2FL60kw",
-   "url": "https://www.youtube.com/watch?v=Ixwk2FL60kw"
+  "x": {
+    "followers": 1,
+    "posts": [
+      {
+        "city": "الرياض",
+        "views": 66
+      },
+      {
+        "city": "مكة المكرمة",
+        "views": 64
+      },
+      {
+        "city": "المدينة المنورة",
+        "views": 68
+      },
+      {
+        "city": "العلا",
+        "views": 53
+      },
+      {
+        "city": "الطائف",
+        "views": 53
+      },
+      {
+        "city": "حائل",
+        "views": 40
+      },
+      {
+        "city": "جدة",
+        "views": 37
+      },
+      {
+        "city": "أبها",
+        "views": 28
+      },
+      {
+        "city": "خميس مشيط",
+        "views": 32
+      },
+      {
+        "city": "رجال ألمع",
+        "views": 17
+      },
+      {
+        "city": "النماص",
+        "views": 17
+      },
+      {
+        "city": "تنومة",
+        "views": 5
+      }
+    ],
+    "next": "محايل عسير — الليلة 21:15",
+    "checked_at": "2026-12-24T20:40:00+03:00",
+    "by": "فيصل، مراقب القناة"
   },
-  {
-   "t": "2026-12-24T20:59:18+03:00",
-   "kind": "like",
-   "cat": "win",
-   "text": "❤️ إعجاب جديد على حلقة <b>الباحة</b>.",
-   "video_id": "U5ihJXYO86g",
-   "url": "https://www.youtube.com/watch?v=U5ihJXYO86g"
-  },
-  {
-   "t": "2026-12-24T20:51:26+03:00",
-   "kind": "like",
-   "cat": "win",
-   "text": "❤️ إعجاب جديد على حلقة <b>مكة المكرمة</b>.",
-   "video_id": "Ixwk2FL60kw",
-   "url": "https://www.youtube.com/watch?v=Ixwk2FL60kw"
-  },
-  {
-   "t": "2026-12-24T20:14:35+03:00",
-   "kind": "like",
-   "cat": "win",
-   "text": "❤️ إعجاب جديد على حلقة <b>الرياض</b>.",
-   "video_id": "SGbl689wejg",
-   "url": "https://www.youtube.com/watch?v=SGbl689wejg"
-  },
-  {
-   "t": "2026-12-24T18:09:32+03:00",
-   "kind": "views",
-   "cat": "win",
-   "text": "📈 حلقة <b>مكة المكرمة</b> زادت <b>128 مشاهدة</b> — وصلت 9302.",
-   "video_id": "Ixwk2FL60kw",
-   "url": "https://www.youtube.com/watch?v=Ixwk2FL60kw"
-  },
-  {
-   "t": "2026-12-24T14:50:14+03:00",
-   "kind": "subs",
-   "cat": "win",
-   "text": "🎉 مشترك جديد! صار عدد المشتركين <b>118</b>"
-  },
-  {
-   "t": "2026-12-24T14:50:14+03:00",
-   "kind": "views",
-   "cat": "win",
-   "text": "📈 حلقة <b>الباحة</b> زادت <b>104 مشاهدة</b> — وصلت 1581.",
-   "video_id": "U5ihJXYO86g",
-   "url": "https://www.youtube.com/watch?v=U5ihJXYO86g"
-  },
-  {
-   "t": "2026-12-24T14:09:38+03:00",
-   "kind": "like",
-   "cat": "win",
-   "text": "❤️ إعجاب جديد على حلقة <b>مكة المكرمة</b>.",
-   "video_id": "Ixwk2FL60kw",
-   "url": "https://www.youtube.com/watch?v=Ixwk2FL60kw"
-  },
-  {
-   "t": "2026-12-24T13:16:19+03:00",
-   "kind": "subs",
-   "cat": "win",
-   "text": "🎉 مشترك جديد! صار عدد المشتركين <b>118</b>"
-  },
-  {
-   "t": "2026-12-24T12:34:47+03:00",
-   "kind": "like",
-   "cat": "win",
-   "text": "❤️ إعجاب جديد على حلقة <b>الباحة</b>.",
-   "video_id": "U5ihJXYO86g",
-   "url": "https://www.youtube.com/watch?v=U5ihJXYO86g"
-  },
-  {
-   "t": "2026-12-24T11:36:30+03:00",
-   "kind": "like",
-   "cat": "win",
-   "text": "❤️ إعجاب جديد على حلقة <b>مكة المكرمة</b>.",
-   "video_id": "Ixwk2FL60kw",
-   "url": "https://www.youtube.com/watch?v=Ixwk2FL60kw"
-  },
-  {
-   "t": "2026-12-24T11:36:30+03:00",
-   "kind": "like",
-   "cat": "win",
-   "text": "❤️ +2 إعجاب جديد على حلقة <b>الباحة</b>.",
-   "video_id": "U5ihJXYO86g",
-   "url": "https://www.youtube.com/watch?v=U5ihJXYO86g"
-  },
-  {
-   "t": "2026-12-24T10:40:47+03:00",
-   "kind": "views",
-   "cat": "win",
-   "text": "📈 حلقة <b>المدينة المنورة</b> زادت <b>101 مشاهدة</b> — وصلت 3819.",
-   "video_id": "n92ZyajLqEI",
-   "url": "https://www.youtube.com/watch?v=n92ZyajLqEI"
-  },
-  {
-   "t": "2026-12-24T10:40:47+03:00",
-   "kind": "like",
-   "cat": "win",
-   "text": "❤️ إعجاب جديد على حلقة <b>تنومة</b>.",
-   "video_id": "y9tCiRjAZvc",
-   "url": "https://www.youtube.com/watch?v=y9tCiRjAZvc"
-  },
-  {
-   "t": "2026-12-24T09:59:43+03:00",
-   "kind": "comment",
-   "cat": "action",
-   "text": "💬 تعليق جديد من <b>@YusefIbrahim-f4v</b> على حلقة <b>مكة المكرمة</b>: «الرياض و المدينة المنورة»",
-   "video_id": "Ixwk2FL60kw",
-   "url": "https://www.youtube.com/watch?v=Ixwk2FL60kw"
-  },
-  {
-   "t": "2026-12-24T08:18:10+03:00",
-   "kind": "comment",
-   "cat": "action",
-   "text": "💬 تعليق جديد من <b>@YusefIbrahim-f4v</b> على حلقة <b>مكة المكرمة</b>: «الرياض و المدينة المنورة»",
-   "video_id": "Ixwk2FL60kw",
-   "url": "https://www.youtube.com/watch?v=Ixwk2FL60kw"
-  },
-  {
-   "t": "2026-12-24T06:55:55+03:00",
-   "kind": "comment",
-   "cat": "action",
-   "text": "💬 تعليق جديد من <b>@YusefIbrahim-f4v</b> على حلقة <b>مكة المكرمة</b>: «الرياض و المدينة المنورة»",
-   "video_id": "Ixwk2FL60kw",
-   "url": "https://www.youtube.com/watch?v=Ixwk2FL60kw"
-  },
-  {
-   "t": "2026-12-24T05:00:23+03:00",
-   "kind": "comment",
-   "cat": "action",
-   "text": "💬 تعليق جديد من <b>@YusefIbrahim-f4v</b> على حلقة <b>مكة المكرمة</b>: «الرياض و المدينة المنورة»",
-   "video_id": "Ixwk2FL60kw",
-   "url": "https://www.youtube.com/watch?v=Ixwk2FL60kw"
-  },
-  {
-   "t": "2026-12-24T03:11:14+03:00",
-   "kind": "views",
-   "cat": "win",
-   "text": "📈 حلقة <b>مكة المكرمة</b> زادت <b>115 مشاهدة</b> — وصلت 9174.",
-   "video_id": "Ixwk2FL60kw",
-   "url": "https://www.youtube.com/watch?v=Ixwk2FL60kw"
-  },
-  {
-   "t": "2026-12-24T03:11:14+03:00",
-   "kind": "views",
-   "cat": "win",
-   "text": "📈 حلقة <b>الرياض</b> زادت <b>102 مشاهدة</b> — وصلت 7001.",
-   "video_id": "SGbl689wejg",
-   "url": "https://www.youtube.com/watch?v=SGbl689wejg"
-  },
-  {
-   "t": "2026-12-24T02:43:08+03:00",
-   "kind": "comment",
-   "cat": "action",
-   "text": "💬 تعليق جديد من <b>@YusefIbrahim-f4v</b> على حلقة <b>مكة المكرمة</b>: «الرياض و المدينة المنورة»",
-   "video_id": "Ixwk2FL60kw",
-   "url": "https://www.youtube.com/watch?v=Ixwk2FL60kw"
-  },
-  {
-   "t": "2026-12-24T01:24:34+03:00",
-   "kind": "comment",
-   "cat": "action",
-   "text": "💬 تعليق جديد من <b>@YusefIbrahim-f4v</b> على حلقة <b>مكة المكرمة</b>: «الرياض و المدينة المنورة»",
-   "video_id": "Ixwk2FL60kw",
-   "url": "https://www.youtube.com/watch?v=Ixwk2FL60kw"
-  },
-  {
-   "t": "2026-12-23T23:29:58+03:00",
-   "kind": "like",
-   "cat": "win",
-   "text": "❤️ إعجاب جديد على حلقة <b>الباحة</b>.",
-   "video_id": "U5ihJXYO86g",
-   "url": "https://www.youtube.com/watch?v=U5ihJXYO86g"
-  },
-  {
-   "t": "2026-12-23T21:49:00+03:00",
-   "kind": "subs",
-   "cat": "win",
-   "text": "🎉 مشترك جديد! صار عدد المشتركين <b>117</b>"
-  },
-  {
-   "t": "2026-12-23T18:13:46+03:00",
-   "kind": "like",
-   "cat": "win",
-   "text": "❤️ إعجاب جديد على حلقة <b>الباحة</b>.",
-   "video_id": "U5ihJXYO86g",
-   "url": "https://www.youtube.com/watch?v=U5ihJXYO86g"
-  },
-  {
-   "t": "2026-12-23T14:49:46+03:00",
-   "kind": "views",
-   "cat": "win",
-   "text": "📈 حلقة <b>مكة المكرمة</b> زادت <b>111 مشاهدة</b> — وصلت 9059.",
-   "video_id": "Ixwk2FL60kw",
-   "url": "https://www.youtube.com/watch?v=Ixwk2FL60kw"
-  },
-  {
-   "t": "2026-12-23T09:27:23+03:00",
-   "kind": "like",
-   "cat": "win",
-   "text": "❤️ إعجاب جديد على حلقة <b>رجال ألمع</b>.",
-   "video_id": "By5CDHDFRE4",
-   "url": "https://www.youtube.com/watch?v=By5CDHDFRE4"
-  },
-  {
-   "t": "2026-12-23T09:27:23+03:00",
-   "kind": "like",
-   "cat": "win",
-   "text": "❤️ إعجاب جديد على حلقة <b>محايل عسير</b>.",
-   "video_id": "zkckgAmNsU8",
-   "url": "https://www.youtube.com/watch?v=zkckgAmNsU8"
-  },
-  {
-   "t": "2026-12-23T09:10:29+03:00",
-   "kind": "like",
-   "cat": "win",
-   "text": "❤️ إعجاب جديد على حلقة <b>خميس مشيط</b>.",
-   "video_id": "cO6x-VGAn9Q",
-   "url": "https://www.youtube.com/watch?v=cO6x-VGAn9Q"
-  },
-  {
-   "t": "2026-12-23T08:34:43+03:00",
-   "kind": "like",
-   "cat": "win",
-   "text": "❤️ إعجاب جديد على حلقة <b>تنومة</b>.",
-   "video_id": "y9tCiRjAZvc",
-   "url": "https://www.youtube.com/watch?v=y9tCiRjAZvc"
-  },
-  {
-   "t": "2026-12-23T07:45:00+03:00",
-   "kind": "like",
-   "cat": "win",
-   "text": "❤️ إعجاب جديد على حلقة <b>رجال ألمع</b>.",
-   "video_id": "By5CDHDFRE4",
-   "url": "https://www.youtube.com/watch?v=By5CDHDFRE4"
-  },
-  {
-   "t": "2026-12-23T07:36:22+03:00",
-   "kind": "like",
-   "cat": "win",
-   "text": "❤️ إعجاب جديد على حلقة <b>مكة المكرمة</b>.",
-   "video_id": "Ixwk2FL60kw",
-   "url": "https://www.youtube.com/watch?v=Ixwk2FL60kw"
-  },
-  {
-   "t": "2026-12-23T07:36:22+03:00",
-   "kind": "like",
-   "cat": "win",
-   "text": "❤️ إعجاب جديد على حلقة <b>جدة</b>.",
-   "video_id": "yD0O3DseEns",
-   "url": "https://www.youtube.com/watch?v=yD0O3DseEns"
-  },
-  {
-   "t": "2026-12-23T06:54:18+03:00",
-   "kind": "like",
-   "cat": "win",
-   "text": "❤️ إعجاب جديد على حلقة <b>النماص</b>.",
-   "video_id": "6ZE4VpM1goE",
-   "url": "https://www.youtube.com/watch?v=6ZE4VpM1goE"
-  },
-  {
-   "t": "2026-12-23T06:54:18+03:00",
-   "kind": "like",
-   "cat": "win",
-   "text": "❤️ +31 إعجاب جديد على حلقة <b>تنومة</b>.",
-   "video_id": "y9tCiRjAZvc",
-   "url": "https://www.youtube.com/watch?v=y9tCiRjAZvc"
-  },
-  {
-   "t": "2026-12-23T06:54:18+03:00",
-   "kind": "comment",
-   "cat": "action",
-   "text": "💬 1 تعليق جديد على حلقة <b>تنومة</b>.",
-   "video_id": "y9tCiRjAZvc",
-   "url": "https://www.youtube.com/watch?v=y9tCiRjAZvc"
-  },
-  {
-   "t": "2026-12-23T06:54:18+03:00",
-   "kind": "like",
-   "cat": "win",
-   "text": "❤️ +5 إعجاب جديد على حلقة <b>محايل عسير</b>.",
-   "video_id": "zkckgAmNsU8",
-   "url": "https://www.youtube.com/watch?v=zkckgAmNsU8"
-  },
-  {
-   "t": "2026-12-23T06:54:18+03:00",
-   "kind": "comment",
-   "cat": "action",
-   "text": "💬 تعليق جديد من <b>@FAHADAlasmari-p9w</b> على حلقة <b>محايل عسير</b>: «اهه ي الديره 🥲❤️»",
-   "video_id": "zkckgAmNsU8",
-   "url": "https://www.youtube.com/watch?v=zkckgAmNsU8"
-  },
-  {
-   "t": "2026-12-23T06:54:18+03:00",
-   "kind": "comment",
-   "cat": "action",
-   "text": "💬 1 تعليق جديد على حلقة <b>الباحة</b>.",
-   "video_id": "U5ihJXYO86g",
-   "url": "https://www.youtube.com/watch?v=U5ihJXYO86g"
-  },
-  {
-   "t": "2026-12-23T06:54:18+03:00",
-   "kind": "comment",
-   "cat": "action",
-   "text": "💬 تعليق جديد من <b>@MUHANNA169</b> على حلقة <b>الخبر</b>: «تكفى مريفق»",
-   "video_id": "ATSIikGedCA",
-   "url": "https://www.youtube.com/watch?v=ATSIikGedCA"
-  },
-  {
-   "t": "2026-12-23T06:06:09+03:00",
-   "kind": "like",
-   "cat": "win",
-   "text": "❤️ إعجاب جديد على حلقة <b>رجال ألمع</b>.",
-   "video_id": "By5CDHDFRE4",
-   "url": "https://www.youtube.com/watch?v=By5CDHDFRE4"
-  },
-  {
-   "t": "2026-12-23T05:17:32+03:00",
-   "kind": "like",
-   "cat": "win",
-   "text": "❤️ إعجاب جديد على حلقة <b>مكة المكرمة</b>.",
-   "video_id": "Ixwk2FL60kw",
-   "url": "https://www.youtube.com/watch?v=Ixwk2FL60kw"
-  },
-  {
-   "t": "2026-12-23T05:17:32+03:00",
-   "kind": "like",
-   "cat": "win",
-   "text": "❤️ إعجاب جديد على حلقة <b>أبها</b>.",
-   "video_id": "hc1BZurOECQ",
-   "url": "https://www.youtube.com/watch?v=hc1BZurOECQ"
-  },
-  {
-   "t": "2026-12-23T05:17:32+03:00",
-   "kind": "like",
-   "cat": "win",
-   "text": "❤️ إعجاب جديد على حلقة <b>رجال ألمع</b>.",
-   "video_id": "By5CDHDFRE4",
-   "url": "https://www.youtube.com/watch?v=By5CDHDFRE4"
-  },
-  {
-   "t": "2026-12-23T04:27:18+03:00",
-   "kind": "views",
-   "cat": "win",
-   "text": "📈 حلقة <b>الرياض</b> زادت <b>106 مشاهدة</b> — وصلت 6899.",
-   "video_id": "SGbl689wejg",
-   "url": "https://www.youtube.com/watch?v=SGbl689wejg"
-  },
-  {
-   "t": "2026-12-23T04:27:18+03:00",
-   "kind": "like",
-   "cat": "win",
-   "text": "❤️ إعجاب جديد على حلقة <b>الرياض</b>.",
-   "video_id": "SGbl689wejg",
-   "url": "https://www.youtube.com/watch?v=SGbl689wejg"
-  },
-  {
-   "t": "2026-12-23T03:12:43+03:00",
-   "kind": "like",
-   "cat": "win",
-   "text": "❤️ إعجاب جديد على حلقة <b>مكة المكرمة</b>.",
-   "video_id": "Ixwk2FL60kw",
-   "url": "https://www.youtube.com/watch?v=Ixwk2FL60kw"
-  },
-  {
-   "t": "2026-12-23T03:12:43+03:00",
-   "kind": "like",
-   "cat": "win",
-   "text": "❤️ إعجاب جديد على حلقة <b>الرياض</b>.",
-   "video_id": "SGbl689wejg",
-   "url": "https://www.youtube.com/watch?v=SGbl689wejg"
-  },
-  {
-   "t": "2026-12-23T03:12:43+03:00",
-   "kind": "like",
-   "cat": "win",
-   "text": "❤️ إعجاب جديد على حلقة <b>أبها</b>.",
-   "video_id": "hc1BZurOECQ",
-   "url": "https://www.youtube.com/watch?v=hc1BZurOECQ"
-  },
-  {
-   "t": "2026-12-23T02:41:06+03:00",
-   "kind": "like",
-   "cat": "win",
-   "text": "❤️ إعجاب جديد على حلقة <b>مكة المكرمة</b>.",
-   "video_id": "Ixwk2FL60kw",
-   "url": "https://www.youtube.com/watch?v=Ixwk2FL60kw"
-  },
-  {
-   "t": "2026-12-23T02:41:06+03:00",
-   "kind": "like",
-   "cat": "win",
-   "text": "❤️ إعجاب جديد على حلقة <b>الرياض</b>.",
-   "video_id": "SGbl689wejg",
-   "url": "https://www.youtube.com/watch?v=SGbl689wejg"
-  },
-  {
-   "t": "2026-12-23T02:41:06+03:00",
-   "kind": "like",
-   "cat": "win",
-   "text": "❤️ إعجاب جديد على حلقة <b>أبها</b>.",
-   "video_id": "hc1BZurOECQ",
-   "url": "https://www.youtube.com/watch?v=hc1BZurOECQ"
-  },
-  {
-   "t": "2026-12-23T02:41:06+03:00",
-   "kind": "like",
-   "cat": "win",
-   "text": "❤️ إعجاب جديد على حلقة <b>حائل</b>.",
-   "video_id": "VqyP_tjvxF0",
-   "url": "https://www.youtube.com/watch?v=VqyP_tjvxF0"
-  },
-  {
-   "t": "2026-12-23T02:41:06+03:00",
-   "kind": "like",
-   "cat": "win",
-   "text": "❤️ إعجاب جديد على حلقة <b>العلا</b>.",
-   "video_id": "Xv6UJe9nz4I",
-   "url": "https://www.youtube.com/watch?v=Xv6UJe9nz4I"
-  },
-  {
-   "t": "2026-12-23T02:41:06+03:00",
-   "kind": "like",
-   "cat": "win",
-   "text": "❤️ إعجاب جديد على حلقة <b>الطائف</b>.",
-   "video_id": "L4RAkPaUS3U",
-   "url": "https://www.youtube.com/watch?v=L4RAkPaUS3U"
-  },
-  {
-   "t": "2026-12-23T02:41:06+03:00",
-   "kind": "like",
-   "cat": "win",
-   "text": "❤️ إعجاب جديد على حلقة <b>جدة</b>.",
-   "video_id": "yD0O3DseEns",
-   "url": "https://www.youtube.com/watch?v=yD0O3DseEns"
-  },
-  {
-   "t": "2026-12-23T02:41:06+03:00",
-   "kind": "like",
-   "cat": "win",
-   "text": "❤️ إعجاب جديد على حلقة <b>رجال ألمع</b>.",
-   "video_id": "By5CDHDFRE4",
-   "url": "https://www.youtube.com/watch?v=By5CDHDFRE4"
-  },
-  {
-   "t": "2026-12-22T21:06:50+03:00",
-   "kind": "like",
-   "cat": "win",
-   "text": "❤️ إعجاب جديد على حلقة <b>رجال ألمع</b>.",
-   "video_id": "By5CDHDFRE4",
-   "url": "https://www.youtube.com/watch?v=By5CDHDFRE4"
-  },
-  {
-   "t": "2026-12-22T20:37:16+03:00",
-   "kind": "subs",
-   "cat": "win",
-   "text": "🎉 مشترك جديد! صار عدد المشتركين <b>116</b>"
-  }
- ],
- "tiktok": {
-  "followers": 5,
-  "total_likes": 8,
-  "status": "سليم — لا قيود",
-  "videos": [
-   {
-    "city": "الرياض",
-    "views": 8,
-    "shares": 9,
-    "likes": 1
-   },
-   {
-    "city": "مكة",
-    "views": 5,
-    "shares": 6,
-    "likes": 1
-   },
-   {
-    "city": "المدينة",
-    "views": 3,
-    "shares": 0,
-    "likes": 1
-   },
-   {
-    "city": "العلا",
-    "views": 5,
-    "shares": 0,
-    "likes": 1
-   },
-   {
-    "city": "حائل",
-    "views": 85,
-    "shares": 0,
-    "likes": 4
-   }
+  "history": [
+    {
+      "t": "2026-12-19T22:23:00+03:00",
+      "subs": 79,
+      "views": 17449,
+      "eps": {
+        "Ixwk2FL60kw": 8282,
+        "SGbl689wejg": 4493,
+        "n92ZyajLqEI": 2842,
+        "hc1BZurOECQ": 1054,
+        "cO6x-VGAn9Q": 469,
+        "VqyP_tjvxF0": 98,
+        "Xv6UJe9nz4I": 79,
+        "L4RAkPaUS3U": 76,
+        "yD0O3DseEns": 56,
+        "By5CDHDFRE4": 0,
+        "6ZE4VpM1goE": 0
+      }
+    },
+    {
+      "t": "2026-12-20T00:51:12+03:00",
+      "subs": 79,
+      "views": 18074,
+      "eps": {
+        "Ixwk2FL60kw": 8784,
+        "SGbl689wejg": 4532,
+        "n92ZyajLqEI": 2815,
+        "hc1BZurOECQ": 1060,
+        "cO6x-VGAn9Q": 572,
+        "VqyP_tjvxF0": 98,
+        "Xv6UJe9nz4I": 79,
+        "L4RAkPaUS3U": 78,
+        "yD0O3DseEns": 56,
+        "By5CDHDFRE4": 0,
+        "6ZE4VpM1goE": 0
+      }
+    },
+    {
+      "t": "2026-12-20T01:13:48+03:00",
+      "subs": 80,
+      "views": 18138,
+      "eps": {
+        "Ixwk2FL60kw": 8829,
+        "SGbl689wejg": 4558,
+        "n92ZyajLqEI": 2807,
+        "hc1BZurOECQ": 1061,
+        "cO6x-VGAn9Q": 572,
+        "VqyP_tjvxF0": 99,
+        "Xv6UJe9nz4I": 81,
+        "L4RAkPaUS3U": 75,
+        "yD0O3DseEns": 56,
+        "By5CDHDFRE4": 0,
+        "6ZE4VpM1goE": 0
+      }
+    },
+    {
+      "t": "2026-12-20T05:52:26+03:00",
+      "subs": 80,
+      "views": 18580,
+      "eps": {
+        "Ixwk2FL60kw": 8891,
+        "SGbl689wejg": 4601,
+        "n92ZyajLqEI": 2931,
+        "hc1BZurOECQ": 1097,
+        "cO6x-VGAn9Q": 703,
+        "VqyP_tjvxF0": 101,
+        "Xv6UJe9nz4I": 85,
+        "L4RAkPaUS3U": 80,
+        "yD0O3DseEns": 61,
+        "By5CDHDFRE4": 0,
+        "6ZE4VpM1goE": 0
+      }
+    },
+    {
+      "t": "2026-12-20T06:55:56+03:00",
+      "subs": 80,
+      "views": 18607,
+      "eps": {
+        "Ixwk2FL60kw": 8882,
+        "SGbl689wejg": 4684,
+        "n92ZyajLqEI": 2958,
+        "hc1BZurOECQ": 1096,
+        "cO6x-VGAn9Q": 703,
+        "VqyP_tjvxF0": 101,
+        "Xv6UJe9nz4I": 85,
+        "L4RAkPaUS3U": 81,
+        "yD0O3DseEns": 61,
+        "By5CDHDFRE4": 0,
+        "6ZE4VpM1goE": 0
+      }
+    },
+    {
+      "t": "2026-12-20T07:59:06+03:00",
+      "subs": 80,
+      "views": 18686,
+      "eps": {
+        "Ixwk2FL60kw": 8891,
+        "SGbl689wejg": 4705,
+        "n92ZyajLqEI": 2963,
+        "hc1BZurOECQ": 1097,
+        "cO6x-VGAn9Q": 703,
+        "VqyP_tjvxF0": 101,
+        "Xv6UJe9nz4I": 85,
+        "L4RAkPaUS3U": 80,
+        "yD0O3DseEns": 61,
+        "By5CDHDFRE4": 0,
+        "6ZE4VpM1goE": 0
+      }
+    },
+    {
+      "t": "2026-12-20T08:59:50+03:00",
+      "subs": 80,
+      "views": 18750,
+      "eps": {
+        "Ixwk2FL60kw": 8922,
+        "SGbl689wejg": 4722,
+        "n92ZyajLqEI": 2963,
+        "hc1BZurOECQ": 1109,
+        "cO6x-VGAn9Q": 703,
+        "VqyP_tjvxF0": 102,
+        "Xv6UJe9nz4I": 86,
+        "L4RAkPaUS3U": 81,
+        "yD0O3DseEns": 62,
+        "By5CDHDFRE4": 0,
+        "6ZE4VpM1goE": 0
+      }
+    },
+    {
+      "t": "2026-12-20T09:58:58+03:00",
+      "subs": 80,
+      "views": 18751,
+      "eps": {
+        "Ixwk2FL60kw": 8922,
+        "SGbl689wejg": 4723,
+        "n92ZyajLqEI": 2963,
+        "hc1BZurOECQ": 1109,
+        "cO6x-VGAn9Q": 703,
+        "VqyP_tjvxF0": 102,
+        "Xv6UJe9nz4I": 86,
+        "L4RAkPaUS3U": 81,
+        "yD0O3DseEns": 62,
+        "By5CDHDFRE4": 0,
+        "6ZE4VpM1goE": 0
+      }
+    },
+    {
+      "t": "2026-12-20T10:43:16+03:00",
+      "subs": 80,
+      "views": 18774,
+      "eps": {
+        "Ixwk2FL60kw": 8922,
+        "SGbl689wejg": 4740,
+        "n92ZyajLqEI": 2969,
+        "hc1BZurOECQ": 1109,
+        "cO6x-VGAn9Q": 703,
+        "VqyP_tjvxF0": 102,
+        "Xv6UJe9nz4I": 86,
+        "L4RAkPaUS3U": 81,
+        "yD0O3DseEns": 62,
+        "By5CDHDFRE4": 0,
+        "6ZE4VpM1goE": 0
+      }
+    },
+    {
+      "t": "2026-12-20T11:59:44+03:00",
+      "subs": 80,
+      "views": 18858,
+      "eps": {
+        "Ixwk2FL60kw": 8923,
+        "SGbl689wejg": 4817,
+        "n92ZyajLqEI": 2967,
+        "hc1BZurOECQ": 1109,
+        "cO6x-VGAn9Q": 703,
+        "VqyP_tjvxF0": 103,
+        "Xv6UJe9nz4I": 86,
+        "L4RAkPaUS3U": 87,
+        "yD0O3DseEns": 63,
+        "By5CDHDFRE4": 0,
+        "6ZE4VpM1goE": 0
+      }
+    },
+    {
+      "t": "2026-12-20T12:29:45+03:00",
+      "subs": 80,
+      "views": 18929,
+      "eps": {
+        "Ixwk2FL60kw": 8924,
+        "SGbl689wejg": 4883,
+        "n92ZyajLqEI": 2976,
+        "hc1BZurOECQ": 1111,
+        "cO6x-VGAn9Q": 703,
+        "VqyP_tjvxF0": 103,
+        "Xv6UJe9nz4I": 86,
+        "L4RAkPaUS3U": 81,
+        "yD0O3DseEns": 62,
+        "By5CDHDFRE4": 0,
+        "6ZE4VpM1goE": 0
+      }
+    },
+    {
+      "t": "2026-12-20T13:58:19+03:00",
+      "subs": 89,
+      "views": 21900,
+      "eps": {
+        "Ixwk2FL60kw": 8927,
+        "SGbl689wejg": 5288,
+        "n92ZyajLqEI": 3040,
+        "hc1BZurOECQ": 1113,
+        "cO6x-VGAn9Q": 703,
+        "VqyP_tjvxF0": 764,
+        "Xv6UJe9nz4I": 92,
+        "L4RAkPaUS3U": 277,
+        "yD0O3DseEns": 930,
+        "By5CDHDFRE4": 766,
+        "6ZE4VpM1goE": 0
+      }
+    },
+    {
+      "t": "2026-12-20T14:56:37+03:00",
+      "subs": 91,
+      "views": 21693,
+      "eps": {
+        "Ixwk2FL60kw": 8926,
+        "SGbl689wejg": 5297,
+        "n92ZyajLqEI": 3041,
+        "hc1BZurOECQ": 1113,
+        "cO6x-VGAn9Q": 703,
+        "VqyP_tjvxF0": 859,
+        "Xv6UJe9nz4I": 92,
+        "L4RAkPaUS3U": 87,
+        "yD0O3DseEns": 849,
+        "By5CDHDFRE4": 726,
+        "6ZE4VpM1goE": 0
+      }
+    },
+    {
+      "t": "2026-12-20T15:35:01+03:00",
+      "subs": 91,
+      "views": 22058,
+      "eps": {
+        "Ixwk2FL60kw": 8927,
+        "SGbl689wejg": 5297,
+        "n92ZyajLqEI": 3044,
+        "hc1BZurOECQ": 1113,
+        "cO6x-VGAn9Q": 703,
+        "VqyP_tjvxF0": 859,
+        "Xv6UJe9nz4I": 92,
+        "L4RAkPaUS3U": 267,
+        "yD0O3DseEns": 930,
+        "By5CDHDFRE4": 826,
+        "6ZE4VpM1goE": 0
+      }
+    },
+    {
+      "t": "2026-12-20T16:26:42+03:00",
+      "subs": 84,
+      "views": 22361,
+      "eps": {
+        "Ixwk2FL60kw": 8927,
+        "SGbl689wejg": 5564,
+        "n92ZyajLqEI": 3060,
+        "hc1BZurOECQ": 1113,
+        "cO6x-VGAn9Q": 703,
+        "VqyP_tjvxF0": 859,
+        "Xv6UJe9nz4I": 92,
+        "L4RAkPaUS3U": 267,
+        "yD0O3DseEns": 950,
+        "By5CDHDFRE4": 826,
+        "6ZE4VpM1goE": 0
+      }
+    },
+    {
+      "t": "2026-12-20T18:48:54+03:00",
+      "subs": 94,
+      "views": 23800,
+      "eps": {
+        "Ixwk2FL60kw": 8948,
+        "SGbl689wejg": 6149,
+        "n92ZyajLqEI": 3122,
+        "hc1BZurOECQ": 1118,
+        "cO6x-VGAn9Q": 703,
+        "VqyP_tjvxF0": 1137,
+        "Xv6UJe9nz4I": 93,
+        "L4RAkPaUS3U": 326,
+        "yD0O3DseEns": 1270,
+        "By5CDHDFRE4": 934,
+        "6ZE4VpM1goE": 0
+      }
+    },
+    {
+      "t": "2026-12-20T19:38:49+03:00",
+      "subs": 94,
+      "views": 23940,
+      "eps": {
+        "Ixwk2FL60kw": 8948,
+        "SGbl689wejg": 6265,
+        "n92ZyajLqEI": 3146,
+        "hc1BZurOECQ": 1118,
+        "cO6x-VGAn9Q": 703,
+        "VqyP_tjvxF0": 1137,
+        "Xv6UJe9nz4I": 93,
+        "L4RAkPaUS3U": 326,
+        "yD0O3DseEns": 1270,
+        "By5CDHDFRE4": 934,
+        "6ZE4VpM1goE": 0
+      }
+    },
+    {
+      "t": "2026-12-20T20:30:33+03:00",
+      "subs": 94,
+      "views": 24064,
+      "eps": {
+        "Ixwk2FL60kw": 8952,
+        "SGbl689wejg": 6373,
+        "n92ZyajLqEI": 3146,
+        "hc1BZurOECQ": 1121,
+        "cO6x-VGAn9Q": 704,
+        "VqyP_tjvxF0": 1170,
+        "Xv6UJe9nz4I": 98,
+        "L4RAkPaUS3U": 354,
+        "yD0O3DseEns": 1285,
+        "By5CDHDFRE4": 956,
+        "6ZE4VpM1goE": 1
+      }
+    },
+    {
+      "t": "2026-12-20T21:10:08+03:00",
+      "subs": 94,
+      "views": 24076,
+      "eps": {
+        "Ixwk2FL60kw": 8952,
+        "SGbl689wejg": 6420,
+        "n92ZyajLqEI": 3146,
+        "hc1BZurOECQ": 1121,
+        "cO6x-VGAn9Q": 704,
+        "VqyP_tjvxF0": 1137,
+        "Xv6UJe9nz4I": 93,
+        "L4RAkPaUS3U": 326,
+        "yD0O3DseEns": 1285,
+        "By5CDHDFRE4": 934,
+        "6ZE4VpM1goE": 1
+      }
+    },
+    {
+      "t": "2026-12-21T02:56:50+03:00",
+      "subs": 97,
+      "views": 24750,
+      "eps": {
+        "Ixwk2FL60kw": 8961,
+        "SGbl689wejg": 6640,
+        "n92ZyajLqEI": 3337,
+        "hc1BZurOECQ": 1129,
+        "cO6x-VGAn9Q": 707,
+        "VqyP_tjvxF0": 1185,
+        "Xv6UJe9nz4I": 100,
+        "L4RAkPaUS3U": 357,
+        "yD0O3DseEns": 1320,
+        "By5CDHDFRE4": 969,
+        "6ZE4VpM1goE": 6
+      }
+    },
+    {
+      "t": "2026-12-21T03:05:59+03:00",
+      "subs": 97,
+      "views": 24756,
+      "eps": {
+        "Ixwk2FL60kw": 8965,
+        "SGbl689wejg": 6642,
+        "n92ZyajLqEI": 3340,
+        "hc1BZurOECQ": 1134,
+        "cO6x-VGAn9Q": 709,
+        "VqyP_tjvxF0": 1202,
+        "Xv6UJe9nz4I": 103,
+        "L4RAkPaUS3U": 362,
+        "yD0O3DseEns": 1323,
+        "By5CDHDFRE4": 970,
+        "6ZE4VpM1goE": 6
+      }
+    },
+    {
+      "t": "2026-12-21T06:39:48+03:00",
+      "subs": 97,
+      "views": 24787,
+      "eps": {
+        "Ixwk2FL60kw": 8965,
+        "SGbl689wejg": 6651,
+        "n92ZyajLqEI": 3348,
+        "hc1BZurOECQ": 1134,
+        "cO6x-VGAn9Q": 710,
+        "VqyP_tjvxF0": 1205,
+        "Xv6UJe9nz4I": 103,
+        "L4RAkPaUS3U": 362,
+        "yD0O3DseEns": 1323,
+        "By5CDHDFRE4": 971,
+        "6ZE4VpM1goE": 6
+      }
+    },
+    {
+      "t": "2026-12-21T07:25:08+03:00",
+      "subs": 97,
+      "views": 24814,
+      "eps": {
+        "Ixwk2FL60kw": 8966,
+        "SGbl689wejg": 6651,
+        "n92ZyajLqEI": 3370,
+        "hc1BZurOECQ": 1135,
+        "cO6x-VGAn9Q": 710,
+        "VqyP_tjvxF0": 1204,
+        "Xv6UJe9nz4I": 104,
+        "L4RAkPaUS3U": 367,
+        "yD0O3DseEns": 1328,
+        "By5CDHDFRE4": 971,
+        "6ZE4VpM1goE": 6
+      }
+    },
+    {
+      "t": "2026-12-21T09:32:34+03:00",
+      "subs": 101,
+      "views": 24841,
+      "eps": {
+        "Ixwk2FL60kw": 8966,
+        "SGbl689wejg": 6660,
+        "n92ZyajLqEI": 3379,
+        "hc1BZurOECQ": 1135,
+        "cO6x-VGAn9Q": 710,
+        "VqyP_tjvxF0": 1205,
+        "Xv6UJe9nz4I": 104,
+        "L4RAkPaUS3U": 367,
+        "yD0O3DseEns": 1328,
+        "By5CDHDFRE4": 971,
+        "6ZE4VpM1goE": 6
+      }
+    },
+    {
+      "t": "2026-12-21T10:54:51+03:00",
+      "subs": 101,
+      "views": 24879,
+      "eps": {
+        "Ixwk2FL60kw": 8966,
+        "SGbl689wejg": 6667,
+        "n92ZyajLqEI": 3379,
+        "hc1BZurOECQ": 1140,
+        "cO6x-VGAn9Q": 710,
+        "VqyP_tjvxF0": 1210,
+        "Xv6UJe9nz4I": 104,
+        "L4RAkPaUS3U": 367,
+        "yD0O3DseEns": 1328,
+        "By5CDHDFRE4": 971,
+        "6ZE4VpM1goE": 6
+      }
+    },
+    {
+      "t": "2026-12-21T11:45:22+03:00",
+      "subs": 102,
+      "views": 24886,
+      "eps": {
+        "Ixwk2FL60kw": 8968,
+        "SGbl689wejg": 6667,
+        "n92ZyajLqEI": 3379,
+        "hc1BZurOECQ": 1148,
+        "cO6x-VGAn9Q": 710,
+        "VqyP_tjvxF0": 1210,
+        "Xv6UJe9nz4I": 106,
+        "L4RAkPaUS3U": 369,
+        "yD0O3DseEns": 1344,
+        "By5CDHDFRE4": 975,
+        "6ZE4VpM1goE": 10
+      }
+    },
+    {
+      "t": "2026-12-21T12:41:02+03:00",
+      "subs": 100,
+      "views": 24942,
+      "eps": {
+        "Ixwk2FL60kw": 8968,
+        "SGbl689wejg": 6667,
+        "n92ZyajLqEI": 3421,
+        "hc1BZurOECQ": 1148,
+        "cO6x-VGAn9Q": 713,
+        "VqyP_tjvxF0": 1210,
+        "Xv6UJe9nz4I": 106,
+        "L4RAkPaUS3U": 369,
+        "yD0O3DseEns": 1344,
+        "By5CDHDFRE4": 975,
+        "6ZE4VpM1goE": 10
+      }
+    },
+    {
+      "t": "2026-12-21T13:30:36+03:00",
+      "subs": 102,
+      "views": 25051,
+      "eps": {
+        "Ixwk2FL60kw": 8968,
+        "SGbl689wejg": 6667,
+        "n92ZyajLqEI": 3421,
+        "hc1BZurOECQ": 1148,
+        "cO6x-VGAn9Q": 713,
+        "VqyP_tjvxF0": 1210,
+        "Xv6UJe9nz4I": 106,
+        "L4RAkPaUS3U": 369,
+        "yD0O3DseEns": 1344,
+        "By5CDHDFRE4": 975,
+        "6ZE4VpM1goE": 10
+      }
+    },
+    {
+      "t": "2026-12-21T14:58:41+03:00",
+      "subs": 104,
+      "views": 25589,
+      "eps": {
+        "Ixwk2FL60kw": 8972,
+        "SGbl689wejg": 6710,
+        "n92ZyajLqEI": 3421,
+        "hc1BZurOECQ": 1148,
+        "cO6x-VGAn9Q": 713,
+        "VqyP_tjvxF0": 1211,
+        "Xv6UJe9nz4I": 106,
+        "L4RAkPaUS3U": 372,
+        "yD0O3DseEns": 1349,
+        "By5CDHDFRE4": 975,
+        "6ZE4VpM1goE": 15
+      }
+    },
+    {
+      "t": "2026-12-21T15:01:47+03:00",
+      "subs": 104,
+      "views": 25642,
+      "eps": {
+        "Ixwk2FL60kw": 8970,
+        "SGbl689wejg": 6680,
+        "n92ZyajLqEI": 3438,
+        "hc1BZurOECQ": 1148,
+        "cO6x-VGAn9Q": 713,
+        "VqyP_tjvxF0": 1211,
+        "Xv6UJe9nz4I": 106,
+        "L4RAkPaUS3U": 372,
+        "yD0O3DseEns": 1349,
+        "By5CDHDFRE4": 980,
+        "6ZE4VpM1goE": 15
+      }
+    },
+    {
+      "t": "2026-12-21T16:53:20+03:00",
+      "subs": 106,
+      "views": 25940,
+      "eps": {
+        "Ixwk2FL60kw": 8970,
+        "SGbl689wejg": 6680,
+        "n92ZyajLqEI": 3438,
+        "hc1BZurOECQ": 1201,
+        "cO6x-VGAn9Q": 713,
+        "VqyP_tjvxF0": 1217,
+        "Xv6UJe9nz4I": 106,
+        "L4RAkPaUS3U": 372,
+        "yD0O3DseEns": 1351,
+        "By5CDHDFRE4": 980,
+        "6ZE4VpM1goE": 15
+      }
+    },
+    {
+      "t": "2026-12-21T17:45:02+03:00",
+      "subs": 106,
+      "views": 26392,
+      "eps": {
+        "Ixwk2FL60kw": 8974,
+        "SGbl689wejg": 6754,
+        "n92ZyajLqEI": 3558,
+        "hc1BZurOECQ": 1201,
+        "cO6x-VGAn9Q": 715,
+        "VqyP_tjvxF0": 1218,
+        "Xv6UJe9nz4I": 108,
+        "L4RAkPaUS3U": 372,
+        "yD0O3DseEns": 1351,
+        "By5CDHDFRE4": 980,
+        "6ZE4VpM1goE": 23
+      }
+    },
+    {
+      "t": "2026-12-21T18:31:37+03:00",
+      "subs": 106,
+      "views": 26393,
+      "eps": {
+        "Ixwk2FL60kw": 8974,
+        "SGbl689wejg": 6770,
+        "n92ZyajLqEI": 3558,
+        "hc1BZurOECQ": 1201,
+        "cO6x-VGAn9Q": 715,
+        "VqyP_tjvxF0": 1217,
+        "Xv6UJe9nz4I": 108,
+        "L4RAkPaUS3U": 372,
+        "yD0O3DseEns": 1349,
+        "By5CDHDFRE4": 977,
+        "6ZE4VpM1goE": 22
+      }
+    },
+    {
+      "t": "2026-12-21T19:45:06+03:00",
+      "subs": 107,
+      "views": 26488,
+      "eps": {
+        "Ixwk2FL60kw": 8974,
+        "SGbl689wejg": 6770,
+        "n92ZyajLqEI": 3604,
+        "hc1BZurOECQ": 1206,
+        "cO6x-VGAn9Q": 716,
+        "VqyP_tjvxF0": 1221,
+        "Xv6UJe9nz4I": 108,
+        "L4RAkPaUS3U": 374,
+        "yD0O3DseEns": 1349,
+        "By5CDHDFRE4": 977,
+        "6ZE4VpM1goE": 22
+      }
+    },
+    {
+      "t": "2026-12-21T20:46:21+03:00",
+      "subs": 107,
+      "views": 26622,
+      "eps": {
+        "Ixwk2FL60kw": 8974,
+        "SGbl689wejg": 6807,
+        "n92ZyajLqEI": 3628,
+        "hc1BZurOECQ": 1206,
+        "cO6x-VGAn9Q": 716,
+        "VqyP_tjvxF0": 1221,
+        "Xv6UJe9nz4I": 108,
+        "L4RAkPaUS3U": 374,
+        "yD0O3DseEns": 1359,
+        "By5CDHDFRE4": 977,
+        "6ZE4VpM1goE": 22
+      }
+    },
+    {
+      "t": "2026-12-21T21:39:52+03:00",
+      "subs": 107,
+      "views": 26585,
+      "eps": {
+        "Ixwk2FL60kw": 8976,
+        "SGbl689wejg": 6808,
+        "n92ZyajLqEI": 3629,
+        "hc1BZurOECQ": 1207,
+        "cO6x-VGAn9Q": 716,
+        "VqyP_tjvxF0": 1221,
+        "Xv6UJe9nz4I": 108,
+        "L4RAkPaUS3U": 377,
+        "yD0O3DseEns": 1359,
+        "By5CDHDFRE4": 981,
+        "6ZE4VpM1goE": 23
+      }
+    },
+    {
+      "t": "2026-12-21T22:52:37+03:00",
+      "subs": 107,
+      "views": 26664,
+      "eps": {
+        "Ixwk2FL60kw": 8979,
+        "SGbl689wejg": 6808,
+        "n92ZyajLqEI": 3629,
+        "hc1BZurOECQ": 1218,
+        "cO6x-VGAn9Q": 721,
+        "VqyP_tjvxF0": 1221,
+        "Xv6UJe9nz4I": 108,
+        "L4RAkPaUS3U": 377,
+        "yD0O3DseEns": 1359,
+        "By5CDHDFRE4": 981,
+        "6ZE4VpM1goE": 31
+      }
+    },
+    {
+      "t": "2026-12-21T23:37:45+03:00",
+      "subs": 107,
+      "views": 26738,
+      "eps": {
+        "Ixwk2FL60kw": 8979,
+        "SGbl689wejg": 6808,
+        "n92ZyajLqEI": 3685,
+        "hc1BZurOECQ": 1218,
+        "cO6x-VGAn9Q": 721,
+        "VqyP_tjvxF0": 1228,
+        "Xv6UJe9nz4I": 110,
+        "L4RAkPaUS3U": 379,
+        "yD0O3DseEns": 1361,
+        "By5CDHDFRE4": 983,
+        "6ZE4VpM1goE": 31
+      }
+    },
+    {
+      "t": "2026-12-22T00:54:30+03:00",
+      "subs": 107,
+      "views": 26845,
+      "eps": {
+        "Ixwk2FL60kw": 8979,
+        "SGbl689wejg": 6808,
+        "n92ZyajLqEI": 3703,
+        "hc1BZurOECQ": 1218,
+        "cO6x-VGAn9Q": 721,
+        "VqyP_tjvxF0": 1228,
+        "Xv6UJe9nz4I": 110,
+        "L4RAkPaUS3U": 383,
+        "yD0O3DseEns": 1361,
+        "By5CDHDFRE4": 983,
+        "6ZE4VpM1goE": 36
+      }
+    },
+    {
+      "t": "2026-12-22T01:27:02+03:00",
+      "subs": 107,
+      "views": 26790,
+      "eps": {
+        "Ixwk2FL60kw": 8979,
+        "SGbl689wejg": 6821,
+        "n92ZyajLqEI": 3718,
+        "hc1BZurOECQ": 1218,
+        "cO6x-VGAn9Q": 721,
+        "VqyP_tjvxF0": 1228,
+        "Xv6UJe9nz4I": 110,
+        "L4RAkPaUS3U": 379,
+        "yD0O3DseEns": 1361,
+        "By5CDHDFRE4": 983,
+        "6ZE4VpM1goE": 37
+      }
+    },
+    {
+      "t": "2026-12-22T02:59:51+03:00",
+      "subs": 106,
+      "views": 26877,
+      "eps": {
+        "Ixwk2FL60kw": 8979,
+        "SGbl689wejg": 6827,
+        "n92ZyajLqEI": 3718,
+        "hc1BZurOECQ": 1222,
+        "cO6x-VGAn9Q": 721,
+        "VqyP_tjvxF0": 1230,
+        "Xv6UJe9nz4I": 111,
+        "L4RAkPaUS3U": 383,
+        "yD0O3DseEns": 1361,
+        "By5CDHDFRE4": 983,
+        "6ZE4VpM1goE": 36
+      }
+    },
+    {
+      "t": "2026-12-22T03:45:50+03:00",
+      "subs": 106,
+      "views": 26886,
+      "eps": {
+        "Ixwk2FL60kw": 8976,
+        "SGbl689wejg": 6827,
+        "n92ZyajLqEI": 3719,
+        "hc1BZurOECQ": 1221,
+        "cO6x-VGAn9Q": 722,
+        "VqyP_tjvxF0": 1230,
+        "Xv6UJe9nz4I": 111,
+        "L4RAkPaUS3U": 384,
+        "yD0O3DseEns": 1361,
+        "By5CDHDFRE4": 984,
+        "6ZE4VpM1goE": 37
+      }
+    },
+    {
+      "t": "2026-12-22T04:10:57+03:00",
+      "subs": 106,
+      "views": 26887,
+      "eps": {
+        "Ixwk2FL60kw": 8976,
+        "SGbl689wejg": 6827,
+        "n92ZyajLqEI": 3718,
+        "hc1BZurOECQ": 1222,
+        "cO6x-VGAn9Q": 721,
+        "VqyP_tjvxF0": 1230,
+        "Xv6UJe9nz4I": 111,
+        "L4RAkPaUS3U": 383,
+        "yD0O3DseEns": 1363,
+        "By5CDHDFRE4": 984,
+        "6ZE4VpM1goE": 37
+      }
+    },
+    {
+      "t": "2026-12-22T05:55:15+03:00",
+      "subs": 106,
+      "views": 26916,
+      "eps": {
+        "Ixwk2FL60kw": 8976,
+        "SGbl689wejg": 6827,
+        "n92ZyajLqEI": 3729,
+        "hc1BZurOECQ": 1227,
+        "cO6x-VGAn9Q": 722,
+        "VqyP_tjvxF0": 1230,
+        "Xv6UJe9nz4I": 111,
+        "L4RAkPaUS3U": 385,
+        "yD0O3DseEns": 1363,
+        "By5CDHDFRE4": 984,
+        "6ZE4VpM1goE": 38
+      }
+    },
+    {
+      "t": "2026-12-22T06:41:52+03:00",
+      "subs": 106,
+      "views": 26904,
+      "eps": {
+        "Ixwk2FL60kw": 8976,
+        "SGbl689wejg": 6828,
+        "n92ZyajLqEI": 3728,
+        "hc1BZurOECQ": 1226,
+        "cO6x-VGAn9Q": 722,
+        "VqyP_tjvxF0": 1230,
+        "Xv6UJe9nz4I": 111,
+        "L4RAkPaUS3U": 384,
+        "yD0O3DseEns": 1362,
+        "By5CDHDFRE4": 984,
+        "6ZE4VpM1goE": 38
+      }
+    },
+    {
+      "t": "2026-12-22T07:57:28+03:00",
+      "subs": 106,
+      "views": 26930,
+      "eps": {
+        "Ixwk2FL60kw": 8977,
+        "SGbl689wejg": 6828,
+        "n92ZyajLqEI": 3730,
+        "hc1BZurOECQ": 1226,
+        "cO6x-VGAn9Q": 722,
+        "VqyP_tjvxF0": 1231,
+        "Xv6UJe9nz4I": 111,
+        "L4RAkPaUS3U": 385,
+        "yD0O3DseEns": 1363,
+        "By5CDHDFRE4": 984,
+        "6ZE4VpM1goE": 38
+      }
+    },
+    {
+      "t": "2026-12-22T08:39:23+03:00",
+      "subs": 106,
+      "views": 26935,
+      "eps": {
+        "Ixwk2FL60kw": 8977,
+        "SGbl689wejg": 6833,
+        "n92ZyajLqEI": 3729,
+        "hc1BZurOECQ": 1227,
+        "cO6x-VGAn9Q": 722,
+        "VqyP_tjvxF0": 1231,
+        "Xv6UJe9nz4I": 111,
+        "L4RAkPaUS3U": 385,
+        "yD0O3DseEns": 1363,
+        "By5CDHDFRE4": 984,
+        "6ZE4VpM1goE": 38
+      }
+    },
+    {
+      "t": "2026-12-22T09:25:46+03:00",
+      "subs": 107,
+      "views": 26938,
+      "eps": {
+        "Ixwk2FL60kw": 8977,
+        "SGbl689wejg": 6833,
+        "n92ZyajLqEI": 3734,
+        "hc1BZurOECQ": 1227,
+        "cO6x-VGAn9Q": 722,
+        "VqyP_tjvxF0": 1231,
+        "Xv6UJe9nz4I": 111,
+        "L4RAkPaUS3U": 385,
+        "yD0O3DseEns": 1363,
+        "By5CDHDFRE4": 986,
+        "6ZE4VpM1goE": 38
+      }
+    },
+    {
+      "t": "2026-12-22T10:39:05+03:00",
+      "subs": 107,
+      "views": 26987,
+      "eps": {
+        "Ixwk2FL60kw": 8979,
+        "SGbl689wejg": 6848,
+        "n92ZyajLqEI": 3733,
+        "hc1BZurOECQ": 1230,
+        "cO6x-VGAn9Q": 723,
+        "VqyP_tjvxF0": 1235,
+        "Xv6UJe9nz4I": 113,
+        "L4RAkPaUS3U": 388,
+        "yD0O3DseEns": 1375,
+        "By5CDHDFRE4": 989,
+        "6ZE4VpM1goE": 42
+      }
+    },
+    {
+      "t": "2026-12-22T11:58:19+03:00",
+      "subs": 107,
+      "views": 27077,
+      "eps": {
+        "Ixwk2FL60kw": 8979,
+        "SGbl689wejg": 6848,
+        "n92ZyajLqEI": 3756,
+        "hc1BZurOECQ": 1231,
+        "cO6x-VGAn9Q": 723,
+        "VqyP_tjvxF0": 1236,
+        "Xv6UJe9nz4I": 113,
+        "L4RAkPaUS3U": 388,
+        "yD0O3DseEns": 1376,
+        "By5CDHDFRE4": 1078,
+        "6ZE4VpM1goE": 39
+      }
+    },
+    {
+      "t": "2026-12-22T12:43:27+03:00",
+      "subs": 107,
+      "views": 27308,
+      "eps": {
+        "Ixwk2FL60kw": 8979,
+        "SGbl689wejg": 6848,
+        "n92ZyajLqEI": 3733,
+        "hc1BZurOECQ": 1230,
+        "cO6x-VGAn9Q": 723,
+        "VqyP_tjvxF0": 1235,
+        "Xv6UJe9nz4I": 113,
+        "L4RAkPaUS3U": 388,
+        "yD0O3DseEns": 1377,
+        "By5CDHDFRE4": 1308,
+        "6ZE4VpM1goE": 42
+      }
+    },
+    {
+      "t": "2026-12-22T13:45:28+03:00",
+      "subs": 107,
+      "views": 27287,
+      "eps": {
+        "Ixwk2FL60kw": 8979,
+        "SGbl689wejg": 6848,
+        "n92ZyajLqEI": 3756,
+        "hc1BZurOECQ": 1231,
+        "cO6x-VGAn9Q": 723,
+        "VqyP_tjvxF0": 1236,
+        "Xv6UJe9nz4I": 113,
+        "L4RAkPaUS3U": 388,
+        "yD0O3DseEns": 1376,
+        "By5CDHDFRE4": 1308,
+        "6ZE4VpM1goE": 43
+      }
+    },
+    {
+      "t": "2026-12-22T14:58:32+03:00",
+      "subs": 108,
+      "views": 27925,
+      "eps": {
+        "Ixwk2FL60kw": 8980,
+        "SGbl689wejg": 6857,
+        "n92ZyajLqEI": 3762,
+        "hc1BZurOECQ": 1232,
+        "cO6x-VGAn9Q": 723,
+        "VqyP_tjvxF0": 1238,
+        "Xv6UJe9nz4I": 113,
+        "L4RAkPaUS3U": 389,
+        "yD0O3DseEns": 1376,
+        "By5CDHDFRE4": 1309,
+        "6ZE4VpM1goE": 43
+      }
+    },
+    {
+      "t": "2026-12-22T15:52:56+03:00",
+      "subs": 109,
+      "views": 28190,
+      "eps": {
+        "Ixwk2FL60kw": 8980,
+        "SGbl689wejg": 6859,
+        "n92ZyajLqEI": 3756,
+        "hc1BZurOECQ": 1233,
+        "cO6x-VGAn9Q": 723,
+        "VqyP_tjvxF0": 1236,
+        "Xv6UJe9nz4I": 113,
+        "L4RAkPaUS3U": 388,
+        "yD0O3DseEns": 1381,
+        "By5CDHDFRE4": 1308,
+        "6ZE4VpM1goE": 43
+      }
+    },
+    {
+      "t": "2026-12-22T16:46:33+03:00",
+      "subs": 110,
+      "views": 28294,
+      "eps": {
+        "Ixwk2FL60kw": 8980,
+        "SGbl689wejg": 6859,
+        "n92ZyajLqEI": 3772,
+        "hc1BZurOECQ": 1233,
+        "cO6x-VGAn9Q": 723,
+        "VqyP_tjvxF0": 1238,
+        "Xv6UJe9nz4I": 113,
+        "L4RAkPaUS3U": 388,
+        "yD0O3DseEns": 1381,
+        "By5CDHDFRE4": 1312,
+        "6ZE4VpM1goE": 44
+      }
+    },
+    {
+      "t": "2026-12-22T17:33:10+03:00",
+      "subs": 112,
+      "views": 28557,
+      "eps": {
+        "Ixwk2FL60kw": 8983,
+        "SGbl689wejg": 6863,
+        "n92ZyajLqEI": 3772,
+        "hc1BZurOECQ": 1233,
+        "cO6x-VGAn9Q": 724,
+        "VqyP_tjvxF0": 1239,
+        "Xv6UJe9nz4I": 114,
+        "L4RAkPaUS3U": 389,
+        "yD0O3DseEns": 1382,
+        "By5CDHDFRE4": 1312,
+        "6ZE4VpM1goE": 43
+      }
+    },
+    {
+      "t": "2026-12-22T18:21:15+03:00",
+      "subs": 112,
+      "views": 28548,
+      "eps": {
+        "Ixwk2FL60kw": 8983,
+        "SGbl689wejg": 6866,
+        "n92ZyajLqEI": 3776,
+        "hc1BZurOECQ": 1238,
+        "cO6x-VGAn9Q": 724,
+        "VqyP_tjvxF0": 1239,
+        "Xv6UJe9nz4I": 114,
+        "L4RAkPaUS3U": 391,
+        "yD0O3DseEns": 1383,
+        "By5CDHDFRE4": 1317,
+        "6ZE4VpM1goE": 44
+      }
+    },
+    {
+      "t": "2026-12-22T19:55:51+03:00",
+      "subs": 113,
+      "views": 28696,
+      "eps": {
+        "Ixwk2FL60kw": 8983,
+        "SGbl689wejg": 6866,
+        "n92ZyajLqEI": 3786,
+        "hc1BZurOECQ": 1238,
+        "cO6x-VGAn9Q": 724,
+        "VqyP_tjvxF0": 1239,
+        "Xv6UJe9nz4I": 114,
+        "L4RAkPaUS3U": 391,
+        "yD0O3DseEns": 1383,
+        "By5CDHDFRE4": 1317,
+        "6ZE4VpM1goE": 44
+      }
+    },
+    {
+      "t": "2026-12-22T20:37:16+03:00",
+      "subs": 116,
+      "views": 28765,
+      "eps": {
+        "Ixwk2FL60kw": 8983,
+        "SGbl689wejg": 6871,
+        "n92ZyajLqEI": 3786,
+        "hc1BZurOECQ": 1238,
+        "cO6x-VGAn9Q": 724,
+        "VqyP_tjvxF0": 1239,
+        "Xv6UJe9nz4I": 114,
+        "L4RAkPaUS3U": 391,
+        "yD0O3DseEns": 1383,
+        "By5CDHDFRE4": 1317,
+        "6ZE4VpM1goE": 44
+      }
+    },
+    {
+      "t": "2026-12-22T21:53:03+03:00",
+      "subs": 116,
+      "views": 28849,
+      "eps": {
+        "Ixwk2FL60kw": 8984,
+        "SGbl689wejg": 6872,
+        "n92ZyajLqEI": 3795,
+        "hc1BZurOECQ": 1239,
+        "cO6x-VGAn9Q": 724,
+        "VqyP_tjvxF0": 1239,
+        "Xv6UJe9nz4I": 114,
+        "L4RAkPaUS3U": 391,
+        "yD0O3DseEns": 1386,
+        "By5CDHDFRE4": 1318,
+        "6ZE4VpM1goE": 44
+      }
+    },
+    {
+      "t": "2026-12-22T22:36:56+03:00",
+      "subs": 116,
+      "views": 28912,
+      "eps": {
+        "Ixwk2FL60kw": 8986,
+        "SGbl689wejg": 6871,
+        "n92ZyajLqEI": 3796,
+        "hc1BZurOECQ": 1240,
+        "cO6x-VGAn9Q": 725,
+        "VqyP_tjvxF0": 1240,
+        "Xv6UJe9nz4I": 118,
+        "L4RAkPaUS3U": 393,
+        "yD0O3DseEns": 1387,
+        "By5CDHDFRE4": 1325,
+        "6ZE4VpM1goE": 44
+      }
+    },
+    {
+      "t": "2026-12-22T23:41:52+03:00",
+      "subs": 116,
+      "views": 28951,
+      "eps": {
+        "Ixwk2FL60kw": 8984,
+        "SGbl689wejg": 6881,
+        "n92ZyajLqEI": 3798,
+        "hc1BZurOECQ": 1240,
+        "cO6x-VGAn9Q": 725,
+        "VqyP_tjvxF0": 1240,
+        "Xv6UJe9nz4I": 118,
+        "L4RAkPaUS3U": 393,
+        "yD0O3DseEns": 1387,
+        "By5CDHDFRE4": 1328,
+        "6ZE4VpM1goE": 47
+      }
+    },
+    {
+      "t": "2026-12-23T00:55:10+03:00",
+      "subs": 116,
+      "views": 29015,
+      "eps": {
+        "Ixwk2FL60kw": 8989,
+        "SGbl689wejg": 6872,
+        "n92ZyajLqEI": 3795,
+        "hc1BZurOECQ": 1242,
+        "cO6x-VGAn9Q": 727,
+        "VqyP_tjvxF0": 1240,
+        "Xv6UJe9nz4I": 118,
+        "L4RAkPaUS3U": 393,
+        "yD0O3DseEns": 1387,
+        "By5CDHDFRE4": 1325,
+        "6ZE4VpM1goE": 46
+      }
+    },
+    {
+      "t": "2026-12-23T02:47:37+03:00",
+      "subs": 116,
+      "views": 29110,
+      "eps": {
+        "Ixwk2FL60kw": 8989,
+        "SGbl689wejg": 6888,
+        "n92ZyajLqEI": 3799,
+        "hc1BZurOECQ": 1242,
+        "cO6x-VGAn9Q": 727,
+        "VqyP_tjvxF0": 1242,
+        "Xv6UJe9nz4I": 119,
+        "L4RAkPaUS3U": 394,
+        "yD0O3DseEns": 1388,
+        "By5CDHDFRE4": 1330,
+        "6ZE4VpM1goE": 49
+      }
+    },
+    {
+      "t": "2026-12-23T03:18:20+03:00",
+      "subs": 116,
+      "views": 29119,
+      "eps": {
+        "Ixwk2FL60kw": 8994,
+        "SGbl689wejg": 6891,
+        "n92ZyajLqEI": 3799,
+        "hc1BZurOECQ": 1242,
+        "cO6x-VGAn9Q": 727,
+        "VqyP_tjvxF0": 1242,
+        "Xv6UJe9nz4I": 119,
+        "L4RAkPaUS3U": 394,
+        "yD0O3DseEns": 1388,
+        "By5CDHDFRE4": 1329,
+        "6ZE4VpM1goE": 49
+      }
+    },
+    {
+      "t": "2026-12-23T04:27:18+03:00",
+      "subs": 116,
+      "views": 29159,
+      "eps": {
+        "Ixwk2FL60kw": 8994,
+        "SGbl689wejg": 6899,
+        "n92ZyajLqEI": 3799,
+        "hc1BZurOECQ": 1242,
+        "cO6x-VGAn9Q": 727,
+        "VqyP_tjvxF0": 1242,
+        "Xv6UJe9nz4I": 119,
+        "L4RAkPaUS3U": 394,
+        "yD0O3DseEns": 1388,
+        "By5CDHDFRE4": 1329,
+        "6ZE4VpM1goE": 49
+      }
+    },
+    {
+      "t": "2026-12-23T05:17:32+03:00",
+      "subs": 116,
+      "views": 29139,
+      "eps": {
+        "Ixwk2FL60kw": 8994,
+        "SGbl689wejg": 6899,
+        "n92ZyajLqEI": 3799,
+        "hc1BZurOECQ": 1242,
+        "cO6x-VGAn9Q": 729,
+        "VqyP_tjvxF0": 1242,
+        "Xv6UJe9nz4I": 119,
+        "L4RAkPaUS3U": 394,
+        "yD0O3DseEns": 1388,
+        "By5CDHDFRE4": 1329,
+        "6ZE4VpM1goE": 50
+      }
+    },
+    {
+      "t": "2026-12-23T06:54:18+03:00",
+      "subs": 116,
+      "views": 29163,
+      "eps": {
+        "Ixwk2FL60kw": 9004,
+        "SGbl689wejg": 6899,
+        "n92ZyajLqEI": 3799,
+        "hc1BZurOECQ": 1244,
+        "cO6x-VGAn9Q": 729,
+        "VqyP_tjvxF0": 1242,
+        "Xv6UJe9nz4I": 119,
+        "L4RAkPaUS3U": 398,
+        "yD0O3DseEns": 1388,
+        "By5CDHDFRE4": 1331,
+        "6ZE4VpM1goE": 51,
+        "y9tCiRjAZvc": 1348,
+        "zkckgAmNsU8": 34,
+        "U5ihJXYO86g": 1478,
+        "ATSIikGedCA": 99
+      }
+    },
+    {
+      "t": "2026-12-23T07:45:00+03:00",
+      "subs": 116,
+      "views": 29165,
+      "eps": {
+        "Ixwk2FL60kw": 9005,
+        "SGbl689wejg": 6899,
+        "n92ZyajLqEI": 3799,
+        "hc1BZurOECQ": 1244,
+        "cO6x-VGAn9Q": 729,
+        "VqyP_tjvxF0": 1242,
+        "Xv6UJe9nz4I": 119,
+        "L4RAkPaUS3U": 398,
+        "yD0O3DseEns": 1389,
+        "By5CDHDFRE4": 1332,
+        "6ZE4VpM1goE": 51,
+        "y9tCiRjAZvc": 1347,
+        "zkckgAmNsU8": 34,
+        "U5ihJXYO86g": 1478,
+        "ATSIikGedCA": 99
+      }
+    },
+    {
+      "t": "2026-12-23T08:34:43+03:00",
+      "subs": 116,
+      "views": 29193,
+      "eps": {
+        "Ixwk2FL60kw": 9005,
+        "SGbl689wejg": 6906,
+        "n92ZyajLqEI": 3799,
+        "hc1BZurOECQ": 1244,
+        "cO6x-VGAn9Q": 729,
+        "VqyP_tjvxF0": 1245,
+        "Xv6UJe9nz4I": 119,
+        "L4RAkPaUS3U": 398,
+        "yD0O3DseEns": 1390,
+        "By5CDHDFRE4": 1331,
+        "6ZE4VpM1goE": 52,
+        "y9tCiRjAZvc": 1348,
+        "zkckgAmNsU8": 34,
+        "U5ihJXYO86g": 1478,
+        "ATSIikGedCA": 99
+      }
+    },
+    {
+      "t": "2026-12-23T09:27:23+03:00",
+      "subs": 116,
+      "views": 29220,
+      "eps": {
+        "Ixwk2FL60kw": 9005,
+        "SGbl689wejg": 6908,
+        "n92ZyajLqEI": 3805,
+        "hc1BZurOECQ": 1249,
+        "cO6x-VGAn9Q": 732,
+        "VqyP_tjvxF0": 1246,
+        "Xv6UJe9nz4I": 121,
+        "L4RAkPaUS3U": 399,
+        "yD0O3DseEns": 1389,
+        "By5CDHDFRE4": 1335,
+        "6ZE4VpM1goE": 53,
+        "y9tCiRjAZvc": 1352,
+        "zkckgAmNsU8": 37,
+        "U5ihJXYO86g": 1489,
+        "ATSIikGedCA": 100
+      }
+    },
+    {
+      "t": "2026-12-23T10:41:08+03:00",
+      "subs": 116,
+      "views": 29224,
+      "eps": {
+        "Ixwk2FL60kw": 9005,
+        "SGbl689wejg": 6906,
+        "n92ZyajLqEI": 3799,
+        "hc1BZurOECQ": 1246,
+        "cO6x-VGAn9Q": 731,
+        "VqyP_tjvxF0": 1245,
+        "Xv6UJe9nz4I": 121,
+        "L4RAkPaUS3U": 400,
+        "yD0O3DseEns": 1390,
+        "By5CDHDFRE4": 1333,
+        "6ZE4VpM1goE": 52,
+        "y9tCiRjAZvc": 1350,
+        "zkckgAmNsU8": 37,
+        "U5ihJXYO86g": 1492,
+        "ATSIikGedCA": 100
+      }
+    },
+    {
+      "t": "2026-12-23T11:57:22+03:00",
+      "subs": 116,
+      "views": 29251,
+      "eps": {
+        "Ixwk2FL60kw": 9012,
+        "SGbl689wejg": 6910,
+        "n92ZyajLqEI": 3805,
+        "hc1BZurOECQ": 1246,
+        "cO6x-VGAn9Q": 731,
+        "VqyP_tjvxF0": 1245,
+        "Xv6UJe9nz4I": 121,
+        "L4RAkPaUS3U": 400,
+        "yD0O3DseEns": 1390,
+        "By5CDHDFRE4": 1333,
+        "6ZE4VpM1goE": 52,
+        "y9tCiRjAZvc": 1350,
+        "zkckgAmNsU8": 37,
+        "U5ihJXYO86g": 1505,
+        "ATSIikGedCA": 100
+      }
+    },
+    {
+      "t": "2026-12-23T12:40:25+03:00",
+      "subs": 116,
+      "views": 29268,
+      "eps": {
+        "Ixwk2FL60kw": 9013,
+        "SGbl689wejg": 6910,
+        "n92ZyajLqEI": 3806,
+        "hc1BZurOECQ": 1251,
+        "cO6x-VGAn9Q": 733,
+        "VqyP_tjvxF0": 1247,
+        "Xv6UJe9nz4I": 121,
+        "L4RAkPaUS3U": 402,
+        "yD0O3DseEns": 1393,
+        "By5CDHDFRE4": 1335,
+        "6ZE4VpM1goE": 54,
+        "y9tCiRjAZvc": 1356,
+        "zkckgAmNsU8": 42,
+        "U5ihJXYO86g": 1505,
+        "ATSIikGedCA": 100
+      }
+    },
+    {
+      "t": "2026-12-23T13:28:17+03:00",
+      "subs": 116,
+      "views": 29274,
+      "eps": {
+        "Ixwk2FL60kw": 9013,
+        "SGbl689wejg": 6910,
+        "n92ZyajLqEI": 3805,
+        "hc1BZurOECQ": 1251,
+        "cO6x-VGAn9Q": 733,
+        "VqyP_tjvxF0": 1245,
+        "Xv6UJe9nz4I": 121,
+        "L4RAkPaUS3U": 402,
+        "yD0O3DseEns": 1393,
+        "By5CDHDFRE4": 1335,
+        "6ZE4VpM1goE": 54,
+        "y9tCiRjAZvc": 1356,
+        "zkckgAmNsU8": 37,
+        "U5ihJXYO86g": 1505,
+        "ATSIikGedCA": 100
+      }
+    },
+    {
+      "t": "2026-12-23T14:49:46+03:00",
+      "subs": 116,
+      "views": 29349,
+      "eps": {
+        "Ixwk2FL60kw": 9059,
+        "SGbl689wejg": 6910,
+        "n92ZyajLqEI": 3806,
+        "hc1BZurOECQ": 1251,
+        "cO6x-VGAn9Q": 733,
+        "VqyP_tjvxF0": 1247,
+        "Xv6UJe9nz4I": 121,
+        "L4RAkPaUS3U": 402,
+        "yD0O3DseEns": 1393,
+        "By5CDHDFRE4": 1335,
+        "6ZE4VpM1goE": 54,
+        "y9tCiRjAZvc": 1357,
+        "zkckgAmNsU8": 42,
+        "U5ihJXYO86g": 1514,
+        "ATSIikGedCA": 100
+      }
+    },
+    {
+      "t": "2026-12-23T15:28:10+03:00",
+      "subs": 116,
+      "views": 29341,
+      "eps": {
+        "Ixwk2FL60kw": 9052,
+        "SGbl689wejg": 6920,
+        "n92ZyajLqEI": 3806,
+        "hc1BZurOECQ": 1252,
+        "cO6x-VGAn9Q": 733,
+        "VqyP_tjvxF0": 1247,
+        "Xv6UJe9nz4I": 121,
+        "L4RAkPaUS3U": 402,
+        "yD0O3DseEns": 1393,
+        "By5CDHDFRE4": 1335,
+        "6ZE4VpM1goE": 54,
+        "y9tCiRjAZvc": 1355,
+        "zkckgAmNsU8": 43,
+        "U5ihJXYO86g": 1514,
+        "ATSIikGedCA": 100
+      }
+    },
+    {
+      "t": "2026-12-23T16:31:53+03:00",
+      "subs": 116,
+      "views": 29456,
+      "eps": {
+        "Ixwk2FL60kw": 9121,
+        "SGbl689wejg": 6936,
+        "n92ZyajLqEI": 3806,
+        "hc1BZurOECQ": 1253,
+        "cO6x-VGAn9Q": 733,
+        "VqyP_tjvxF0": 1248,
+        "Xv6UJe9nz4I": 121,
+        "L4RAkPaUS3U": 402,
+        "yD0O3DseEns": 1393,
+        "By5CDHDFRE4": 1335,
+        "6ZE4VpM1goE": 54,
+        "y9tCiRjAZvc": 1360,
+        "zkckgAmNsU8": 44,
+        "U5ihJXYO86g": 1516,
+        "ATSIikGedCA": 101
+      }
+    },
+    {
+      "t": "2026-12-23T17:25:05+03:00",
+      "subs": 116,
+      "views": 29456,
+      "eps": {
+        "Ixwk2FL60kw": 9121,
+        "SGbl689wejg": 6936,
+        "n92ZyajLqEI": 3806,
+        "hc1BZurOECQ": 1253,
+        "cO6x-VGAn9Q": 733,
+        "VqyP_tjvxF0": 1248,
+        "Xv6UJe9nz4I": 121,
+        "L4RAkPaUS3U": 402,
+        "yD0O3DseEns": 1393,
+        "By5CDHDFRE4": 1335,
+        "6ZE4VpM1goE": 54,
+        "y9tCiRjAZvc": 1360,
+        "zkckgAmNsU8": 44,
+        "U5ihJXYO86g": 1516,
+        "ATSIikGedCA": 101
+      }
+    },
+    {
+      "t": "2026-12-23T18:57:17+03:00",
+      "subs": 116,
+      "views": 29575,
+      "eps": {
+        "Ixwk2FL60kw": 9143,
+        "SGbl689wejg": 6978,
+        "n92ZyajLqEI": 3808,
+        "hc1BZurOECQ": 1254,
+        "cO6x-VGAn9Q": 734,
+        "VqyP_tjvxF0": 1248,
+        "Xv6UJe9nz4I": 122,
+        "L4RAkPaUS3U": 403,
+        "yD0O3DseEns": 1394,
+        "By5CDHDFRE4": 1336,
+        "6ZE4VpM1goE": 55,
+        "y9tCiRjAZvc": 1363,
+        "zkckgAmNsU8": 44,
+        "U5ihJXYO86g": 1523,
+        "ATSIikGedCA": 102
+      }
+    },
+    {
+      "t": "2026-12-23T19:53:53+03:00",
+      "subs": 116,
+      "views": 29581,
+      "eps": {
+        "Ixwk2FL60kw": 9143,
+        "SGbl689wejg": 6978,
+        "n92ZyajLqEI": 3808,
+        "hc1BZurOECQ": 1254,
+        "cO6x-VGAn9Q": 734,
+        "VqyP_tjvxF0": 1248,
+        "Xv6UJe9nz4I": 122,
+        "L4RAkPaUS3U": 403,
+        "yD0O3DseEns": 1394,
+        "By5CDHDFRE4": 1336,
+        "6ZE4VpM1goE": 55,
+        "y9tCiRjAZvc": 1363,
+        "zkckgAmNsU8": 44,
+        "U5ihJXYO86g": 1523,
+        "ATSIikGedCA": 102
+      }
+    },
+    {
+      "t": "2026-12-23T20:38:12+03:00",
+      "subs": 116,
+      "views": 29666,
+      "eps": {
+        "Ixwk2FL60kw": 9146,
+        "SGbl689wejg": 6981,
+        "n92ZyajLqEI": 3808,
+        "hc1BZurOECQ": 1254,
+        "cO6x-VGAn9Q": 734,
+        "VqyP_tjvxF0": 1248,
+        "Xv6UJe9nz4I": 122,
+        "L4RAkPaUS3U": 403,
+        "yD0O3DseEns": 1394,
+        "By5CDHDFRE4": 1335,
+        "6ZE4VpM1goE": 55,
+        "y9tCiRjAZvc": 1365,
+        "zkckgAmNsU8": 44,
+        "U5ihJXYO86g": 1544,
+        "ATSIikGedCA": 102
+      }
+    },
+    {
+      "t": "2026-12-23T21:21:03+03:00",
+      "subs": 116,
+      "views": 29817,
+      "eps": {
+        "Ixwk2FL60kw": 9143,
+        "SGbl689wejg": 6979,
+        "n92ZyajLqEI": 3808,
+        "hc1BZurOECQ": 1254,
+        "cO6x-VGAn9Q": 734,
+        "VqyP_tjvxF0": 1248,
+        "Xv6UJe9nz4I": 122,
+        "L4RAkPaUS3U": 403,
+        "yD0O3DseEns": 1394,
+        "By5CDHDFRE4": 1336,
+        "6ZE4VpM1goE": 56,
+        "y9tCiRjAZvc": 1362,
+        "zkckgAmNsU8": 44,
+        "U5ihJXYO86g": 1536,
+        "ATSIikGedCA": 102
+      }
+    },
+    {
+      "t": "2026-12-23T21:49:00+03:00",
+      "subs": 117,
+      "views": 29933,
+      "eps": {
+        "Ixwk2FL60kw": 9143,
+        "SGbl689wejg": 6978,
+        "n92ZyajLqEI": 3808,
+        "hc1BZurOECQ": 1254,
+        "cO6x-VGAn9Q": 734,
+        "VqyP_tjvxF0": 1248,
+        "Xv6UJe9nz4I": 122,
+        "L4RAkPaUS3U": 403,
+        "yD0O3DseEns": 1394,
+        "By5CDHDFRE4": 1335,
+        "6ZE4VpM1goE": 55,
+        "y9tCiRjAZvc": 1363,
+        "zkckgAmNsU8": 44,
+        "U5ihJXYO86g": 1534,
+        "ATSIikGedCA": 102
+      }
+    },
+    {
+      "t": "2026-12-23T22:17:54+03:00",
+      "subs": 117,
+      "views": 30054,
+      "eps": {
+        "Ixwk2FL60kw": 9146,
+        "SGbl689wejg": 6981,
+        "n92ZyajLqEI": 3808,
+        "hc1BZurOECQ": 1254,
+        "cO6x-VGAn9Q": 734,
+        "VqyP_tjvxF0": 1248,
+        "Xv6UJe9nz4I": 122,
+        "L4RAkPaUS3U": 403,
+        "yD0O3DseEns": 1394,
+        "By5CDHDFRE4": 1335,
+        "6ZE4VpM1goE": 55,
+        "y9tCiRjAZvc": 1365,
+        "zkckgAmNsU8": 44,
+        "U5ihJXYO86g": 1544,
+        "ATSIikGedCA": 102
+      }
+    },
+    {
+      "t": "2026-12-23T22:33:30+03:00",
+      "subs": 117,
+      "views": 30057,
+      "eps": {
+        "Ixwk2FL60kw": 9146,
+        "SGbl689wejg": 6981,
+        "n92ZyajLqEI": 3808,
+        "hc1BZurOECQ": 1254,
+        "cO6x-VGAn9Q": 734,
+        "VqyP_tjvxF0": 1248,
+        "Xv6UJe9nz4I": 122,
+        "L4RAkPaUS3U": 403,
+        "yD0O3DseEns": 1394,
+        "By5CDHDFRE4": 1335,
+        "6ZE4VpM1goE": 55,
+        "y9tCiRjAZvc": 1365,
+        "zkckgAmNsU8": 44,
+        "U5ihJXYO86g": 1544,
+        "ATSIikGedCA": 103
+      }
+    },
+    {
+      "t": "2026-12-23T22:58:08+03:00",
+      "subs": 117,
+      "views": 30092,
+      "eps": {
+        "Ixwk2FL60kw": 9147,
+        "SGbl689wejg": 6981,
+        "n92ZyajLqEI": 3808,
+        "hc1BZurOECQ": 1254,
+        "cO6x-VGAn9Q": 734,
+        "VqyP_tjvxF0": 1249,
+        "Xv6UJe9nz4I": 122,
+        "L4RAkPaUS3U": 406,
+        "yD0O3DseEns": 1394,
+        "By5CDHDFRE4": 1335,
+        "6ZE4VpM1goE": 56,
+        "y9tCiRjAZvc": 1366,
+        "zkckgAmNsU8": 44,
+        "U5ihJXYO86g": 1549,
+        "ATSIikGedCA": 102
+      }
+    },
+    {
+      "t": "2026-12-23T23:29:58+03:00",
+      "subs": 117,
+      "views": 30160,
+      "eps": {
+        "Ixwk2FL60kw": 9152,
+        "SGbl689wejg": 6981,
+        "n92ZyajLqEI": 3811,
+        "hc1BZurOECQ": 1255,
+        "cO6x-VGAn9Q": 734,
+        "VqyP_tjvxF0": 1249,
+        "Xv6UJe9nz4I": 122,
+        "L4RAkPaUS3U": 403,
+        "yD0O3DseEns": 1395,
+        "By5CDHDFRE4": 1335,
+        "6ZE4VpM1goE": 57,
+        "y9tCiRjAZvc": 1365,
+        "zkckgAmNsU8": 45,
+        "U5ihJXYO86g": 1554,
+        "ATSIikGedCA": 103
+      }
+    },
+    {
+      "t": "2026-12-23T23:48:07+03:00",
+      "subs": 117,
+      "views": 30190,
+      "eps": {
+        "Ixwk2FL60kw": 9152,
+        "SGbl689wejg": 6986,
+        "n92ZyajLqEI": 3811,
+        "hc1BZurOECQ": 1255,
+        "cO6x-VGAn9Q": 736,
+        "VqyP_tjvxF0": 1249,
+        "Xv6UJe9nz4I": 124,
+        "L4RAkPaUS3U": 406,
+        "yD0O3DseEns": 1395,
+        "By5CDHDFRE4": 1336,
+        "6ZE4VpM1goE": 57,
+        "y9tCiRjAZvc": 1365,
+        "zkckgAmNsU8": 45,
+        "U5ihJXYO86g": 1554,
+        "ATSIikGedCA": 103
+      }
+    },
+    {
+      "t": "2026-12-24T00:10:34+03:00",
+      "subs": 117,
+      "views": 30256,
+      "eps": {
+        "Ixwk2FL60kw": 9151,
+        "SGbl689wejg": 6986,
+        "n92ZyajLqEI": 3811,
+        "hc1BZurOECQ": 1255,
+        "cO6x-VGAn9Q": 736,
+        "VqyP_tjvxF0": 1249,
+        "Xv6UJe9nz4I": 124,
+        "L4RAkPaUS3U": 406,
+        "yD0O3DseEns": 1395,
+        "By5CDHDFRE4": 1336,
+        "6ZE4VpM1goE": 57,
+        "y9tCiRjAZvc": 1366,
+        "zkckgAmNsU8": 45,
+        "U5ihJXYO86g": 1554,
+        "ATSIikGedCA": 103
+      }
+    },
+    {
+      "t": "2026-12-24T00:21:43+03:00",
+      "subs": 117,
+      "views": 30248,
+      "eps": {
+        "Ixwk2FL60kw": 9152,
+        "SGbl689wejg": 6986,
+        "n92ZyajLqEI": 3811,
+        "hc1BZurOECQ": 1255,
+        "cO6x-VGAn9Q": 736,
+        "VqyP_tjvxF0": 1249,
+        "Xv6UJe9nz4I": 124,
+        "L4RAkPaUS3U": 406,
+        "yD0O3DseEns": 1395,
+        "By5CDHDFRE4": 1336,
+        "6ZE4VpM1goE": 57,
+        "y9tCiRjAZvc": 1366,
+        "zkckgAmNsU8": 45,
+        "U5ihJXYO86g": 1554,
+        "ATSIikGedCA": 103
+      }
+    },
+    {
+      "t": "2026-12-24T00:45:10+03:00",
+      "subs": 117,
+      "views": 30291,
+      "eps": {
+        "Ixwk2FL60kw": 9156,
+        "SGbl689wejg": 6981,
+        "n92ZyajLqEI": 3811,
+        "hc1BZurOECQ": 1254,
+        "cO6x-VGAn9Q": 734,
+        "VqyP_tjvxF0": 1249,
+        "Xv6UJe9nz4I": 124,
+        "L4RAkPaUS3U": 406,
+        "yD0O3DseEns": 1395,
+        "By5CDHDFRE4": 1335,
+        "6ZE4VpM1goE": 57,
+        "y9tCiRjAZvc": 1366,
+        "zkckgAmNsU8": 44,
+        "U5ihJXYO86g": 1554,
+        "ATSIikGedCA": 103
+      }
+    },
+    {
+      "t": "2026-12-24T00:57:36+03:00",
+      "subs": 117,
+      "views": 30313,
+      "eps": {
+        "Ixwk2FL60kw": 9151,
+        "SGbl689wejg": 6986,
+        "n92ZyajLqEI": 3811,
+        "hc1BZurOECQ": 1255,
+        "cO6x-VGAn9Q": 736,
+        "VqyP_tjvxF0": 1249,
+        "Xv6UJe9nz4I": 124,
+        "L4RAkPaUS3U": 406,
+        "yD0O3DseEns": 1395,
+        "By5CDHDFRE4": 1336,
+        "6ZE4VpM1goE": 57,
+        "y9tCiRjAZvc": 1366,
+        "zkckgAmNsU8": 45,
+        "U5ihJXYO86g": 1554,
+        "ATSIikGedCA": 103
+      }
+    },
+    {
+      "t": "2026-12-24T01:24:34+03:00",
+      "subs": 117,
+      "views": 30377,
+      "eps": {
+        "Ixwk2FL60kw": 9157,
+        "SGbl689wejg": 6994,
+        "n92ZyajLqEI": 3811,
+        "hc1BZurOECQ": 1255,
+        "cO6x-VGAn9Q": 736,
+        "VqyP_tjvxF0": 1249,
+        "Xv6UJe9nz4I": 124,
+        "L4RAkPaUS3U": 406,
+        "yD0O3DseEns": 1395,
+        "By5CDHDFRE4": 1336,
+        "6ZE4VpM1goE": 57,
+        "y9tCiRjAZvc": 1366,
+        "zkckgAmNsU8": 45,
+        "U5ihJXYO86g": 1554,
+        "ATSIikGedCA": 103
+      }
+    },
+    {
+      "t": "2026-12-24T01:29:05+03:00",
+      "subs": 117,
+      "views": 30389,
+      "eps": {
+        "Ixwk2FL60kw": 9156,
+        "SGbl689wejg": 6994,
+        "n92ZyajLqEI": 3811,
+        "hc1BZurOECQ": 1255,
+        "cO6x-VGAn9Q": 737,
+        "VqyP_tjvxF0": 1249,
+        "Xv6UJe9nz4I": 124,
+        "L4RAkPaUS3U": 406,
+        "yD0O3DseEns": 1395,
+        "By5CDHDFRE4": 1336,
+        "6ZE4VpM1goE": 57,
+        "y9tCiRjAZvc": 1366,
+        "zkckgAmNsU8": 45,
+        "U5ihJXYO86g": 1554,
+        "ATSIikGedCA": 103
+      }
+    },
+    {
+      "t": "2026-12-24T02:06:18+03:00",
+      "subs": 117,
+      "views": 30453,
+      "eps": {
+        "Ixwk2FL60kw": 9156,
+        "SGbl689wejg": 6986,
+        "n92ZyajLqEI": 3812,
+        "hc1BZurOECQ": 1257,
+        "cO6x-VGAn9Q": 737,
+        "VqyP_tjvxF0": 1250,
+        "Xv6UJe9nz4I": 125,
+        "L4RAkPaUS3U": 406,
+        "yD0O3DseEns": 1396,
+        "By5CDHDFRE4": 1337,
+        "6ZE4VpM1goE": 57,
+        "y9tCiRjAZvc": 1370,
+        "zkckgAmNsU8": 46,
+        "U5ihJXYO86g": 1554,
+        "ATSIikGedCA": 103
+      }
+    },
+    {
+      "t": "2026-12-24T02:40:25+03:00",
+      "subs": 117,
+      "views": 30481,
+      "eps": {
+        "Ixwk2FL60kw": 9152,
+        "SGbl689wejg": 6986,
+        "n92ZyajLqEI": 3811,
+        "hc1BZurOECQ": 1255,
+        "cO6x-VGAn9Q": 736,
+        "VqyP_tjvxF0": 1249,
+        "Xv6UJe9nz4I": 124,
+        "L4RAkPaUS3U": 406,
+        "yD0O3DseEns": 1395,
+        "By5CDHDFRE4": 1336,
+        "6ZE4VpM1goE": 58,
+        "y9tCiRjAZvc": 1366,
+        "zkckgAmNsU8": 45,
+        "U5ihJXYO86g": 1554,
+        "ATSIikGedCA": 106
+      }
+    },
+    {
+      "t": "2026-12-24T02:43:08+03:00",
+      "subs": 117,
+      "views": 30523,
+      "eps": {
+        "Ixwk2FL60kw": 9157,
+        "SGbl689wejg": 6994,
+        "n92ZyajLqEI": 3811,
+        "hc1BZurOECQ": 1255,
+        "cO6x-VGAn9Q": 736,
+        "VqyP_tjvxF0": 1249,
+        "Xv6UJe9nz4I": 125,
+        "L4RAkPaUS3U": 407,
+        "yD0O3DseEns": 1411,
+        "By5CDHDFRE4": 1336,
+        "6ZE4VpM1goE": 58,
+        "y9tCiRjAZvc": 1370,
+        "zkckgAmNsU8": 45,
+        "U5ihJXYO86g": 1554,
+        "ATSIikGedCA": 103
+      }
+    },
+    {
+      "t": "2026-12-24T03:11:14+03:00",
+      "subs": 117,
+      "views": 30581,
+      "eps": {
+        "Ixwk2FL60kw": 9174,
+        "SGbl689wejg": 7001,
+        "n92ZyajLqEI": 3814,
+        "hc1BZurOECQ": 1258,
+        "cO6x-VGAn9Q": 738,
+        "VqyP_tjvxF0": 1252,
+        "Xv6UJe9nz4I": 128,
+        "L4RAkPaUS3U": 409,
+        "yD0O3DseEns": 1413,
+        "By5CDHDFRE4": 1338,
+        "6ZE4VpM1goE": 58,
+        "y9tCiRjAZvc": 1371,
+        "zkckgAmNsU8": 51,
+        "U5ihJXYO86g": 1563,
+        "ATSIikGedCA": 106
+      }
+    },
+    {
+      "t": "2026-12-24T03:15:07+03:00",
+      "subs": 117,
+      "views": 30581,
+      "eps": {
+        "Ixwk2FL60kw": 9174,
+        "SGbl689wejg": 7001,
+        "n92ZyajLqEI": 3814,
+        "hc1BZurOECQ": 1258,
+        "cO6x-VGAn9Q": 738,
+        "VqyP_tjvxF0": 1252,
+        "Xv6UJe9nz4I": 128,
+        "L4RAkPaUS3U": 409,
+        "yD0O3DseEns": 1413,
+        "By5CDHDFRE4": 1338,
+        "6ZE4VpM1goE": 58,
+        "y9tCiRjAZvc": 1371,
+        "zkckgAmNsU8": 51,
+        "U5ihJXYO86g": 1563,
+        "ATSIikGedCA": 106
+      }
+    },
+    {
+      "t": "2026-12-24T04:05:15+03:00",
+      "subs": 117,
+      "views": 30680,
+      "eps": {
+        "Ixwk2FL60kw": 9204,
+        "SGbl689wejg": 7013,
+        "n92ZyajLqEI": 3815,
+        "hc1BZurOECQ": 1261,
+        "cO6x-VGAn9Q": 739,
+        "VqyP_tjvxF0": 1252,
+        "Xv6UJe9nz4I": 128,
+        "L4RAkPaUS3U": 410,
+        "yD0O3DseEns": 1415,
+        "By5CDHDFRE4": 1339,
+        "6ZE4VpM1goE": 59,
+        "y9tCiRjAZvc": 1372,
+        "zkckgAmNsU8": 54,
+        "U5ihJXYO86g": 1564,
+        "ATSIikGedCA": 106
+      }
+    },
+    {
+      "t": "2026-12-24T04:27:05+03:00",
+      "subs": 117,
+      "views": 30613,
+      "eps": {
+        "Ixwk2FL60kw": 9156,
+        "SGbl689wejg": 7008,
+        "n92ZyajLqEI": 3815,
+        "hc1BZurOECQ": 1261,
+        "cO6x-VGAn9Q": 739,
+        "VqyP_tjvxF0": 1253,
+        "Xv6UJe9nz4I": 128,
+        "L4RAkPaUS3U": 406,
+        "yD0O3DseEns": 1415,
+        "By5CDHDFRE4": 1339,
+        "6ZE4VpM1goE": 59,
+        "y9tCiRjAZvc": 1372,
+        "zkckgAmNsU8": 54,
+        "U5ihJXYO86g": 1564,
+        "ATSIikGedCA": 106
+      }
+    },
+    {
+      "t": "2026-12-24T05:00:23+03:00",
+      "subs": 117,
+      "views": 30680,
+      "eps": {
+        "Ixwk2FL60kw": 9204,
+        "SGbl689wejg": 7013,
+        "n92ZyajLqEI": 3815,
+        "hc1BZurOECQ": 1261,
+        "cO6x-VGAn9Q": 739,
+        "VqyP_tjvxF0": 1252,
+        "Xv6UJe9nz4I": 128,
+        "L4RAkPaUS3U": 410,
+        "yD0O3DseEns": 1415,
+        "By5CDHDFRE4": 1339,
+        "6ZE4VpM1goE": 59,
+        "y9tCiRjAZvc": 1372,
+        "zkckgAmNsU8": 54,
+        "U5ihJXYO86g": 1564,
+        "ATSIikGedCA": 106
+      }
+    },
+    {
+      "t": "2026-12-24T05:20:55+03:00",
+      "subs": 117,
+      "views": 30680,
+      "eps": {
+        "Ixwk2FL60kw": 9204,
+        "SGbl689wejg": 7013,
+        "n92ZyajLqEI": 3815,
+        "hc1BZurOECQ": 1261,
+        "cO6x-VGAn9Q": 739,
+        "VqyP_tjvxF0": 1252,
+        "Xv6UJe9nz4I": 128,
+        "L4RAkPaUS3U": 410,
+        "yD0O3DseEns": 1415,
+        "By5CDHDFRE4": 1339,
+        "6ZE4VpM1goE": 59,
+        "y9tCiRjAZvc": 1372,
+        "zkckgAmNsU8": 54,
+        "U5ihJXYO86g": 1564,
+        "ATSIikGedCA": 106
+      }
+    },
+    {
+      "t": "2026-12-24T06:55:55+03:00",
+      "subs": 117,
+      "views": 30692,
+      "eps": {
+        "Ixwk2FL60kw": 9212,
+        "SGbl689wejg": 7014,
+        "n92ZyajLqEI": 3815,
+        "hc1BZurOECQ": 1261,
+        "cO6x-VGAn9Q": 739,
+        "VqyP_tjvxF0": 1255,
+        "Xv6UJe9nz4I": 128,
+        "L4RAkPaUS3U": 410,
+        "yD0O3DseEns": 1415,
+        "By5CDHDFRE4": 1339,
+        "6ZE4VpM1goE": 59,
+        "y9tCiRjAZvc": 1372,
+        "zkckgAmNsU8": 54,
+        "U5ihJXYO86g": 1564,
+        "ATSIikGedCA": 106
+      }
+    },
+    {
+      "t": "2026-12-24T07:25:37+03:00",
+      "subs": 117,
+      "views": 30698,
+      "eps": {
+        "Ixwk2FL60kw": 9212,
+        "SGbl689wejg": 7014,
+        "n92ZyajLqEI": 3815,
+        "hc1BZurOECQ": 1261,
+        "cO6x-VGAn9Q": 739,
+        "VqyP_tjvxF0": 1255,
+        "Xv6UJe9nz4I": 128,
+        "L4RAkPaUS3U": 410,
+        "yD0O3DseEns": 1415,
+        "By5CDHDFRE4": 1339,
+        "6ZE4VpM1goE": 59,
+        "y9tCiRjAZvc": 1372,
+        "zkckgAmNsU8": 54,
+        "U5ihJXYO86g": 1564,
+        "ATSIikGedCA": 108
+      }
+    },
+    {
+      "t": "2026-12-24T07:45:05+03:00",
+      "subs": 117,
+      "views": 30699,
+      "eps": {
+        "Ixwk2FL60kw": 9212,
+        "SGbl689wejg": 7014,
+        "n92ZyajLqEI": 3815,
+        "hc1BZurOECQ": 1261,
+        "cO6x-VGAn9Q": 739,
+        "VqyP_tjvxF0": 1255,
+        "Xv6UJe9nz4I": 128,
+        "L4RAkPaUS3U": 410,
+        "yD0O3DseEns": 1415,
+        "By5CDHDFRE4": 1339,
+        "6ZE4VpM1goE": 59,
+        "y9tCiRjAZvc": 1372,
+        "zkckgAmNsU8": 54,
+        "U5ihJXYO86g": 1564,
+        "ATSIikGedCA": 108
+      }
+    },
+    {
+      "t": "2026-12-24T08:18:10+03:00",
+      "subs": 117,
+      "views": 30695,
+      "eps": {
+        "Ixwk2FL60kw": 9213,
+        "SGbl689wejg": 7014,
+        "n92ZyajLqEI": 3815,
+        "hc1BZurOECQ": 1261,
+        "cO6x-VGAn9Q": 739,
+        "VqyP_tjvxF0": 1253,
+        "Xv6UJe9nz4I": 128,
+        "L4RAkPaUS3U": 410,
+        "yD0O3DseEns": 1415,
+        "By5CDHDFRE4": 1339,
+        "6ZE4VpM1goE": 59,
+        "y9tCiRjAZvc": 1372,
+        "zkckgAmNsU8": 54,
+        "U5ihJXYO86g": 1564,
+        "ATSIikGedCA": 106
+      }
+    },
+    {
+      "t": "2026-12-24T08:36:01+03:00",
+      "subs": 117,
+      "views": 30716,
+      "eps": {
+        "Ixwk2FL60kw": 9214,
+        "SGbl689wejg": 7015,
+        "n92ZyajLqEI": 3816,
+        "hc1BZurOECQ": 1262,
+        "cO6x-VGAn9Q": 740,
+        "VqyP_tjvxF0": 1256,
+        "Xv6UJe9nz4I": 129,
+        "L4RAkPaUS3U": 411,
+        "yD0O3DseEns": 1416,
+        "By5CDHDFRE4": 1340,
+        "6ZE4VpM1goE": 60,
+        "y9tCiRjAZvc": 1373,
+        "zkckgAmNsU8": 55,
+        "U5ihJXYO86g": 1566,
+        "ATSIikGedCA": 109
+      }
+    },
+    {
+      "t": "2026-12-24T09:04:01+03:00",
+      "subs": 117,
+      "views": 30708,
+      "eps": {
+        "Ixwk2FL60kw": 9213,
+        "SGbl689wejg": 7014,
+        "n92ZyajLqEI": 3816,
+        "hc1BZurOECQ": 1261,
+        "cO6x-VGAn9Q": 739,
+        "VqyP_tjvxF0": 1256,
+        "Xv6UJe9nz4I": 129,
+        "L4RAkPaUS3U": 411,
+        "yD0O3DseEns": 1415,
+        "By5CDHDFRE4": 1340,
+        "6ZE4VpM1goE": 59,
+        "y9tCiRjAZvc": 1372,
+        "zkckgAmNsU8": 54,
+        "U5ihJXYO86g": 1564,
+        "ATSIikGedCA": 109
+      }
+    },
+    {
+      "t": "2026-12-24T09:26:30+03:00",
+      "subs": 117,
+      "views": 30700,
+      "eps": {
+        "Ixwk2FL60kw": 9212,
+        "SGbl689wejg": 7014,
+        "n92ZyajLqEI": 3816,
+        "hc1BZurOECQ": 1261,
+        "cO6x-VGAn9Q": 739,
+        "VqyP_tjvxF0": 1255,
+        "Xv6UJe9nz4I": 128,
+        "L4RAkPaUS3U": 411,
+        "yD0O3DseEns": 1415,
+        "By5CDHDFRE4": 1339,
+        "6ZE4VpM1goE": 59,
+        "y9tCiRjAZvc": 1372,
+        "zkckgAmNsU8": 54,
+        "U5ihJXYO86g": 1564,
+        "ATSIikGedCA": 108
+      }
+    },
+    {
+      "t": "2026-12-24T09:59:43+03:00",
+      "subs": 117,
+      "views": 30716,
+      "eps": {
+        "Ixwk2FL60kw": 9214,
+        "SGbl689wejg": 7015,
+        "n92ZyajLqEI": 3816,
+        "hc1BZurOECQ": 1262,
+        "cO6x-VGAn9Q": 740,
+        "VqyP_tjvxF0": 1256,
+        "Xv6UJe9nz4I": 129,
+        "L4RAkPaUS3U": 411,
+        "yD0O3DseEns": 1416,
+        "By5CDHDFRE4": 1340,
+        "6ZE4VpM1goE": 60,
+        "y9tCiRjAZvc": 1373,
+        "zkckgAmNsU8": 55,
+        "U5ihJXYO86g": 1566,
+        "ATSIikGedCA": 109
+      }
+    },
+    {
+      "t": "2026-12-24T10:40:47+03:00",
+      "subs": 117,
+      "views": 30734,
+      "eps": {
+        "Ixwk2FL60kw": 9222,
+        "SGbl689wejg": 7017,
+        "n92ZyajLqEI": 3819,
+        "hc1BZurOECQ": 1262,
+        "cO6x-VGAn9Q": 740,
+        "VqyP_tjvxF0": 1256,
+        "Xv6UJe9nz4I": 129,
+        "L4RAkPaUS3U": 411,
+        "yD0O3DseEns": 1416,
+        "By5CDHDFRE4": 1340,
+        "6ZE4VpM1goE": 60,
+        "y9tCiRjAZvc": 1374,
+        "zkckgAmNsU8": 55,
+        "U5ihJXYO86g": 1568,
+        "ATSIikGedCA": 109
+      }
+    },
+    {
+      "t": "2026-12-24T10:59:01+03:00",
+      "subs": 117,
+      "views": 30745,
+      "eps": {
+        "Ixwk2FL60kw": 9212,
+        "SGbl689wejg": 7015,
+        "n92ZyajLqEI": 3816,
+        "hc1BZurOECQ": 1262,
+        "cO6x-VGAn9Q": 740,
+        "VqyP_tjvxF0": 1256,
+        "Xv6UJe9nz4I": 129,
+        "L4RAkPaUS3U": 411,
+        "yD0O3DseEns": 1416,
+        "By5CDHDFRE4": 1340,
+        "6ZE4VpM1goE": 60,
+        "y9tCiRjAZvc": 1374,
+        "zkckgAmNsU8": 55,
+        "U5ihJXYO86g": 1565,
+        "ATSIikGedCA": 109
+      }
+    },
+    {
+      "t": "2026-12-24T11:36:30+03:00",
+      "subs": 117,
+      "views": 30743,
+      "eps": {
+        "Ixwk2FL60kw": 9224,
+        "SGbl689wejg": 7017,
+        "n92ZyajLqEI": 3819,
+        "hc1BZurOECQ": 1262,
+        "cO6x-VGAn9Q": 740,
+        "VqyP_tjvxF0": 1256,
+        "Xv6UJe9nz4I": 129,
+        "L4RAkPaUS3U": 411,
+        "yD0O3DseEns": 1416,
+        "By5CDHDFRE4": 1340,
+        "6ZE4VpM1goE": 60,
+        "y9tCiRjAZvc": 1374,
+        "zkckgAmNsU8": 55,
+        "U5ihJXYO86g": 1568,
+        "ATSIikGedCA": 109
+      }
+    },
+    {
+      "t": "2026-12-24T11:48:53+03:00",
+      "subs": 117,
+      "views": 30738,
+      "eps": {
+        "Ixwk2FL60kw": 9224,
+        "SGbl689wejg": 7015,
+        "n92ZyajLqEI": 3816,
+        "hc1BZurOECQ": 1262,
+        "cO6x-VGAn9Q": 740,
+        "VqyP_tjvxF0": 1256,
+        "Xv6UJe9nz4I": 129,
+        "L4RAkPaUS3U": 411,
+        "yD0O3DseEns": 1416,
+        "By5CDHDFRE4": 1340,
+        "6ZE4VpM1goE": 60,
+        "y9tCiRjAZvc": 1374,
+        "zkckgAmNsU8": 55,
+        "U5ihJXYO86g": 1568,
+        "ATSIikGedCA": 109
+      }
+    },
+    {
+      "t": "2026-12-24T12:27:57+03:00",
+      "subs": 117,
+      "views": 30763,
+      "eps": {
+        "Ixwk2FL60kw": 9224,
+        "SGbl689wejg": 7017,
+        "n92ZyajLqEI": 3819,
+        "hc1BZurOECQ": 1262,
+        "cO6x-VGAn9Q": 740,
+        "VqyP_tjvxF0": 1256,
+        "Xv6UJe9nz4I": 129,
+        "L4RAkPaUS3U": 411,
+        "yD0O3DseEns": 1416,
+        "By5CDHDFRE4": 1340,
+        "6ZE4VpM1goE": 60,
+        "y9tCiRjAZvc": 1374,
+        "zkckgAmNsU8": 55,
+        "U5ihJXYO86g": 1568,
+        "ATSIikGedCA": 109
+      }
+    },
+    {
+      "t": "2026-12-24T12:34:47+03:00",
+      "subs": 117,
+      "views": 30753,
+      "eps": {
+        "Ixwk2FL60kw": 9224,
+        "SGbl689wejg": 7017,
+        "n92ZyajLqEI": 3822,
+        "hc1BZurOECQ": 1262,
+        "cO6x-VGAn9Q": 740,
+        "VqyP_tjvxF0": 1256,
+        "Xv6UJe9nz4I": 131,
+        "L4RAkPaUS3U": 413,
+        "yD0O3DseEns": 1416,
+        "By5CDHDFRE4": 1341,
+        "6ZE4VpM1goE": 60,
+        "y9tCiRjAZvc": 1378,
+        "zkckgAmNsU8": 55,
+        "U5ihJXYO86g": 1568,
+        "ATSIikGedCA": 109
+      }
+    },
+    {
+      "t": "2026-12-24T13:16:19+03:00",
+      "subs": 118,
+      "views": 30756,
+      "eps": {
+        "Ixwk2FL60kw": 9224,
+        "SGbl689wejg": 7016,
+        "n92ZyajLqEI": 3822,
+        "hc1BZurOECQ": 1262,
+        "cO6x-VGAn9Q": 740,
+        "VqyP_tjvxF0": 1256,
+        "Xv6UJe9nz4I": 129,
+        "L4RAkPaUS3U": 413,
+        "yD0O3DseEns": 1416,
+        "By5CDHDFRE4": 1341,
+        "6ZE4VpM1goE": 60,
+        "y9tCiRjAZvc": 1378,
+        "zkckgAmNsU8": 55,
+        "U5ihJXYO86g": 1568,
+        "ATSIikGedCA": 109
+      }
+    },
+    {
+      "t": "2026-12-24T13:22:05+03:00",
+      "subs": 118,
+      "views": 30754,
+      "eps": {
+        "Ixwk2FL60kw": 9224,
+        "SGbl689wejg": 7017,
+        "n92ZyajLqEI": 3822,
+        "hc1BZurOECQ": 1262,
+        "cO6x-VGAn9Q": 740,
+        "VqyP_tjvxF0": 1256,
+        "Xv6UJe9nz4I": 131,
+        "L4RAkPaUS3U": 413,
+        "yD0O3DseEns": 1416,
+        "By5CDHDFRE4": 1341,
+        "6ZE4VpM1goE": 60,
+        "y9tCiRjAZvc": 1378,
+        "zkckgAmNsU8": 55,
+        "U5ihJXYO86g": 1568,
+        "ATSIikGedCA": 109
+      }
+    },
+    {
+      "t": "2026-12-24T14:09:38+03:00",
+      "subs": 117,
+      "views": 30831,
+      "eps": {
+        "Ixwk2FL60kw": 9264,
+        "SGbl689wejg": 7021,
+        "n92ZyajLqEI": 3822,
+        "hc1BZurOECQ": 1262,
+        "cO6x-VGAn9Q": 740,
+        "VqyP_tjvxF0": 1257,
+        "Xv6UJe9nz4I": 131,
+        "L4RAkPaUS3U": 411,
+        "yD0O3DseEns": 1416,
+        "By5CDHDFRE4": 1340,
+        "6ZE4VpM1goE": 60,
+        "y9tCiRjAZvc": 1378,
+        "zkckgAmNsU8": 55,
+        "U5ihJXYO86g": 1568,
+        "ATSIikGedCA": 109
+      }
+    },
+    {
+      "t": "2026-12-24T14:13:11+03:00",
+      "subs": 117,
+      "views": 30813,
+      "eps": {
+        "Ixwk2FL60kw": 9264,
+        "SGbl689wejg": 7017,
+        "n92ZyajLqEI": 3822,
+        "hc1BZurOECQ": 1263,
+        "cO6x-VGAn9Q": 741,
+        "VqyP_tjvxF0": 1257,
+        "Xv6UJe9nz4I": 129,
+        "L4RAkPaUS3U": 413,
+        "yD0O3DseEns": 1417,
+        "By5CDHDFRE4": 1341,
+        "6ZE4VpM1goE": 60,
+        "y9tCiRjAZvc": 1378,
+        "zkckgAmNsU8": 57,
+        "U5ihJXYO86g": 1568,
+        "ATSIikGedCA": 111
+      }
+    },
+    {
+      "t": "2026-12-24T14:50:14+03:00",
+      "subs": 118,
+      "views": 30855,
+      "eps": {
+        "Ixwk2FL60kw": 9262,
+        "SGbl689wejg": 7023,
+        "n92ZyajLqEI": 3819,
+        "hc1BZurOECQ": 1263,
+        "cO6x-VGAn9Q": 740,
+        "VqyP_tjvxF0": 1257,
+        "Xv6UJe9nz4I": 131,
+        "L4RAkPaUS3U": 413,
+        "yD0O3DseEns": 1417,
+        "By5CDHDFRE4": 1340,
+        "6ZE4VpM1goE": 61,
+        "y9tCiRjAZvc": 1378,
+        "zkckgAmNsU8": 57,
+        "U5ihJXYO86g": 1581,
+        "ATSIikGedCA": 111
+      }
+    },
+    {
+      "t": "2026-12-24T14:52:51+03:00",
+      "subs": 118,
+      "views": 30851,
+      "eps": {
+        "Ixwk2FL60kw": 9264,
+        "SGbl689wejg": 7017,
+        "n92ZyajLqEI": 3822,
+        "hc1BZurOECQ": 1263,
+        "cO6x-VGAn9Q": 741,
+        "VqyP_tjvxF0": 1257,
+        "Xv6UJe9nz4I": 129,
+        "L4RAkPaUS3U": 413,
+        "yD0O3DseEns": 1417,
+        "By5CDHDFRE4": 1341,
+        "6ZE4VpM1goE": 60,
+        "y9tCiRjAZvc": 1378,
+        "zkckgAmNsU8": 57,
+        "U5ihJXYO86g": 1568,
+        "ATSIikGedCA": 111
+      }
+    },
+    {
+      "t": "2026-12-24T15:30:17+03:00",
+      "subs": 118,
+      "views": 30854,
+      "eps": {
+        "Ixwk2FL60kw": 9273,
+        "SGbl689wejg": 7021,
+        "n92ZyajLqEI": 3822,
+        "hc1BZurOECQ": 1263,
+        "cO6x-VGAn9Q": 741,
+        "VqyP_tjvxF0": 1257,
+        "Xv6UJe9nz4I": 131,
+        "L4RAkPaUS3U": 413,
+        "yD0O3DseEns": 1417,
+        "By5CDHDFRE4": 1341,
+        "6ZE4VpM1goE": 61,
+        "y9tCiRjAZvc": 1378,
+        "zkckgAmNsU8": 57,
+        "U5ihJXYO86g": 1581,
+        "ATSIikGedCA": 111
+      }
+    },
+    {
+      "t": "2026-12-24T15:30:40+03:00",
+      "subs": 118,
+      "views": 30823,
+      "eps": {
+        "Ixwk2FL60kw": 9264,
+        "SGbl689wejg": 7017,
+        "n92ZyajLqEI": 3822,
+        "hc1BZurOECQ": 1262,
+        "cO6x-VGAn9Q": 742,
+        "VqyP_tjvxF0": 1257,
+        "Xv6UJe9nz4I": 131,
+        "L4RAkPaUS3U": 413,
+        "yD0O3DseEns": 1417,
+        "By5CDHDFRE4": 1341,
+        "6ZE4VpM1goE": 60,
+        "y9tCiRjAZvc": 1378,
+        "zkckgAmNsU8": 55,
+        "U5ihJXYO86g": 1581,
+        "ATSIikGedCA": 109
+      }
+    },
+    {
+      "t": "2026-12-24T16:31:28+03:00",
+      "subs": 118,
+      "views": 30866,
+      "eps": {
+        "Ixwk2FL60kw": 9264,
+        "SGbl689wejg": 7017,
+        "n92ZyajLqEI": 3822,
+        "hc1BZurOECQ": 1263,
+        "cO6x-VGAn9Q": 741,
+        "VqyP_tjvxF0": 1257,
+        "Xv6UJe9nz4I": 131,
+        "L4RAkPaUS3U": 413,
+        "yD0O3DseEns": 1417,
+        "By5CDHDFRE4": 1341,
+        "6ZE4VpM1goE": 61,
+        "y9tCiRjAZvc": 1378,
+        "zkckgAmNsU8": 57,
+        "U5ihJXYO86g": 1581,
+        "ATSIikGedCA": 111
+      }
+    },
+    {
+      "t": "2026-12-24T16:32:33+03:00",
+      "subs": 118,
+      "views": 30879,
+      "eps": {
+        "Ixwk2FL60kw": 9264,
+        "SGbl689wejg": 7029,
+        "n92ZyajLqEI": 3822,
+        "hc1BZurOECQ": 1263,
+        "cO6x-VGAn9Q": 742,
+        "VqyP_tjvxF0": 1257,
+        "Xv6UJe9nz4I": 131,
+        "L4RAkPaUS3U": 413,
+        "yD0O3DseEns": 1417,
+        "By5CDHDFRE4": 1341,
+        "6ZE4VpM1goE": 61,
+        "y9tCiRjAZvc": 1378,
+        "zkckgAmNsU8": 57,
+        "U5ihJXYO86g": 1581,
+        "ATSIikGedCA": 111
+      }
+    },
+    {
+      "t": "2026-12-24T17:21:44+03:00",
+      "subs": 118,
+      "views": 30879,
+      "eps": {
+        "Ixwk2FL60kw": 9264,
+        "SGbl689wejg": 7029,
+        "n92ZyajLqEI": 3822,
+        "hc1BZurOECQ": 1263,
+        "cO6x-VGAn9Q": 742,
+        "VqyP_tjvxF0": 1257,
+        "Xv6UJe9nz4I": 131,
+        "L4RAkPaUS3U": 413,
+        "yD0O3DseEns": 1417,
+        "By5CDHDFRE4": 1341,
+        "6ZE4VpM1goE": 61,
+        "y9tCiRjAZvc": 1378,
+        "zkckgAmNsU8": 57,
+        "U5ihJXYO86g": 1581,
+        "ATSIikGedCA": 111
+      }
+    },
+    {
+      "t": "2026-12-24T17:22:56+03:00",
+      "subs": 118,
+      "views": 30872,
+      "eps": {
+        "Ixwk2FL60kw": 9264,
+        "SGbl689wejg": 7029,
+        "n92ZyajLqEI": 3822,
+        "hc1BZurOECQ": 1263,
+        "cO6x-VGAn9Q": 742,
+        "VqyP_tjvxF0": 1257,
+        "Xv6UJe9nz4I": 131,
+        "L4RAkPaUS3U": 413,
+        "yD0O3DseEns": 1417,
+        "By5CDHDFRE4": 1341,
+        "6ZE4VpM1goE": 61,
+        "y9tCiRjAZvc": 1378,
+        "zkckgAmNsU8": 57,
+        "U5ihJXYO86g": 1581,
+        "ATSIikGedCA": 111
+      }
+    },
+    {
+      "t": "2026-12-24T18:09:32+03:00",
+      "subs": 118,
+      "views": 30958,
+      "eps": {
+        "Ixwk2FL60kw": 9302,
+        "SGbl689wejg": 7032,
+        "n92ZyajLqEI": 3824,
+        "hc1BZurOECQ": 1264,
+        "cO6x-VGAn9Q": 743,
+        "VqyP_tjvxF0": 1258,
+        "Xv6UJe9nz4I": 133,
+        "L4RAkPaUS3U": 415,
+        "yD0O3DseEns": 1418,
+        "By5CDHDFRE4": 1343,
+        "6ZE4VpM1goE": 62,
+        "y9tCiRjAZvc": 1379,
+        "zkckgAmNsU8": 58,
+        "U5ihJXYO86g": 1588,
+        "ATSIikGedCA": 112
+      }
+    },
+    {
+      "t": "2026-12-24T18:11:30+03:00",
+      "subs": 118,
+      "views": 30919,
+      "eps": {
+        "Ixwk2FL60kw": 9302,
+        "SGbl689wejg": 7029,
+        "n92ZyajLqEI": 3822,
+        "hc1BZurOECQ": 1263,
+        "cO6x-VGAn9Q": 742,
+        "VqyP_tjvxF0": 1257,
+        "Xv6UJe9nz4I": 131,
+        "L4RAkPaUS3U": 413,
+        "yD0O3DseEns": 1417,
+        "By5CDHDFRE4": 1341,
+        "6ZE4VpM1goE": 61,
+        "y9tCiRjAZvc": 1378,
+        "zkckgAmNsU8": 57,
+        "U5ihJXYO86g": 1581,
+        "ATSIikGedCA": 111
+      }
+    },
+    {
+      "t": "2026-12-24T18:52:57+03:00",
+      "subs": 118,
+      "views": 30958,
+      "eps": {
+        "Ixwk2FL60kw": 9302,
+        "SGbl689wejg": 7032,
+        "n92ZyajLqEI": 3824,
+        "hc1BZurOECQ": 1264,
+        "cO6x-VGAn9Q": 743,
+        "VqyP_tjvxF0": 1258,
+        "Xv6UJe9nz4I": 133,
+        "L4RAkPaUS3U": 415,
+        "yD0O3DseEns": 1418,
+        "By5CDHDFRE4": 1343,
+        "6ZE4VpM1goE": 62,
+        "y9tCiRjAZvc": 1379,
+        "zkckgAmNsU8": 58,
+        "U5ihJXYO86g": 1588,
+        "ATSIikGedCA": 112
+      }
+    },
+    {
+      "t": "2026-12-24T18:54:38+03:00",
+      "subs": 118,
+      "views": 30958,
+      "eps": {
+        "Ixwk2FL60kw": 9302,
+        "SGbl689wejg": 7032,
+        "n92ZyajLqEI": 3824,
+        "hc1BZurOECQ": 1264,
+        "cO6x-VGAn9Q": 743,
+        "VqyP_tjvxF0": 1258,
+        "Xv6UJe9nz4I": 133,
+        "L4RAkPaUS3U": 415,
+        "yD0O3DseEns": 1418,
+        "By5CDHDFRE4": 1343,
+        "6ZE4VpM1goE": 62,
+        "y9tCiRjAZvc": 1379,
+        "zkckgAmNsU8": 58,
+        "U5ihJXYO86g": 1588,
+        "ATSIikGedCA": 112
+      }
+    },
+    {
+      "t": "2026-12-24T19:30:29+03:00",
+      "subs": 118,
+      "views": 30963,
+      "eps": {
+        "Ixwk2FL60kw": 9302,
+        "SGbl689wejg": 7029,
+        "n92ZyajLqEI": 3822,
+        "hc1BZurOECQ": 1264,
+        "cO6x-VGAn9Q": 742,
+        "VqyP_tjvxF0": 1257,
+        "Xv6UJe9nz4I": 131,
+        "L4RAkPaUS3U": 413,
+        "yD0O3DseEns": 1417,
+        "By5CDHDFRE4": 1343,
+        "6ZE4VpM1goE": 62,
+        "y9tCiRjAZvc": 1378,
+        "zkckgAmNsU8": 57,
+        "U5ihJXYO86g": 1589,
+        "ATSIikGedCA": 111
+      }
+    },
+    {
+      "t": "2026-12-24T19:39:05+03:00",
+      "subs": 118,
+      "views": 30939,
+      "eps": {
+        "Ixwk2FL60kw": 9302,
+        "SGbl689wejg": 7029,
+        "n92ZyajLqEI": 3824,
+        "hc1BZurOECQ": 1264,
+        "cO6x-VGAn9Q": 743,
+        "VqyP_tjvxF0": 1258,
+        "Xv6UJe9nz4I": 131,
+        "L4RAkPaUS3U": 415,
+        "yD0O3DseEns": 1419,
+        "By5CDHDFRE4": 1343,
+        "6ZE4VpM1goE": 61,
+        "y9tCiRjAZvc": 1379,
+        "zkckgAmNsU8": 57,
+        "U5ihJXYO86g": 1589,
+        "ATSIikGedCA": 111
+      }
+    },
+    {
+      "t": "2026-12-24T20:14:35+03:00",
+      "subs": 118,
+      "views": 30971,
+      "eps": {
+        "Ixwk2FL60kw": 9302,
+        "SGbl689wejg": 7032,
+        "n92ZyajLqEI": 3822,
+        "hc1BZurOECQ": 1264,
+        "cO6x-VGAn9Q": 742,
+        "VqyP_tjvxF0": 1258,
+        "Xv6UJe9nz4I": 133,
+        "L4RAkPaUS3U": 413,
+        "yD0O3DseEns": 1417,
+        "By5CDHDFRE4": 1343,
+        "6ZE4VpM1goE": 62,
+        "y9tCiRjAZvc": 1378,
+        "zkckgAmNsU8": 57,
+        "U5ihJXYO86g": 1589,
+        "ATSIikGedCA": 111
+      }
+    },
+    {
+      "t": "2026-12-24T20:22:02+03:00",
+      "subs": 118,
+      "views": 30979,
+      "eps": {
+        "Ixwk2FL60kw": 9310,
+        "SGbl689wejg": 7032,
+        "n92ZyajLqEI": 3824,
+        "hc1BZurOECQ": 1264,
+        "cO6x-VGAn9Q": 743,
+        "VqyP_tjvxF0": 1258,
+        "Xv6UJe9nz4I": 133,
+        "L4RAkPaUS3U": 415,
+        "yD0O3DseEns": 1419,
+        "By5CDHDFRE4": 1343,
+        "6ZE4VpM1goE": 62,
+        "y9tCiRjAZvc": 1379,
+        "zkckgAmNsU8": 58,
+        "U5ihJXYO86g": 1590,
+        "ATSIikGedCA": 112
+      }
+    },
+    {
+      "t": "2026-12-24T20:51:26+03:00",
+      "subs": 118,
+      "views": 30999,
+      "eps": {
+        "Ixwk2FL60kw": 9318,
+        "SGbl689wejg": 7032,
+        "n92ZyajLqEI": 3824,
+        "hc1BZurOECQ": 1264,
+        "cO6x-VGAn9Q": 743,
+        "VqyP_tjvxF0": 1258,
+        "Xv6UJe9nz4I": 133,
+        "L4RAkPaUS3U": 415,
+        "yD0O3DseEns": 1419,
+        "By5CDHDFRE4": 1343,
+        "6ZE4VpM1goE": 62,
+        "y9tCiRjAZvc": 1379,
+        "zkckgAmNsU8": 58,
+        "U5ihJXYO86g": 1590,
+        "ATSIikGedCA": 112
+      }
+    },
+    {
+      "t": "2026-12-24T20:59:18+03:00",
+      "subs": 118,
+      "views": 31017,
+      "eps": {
+        "Ixwk2FL60kw": 9302,
+        "SGbl689wejg": 7037,
+        "n92ZyajLqEI": 3824,
+        "hc1BZurOECQ": 1264,
+        "cO6x-VGAn9Q": 743,
+        "VqyP_tjvxF0": 1258,
+        "Xv6UJe9nz4I": 133,
+        "L4RAkPaUS3U": 415,
+        "yD0O3DseEns": 1419,
+        "By5CDHDFRE4": 1343,
+        "6ZE4VpM1goE": 62,
+        "y9tCiRjAZvc": 1379,
+        "zkckgAmNsU8": 58,
+        "U5ihJXYO86g": 1590,
+        "ATSIikGedCA": 113
+      }
+    },
+    {
+      "t": "2026-12-24T21:22:18+03:00",
+      "subs": 118,
+      "views": 31056,
+      "eps": {
+        "Ixwk2FL60kw": 9318,
+        "SGbl689wejg": 7040,
+        "n92ZyajLqEI": 3824,
+        "hc1BZurOECQ": 1264,
+        "cO6x-VGAn9Q": 743,
+        "VqyP_tjvxF0": 1258,
+        "Xv6UJe9nz4I": 133,
+        "L4RAkPaUS3U": 415,
+        "yD0O3DseEns": 1419,
+        "By5CDHDFRE4": 1343,
+        "6ZE4VpM1goE": 62,
+        "y9tCiRjAZvc": 1379,
+        "zkckgAmNsU8": 58,
+        "U5ihJXYO86g": 1590,
+        "ATSIikGedCA": 112
+      }
+    },
+    {
+      "t": "2026-12-24T21:38:05+03:00",
+      "subs": 118,
+      "views": 31073,
+      "eps": {
+        "Ixwk2FL60kw": 9318,
+        "SGbl689wejg": 7040,
+        "n92ZyajLqEI": 3824,
+        "hc1BZurOECQ": 1264,
+        "cO6x-VGAn9Q": 743,
+        "VqyP_tjvxF0": 1258,
+        "Xv6UJe9nz4I": 133,
+        "L4RAkPaUS3U": 415,
+        "yD0O3DseEns": 1419,
+        "By5CDHDFRE4": 1343,
+        "6ZE4VpM1goE": 62,
+        "y9tCiRjAZvc": 1379,
+        "zkckgAmNsU8": 58,
+        "U5ihJXYO86g": 1590,
+        "ATSIikGedCA": 112
+      }
+    }
   ],
-  "warmup": "جارية — إيقاف نشر مؤقت",
-  "test": "بانتظار التحديد",
-  "checked_at": "2026-12-24T09:40:00+03:00",
-  "by": "سعود، مسؤول تيك توك"
- },
- "x": {
-  "followers": 1,
-  "posts": [
-   {
-    "city": "الرياض",
-    "views": 66
-   },
-   {
-    "city": "مكة المكرمة",
-    "views": 64
-   },
-   {
-    "city": "المدينة المنورة",
-    "views": 68
-   },
-   {
-    "city": "العلا",
-    "views": 53
-   },
-   {
-    "city": "الطائف",
-    "views": 53
-   },
-   {
-    "city": "حائل",
-    "views": 40
-   },
-   {
-    "city": "جدة",
-    "views": 37
-   },
-   {
-    "city": "أبها",
-    "views": 28
-   },
-   {
-    "city": "خميس مشيط",
-    "views": 32
-   },
-   {
-    "city": "رجال ألمع",
-    "views": 17
-   },
-   {
-    "city": "النماص",
-    "views": 17
-   },
-   {
-    "city": "تنومة",
-    "views": 5
-   }
-  ],
-  "next": "محايل عسير — الليلة 21:15",
-  "checked_at": "2026-12-24T20:40:00+03:00",
-  "by": "فيصل، مراقب القناة"
- },
- "history": [
-  {
-   "t": "2026-12-19T22:23:00+03:00",
-   "subs": 79,
-   "views": 17449,
-   "eps": {
-    "Ixwk2FL60kw": 8282,
-    "SGbl689wejg": 4493,
-    "n92ZyajLqEI": 2842,
-    "hc1BZurOECQ": 1054,
-    "cO6x-VGAn9Q": 469,
-    "VqyP_tjvxF0": 98,
-    "Xv6UJe9nz4I": 79,
-    "L4RAkPaUS3U": 76,
-    "yD0O3DseEns": 56,
-    "By5CDHDFRE4": 0,
-    "6ZE4VpM1goE": 0
-   }
-  },
-  {
-   "t": "2026-12-20T00:51:12+03:00",
-   "subs": 79,
-   "views": 18074,
-   "eps": {
-    "Ixwk2FL60kw": 8784,
-    "SGbl689wejg": 4532,
-    "n92ZyajLqEI": 2815,
-    "hc1BZurOECQ": 1060,
-    "cO6x-VGAn9Q": 572,
-    "VqyP_tjvxF0": 98,
-    "Xv6UJe9nz4I": 79,
-    "L4RAkPaUS3U": 78,
-    "yD0O3DseEns": 56,
-    "By5CDHDFRE4": 0,
-    "6ZE4VpM1goE": 0
-   }
-  },
-  {
-   "t": "2026-12-20T01:13:48+03:00",
-   "subs": 80,
-   "views": 18138,
-   "eps": {
-    "Ixwk2FL60kw": 8829,
-    "SGbl689wejg": 4558,
-    "n92ZyajLqEI": 2807,
-    "hc1BZurOECQ": 1061,
-    "cO6x-VGAn9Q": 572,
-    "VqyP_tjvxF0": 99,
-    "Xv6UJe9nz4I": 81,
-    "L4RAkPaUS3U": 75,
-    "yD0O3DseEns": 56,
-    "By5CDHDFRE4": 0,
-    "6ZE4VpM1goE": 0
-   }
-  },
-  {
-   "t": "2026-12-20T05:52:26+03:00",
-   "subs": 80,
-   "views": 18580,
-   "eps": {
-    "Ixwk2FL60kw": 8891,
-    "SGbl689wejg": 4601,
-    "n92ZyajLqEI": 2931,
-    "hc1BZurOECQ": 1097,
-    "cO6x-VGAn9Q": 703,
-    "VqyP_tjvxF0": 101,
-    "Xv6UJe9nz4I": 85,
-    "L4RAkPaUS3U": 80,
-    "yD0O3DseEns": 61,
-    "By5CDHDFRE4": 0,
-    "6ZE4VpM1goE": 0
-   }
-  },
-  {
-   "t": "2026-12-20T06:55:56+03:00",
-   "subs": 80,
-   "views": 18607,
-   "eps": {
-    "Ixwk2FL60kw": 8882,
-    "SGbl689wejg": 4684,
-    "n92ZyajLqEI": 2958,
-    "hc1BZurOECQ": 1096,
-    "cO6x-VGAn9Q": 703,
-    "VqyP_tjvxF0": 101,
-    "Xv6UJe9nz4I": 85,
-    "L4RAkPaUS3U": 81,
-    "yD0O3DseEns": 61,
-    "By5CDHDFRE4": 0,
-    "6ZE4VpM1goE": 0
-   }
-  },
-  {
-   "t": "2026-12-20T07:59:06+03:00",
-   "subs": 80,
-   "views": 18686,
-   "eps": {
-    "Ixwk2FL60kw": 8891,
-    "SGbl689wejg": 4705,
-    "n92ZyajLqEI": 2963,
-    "hc1BZurOECQ": 1097,
-    "cO6x-VGAn9Q": 703,
-    "VqyP_tjvxF0": 101,
-    "Xv6UJe9nz4I": 85,
-    "L4RAkPaUS3U": 80,
-    "yD0O3DseEns": 61,
-    "By5CDHDFRE4": 0,
-    "6ZE4VpM1goE": 0
-   }
-  },
-  {
-   "t": "2026-12-20T08:59:50+03:00",
-   "subs": 80,
-   "views": 18750,
-   "eps": {
-    "Ixwk2FL60kw": 8922,
-    "SGbl689wejg": 4722,
-    "n92ZyajLqEI": 2963,
-    "hc1BZurOECQ": 1109,
-    "cO6x-VGAn9Q": 703,
-    "VqyP_tjvxF0": 102,
-    "Xv6UJe9nz4I": 86,
-    "L4RAkPaUS3U": 81,
-    "yD0O3DseEns": 62,
-    "By5CDHDFRE4": 0,
-    "6ZE4VpM1goE": 0
-   }
-  },
-  {
-   "t": "2026-12-20T09:58:58+03:00",
-   "subs": 80,
-   "views": 18751,
-   "eps": {
-    "Ixwk2FL60kw": 8922,
-    "SGbl689wejg": 4723,
-    "n92ZyajLqEI": 2963,
-    "hc1BZurOECQ": 1109,
-    "cO6x-VGAn9Q": 703,
-    "VqyP_tjvxF0": 102,
-    "Xv6UJe9nz4I": 86,
-    "L4RAkPaUS3U": 81,
-    "yD0O3DseEns": 62,
-    "By5CDHDFRE4": 0,
-    "6ZE4VpM1goE": 0
-   }
-  },
-  {
-   "t": "2026-12-20T10:43:16+03:00",
-   "subs": 80,
-   "views": 18774,
-   "eps": {
-    "Ixwk2FL60kw": 8922,
-    "SGbl689wejg": 4740,
-    "n92ZyajLqEI": 2969,
-    "hc1BZurOECQ": 1109,
-    "cO6x-VGAn9Q": 703,
-    "VqyP_tjvxF0": 102,
-    "Xv6UJe9nz4I": 86,
-    "L4RAkPaUS3U": 81,
-    "yD0O3DseEns": 62,
-    "By5CDHDFRE4": 0,
-    "6ZE4VpM1goE": 0
-   }
-  },
-  {
-   "t": "2026-12-20T11:59:44+03:00",
-   "subs": 80,
-   "views": 18858,
-   "eps": {
-    "Ixwk2FL60kw": 8923,
-    "SGbl689wejg": 4817,
-    "n92ZyajLqEI": 2967,
-    "hc1BZurOECQ": 1109,
-    "cO6x-VGAn9Q": 703,
-    "VqyP_tjvxF0": 103,
-    "Xv6UJe9nz4I": 86,
-    "L4RAkPaUS3U": 87,
-    "yD0O3DseEns": 63,
-    "By5CDHDFRE4": 0,
-    "6ZE4VpM1goE": 0
-   }
-  },
-  {
-   "t": "2026-12-20T12:29:45+03:00",
-   "subs": 80,
-   "views": 18929,
-   "eps": {
-    "Ixwk2FL60kw": 8924,
-    "SGbl689wejg": 4883,
-    "n92ZyajLqEI": 2976,
-    "hc1BZurOECQ": 1111,
-    "cO6x-VGAn9Q": 703,
-    "VqyP_tjvxF0": 103,
-    "Xv6UJe9nz4I": 86,
-    "L4RAkPaUS3U": 81,
-    "yD0O3DseEns": 62,
-    "By5CDHDFRE4": 0,
-    "6ZE4VpM1goE": 0
-   }
-  },
-  {
-   "t": "2026-12-20T13:58:19+03:00",
-   "subs": 89,
-   "views": 21900,
-   "eps": {
-    "Ixwk2FL60kw": 8927,
-    "SGbl689wejg": 5288,
-    "n92ZyajLqEI": 3040,
-    "hc1BZurOECQ": 1113,
-    "cO6x-VGAn9Q": 703,
-    "VqyP_tjvxF0": 764,
-    "Xv6UJe9nz4I": 92,
-    "L4RAkPaUS3U": 277,
-    "yD0O3DseEns": 930,
-    "By5CDHDFRE4": 766,
-    "6ZE4VpM1goE": 0
-   }
-  },
-  {
-   "t": "2026-12-20T14:56:37+03:00",
-   "subs": 91,
-   "views": 21693,
-   "eps": {
-    "Ixwk2FL60kw": 8926,
-    "SGbl689wejg": 5297,
-    "n92ZyajLqEI": 3041,
-    "hc1BZurOECQ": 1113,
-    "cO6x-VGAn9Q": 703,
-    "VqyP_tjvxF0": 859,
-    "Xv6UJe9nz4I": 92,
-    "L4RAkPaUS3U": 87,
-    "yD0O3DseEns": 849,
-    "By5CDHDFRE4": 726,
-    "6ZE4VpM1goE": 0
-   }
-  },
-  {
-   "t": "2026-12-20T15:35:01+03:00",
-   "subs": 91,
-   "views": 22058,
-   "eps": {
-    "Ixwk2FL60kw": 8927,
-    "SGbl689wejg": 5297,
-    "n92ZyajLqEI": 3044,
-    "hc1BZurOECQ": 1113,
-    "cO6x-VGAn9Q": 703,
-    "VqyP_tjvxF0": 859,
-    "Xv6UJe9nz4I": 92,
-    "L4RAkPaUS3U": 267,
-    "yD0O3DseEns": 930,
-    "By5CDHDFRE4": 826,
-    "6ZE4VpM1goE": 0
-   }
-  },
-  {
-   "t": "2026-12-20T16:26:42+03:00",
-   "subs": 84,
-   "views": 22361,
-   "eps": {
-    "Ixwk2FL60kw": 8927,
-    "SGbl689wejg": 5564,
-    "n92ZyajLqEI": 3060,
-    "hc1BZurOECQ": 1113,
-    "cO6x-VGAn9Q": 703,
-    "VqyP_tjvxF0": 859,
-    "Xv6UJe9nz4I": 92,
-    "L4RAkPaUS3U": 267,
-    "yD0O3DseEns": 950,
-    "By5CDHDFRE4": 826,
-    "6ZE4VpM1goE": 0
-   }
-  },
-  {
-   "t": "2026-12-20T18:48:54+03:00",
-   "subs": 94,
-   "views": 23800,
-   "eps": {
-    "Ixwk2FL60kw": 8948,
-    "SGbl689wejg": 6149,
-    "n92ZyajLqEI": 3122,
-    "hc1BZurOECQ": 1118,
-    "cO6x-VGAn9Q": 703,
-    "VqyP_tjvxF0": 1137,
-    "Xv6UJe9nz4I": 93,
-    "L4RAkPaUS3U": 326,
-    "yD0O3DseEns": 1270,
-    "By5CDHDFRE4": 934,
-    "6ZE4VpM1goE": 0
-   }
-  },
-  {
-   "t": "2026-12-20T19:38:49+03:00",
-   "subs": 94,
-   "views": 23940,
-   "eps": {
-    "Ixwk2FL60kw": 8948,
-    "SGbl689wejg": 6265,
-    "n92ZyajLqEI": 3146,
-    "hc1BZurOECQ": 1118,
-    "cO6x-VGAn9Q": 703,
-    "VqyP_tjvxF0": 1137,
-    "Xv6UJe9nz4I": 93,
-    "L4RAkPaUS3U": 326,
-    "yD0O3DseEns": 1270,
-    "By5CDHDFRE4": 934,
-    "6ZE4VpM1goE": 0
-   }
-  },
-  {
-   "t": "2026-12-20T20:30:33+03:00",
-   "subs": 94,
-   "views": 24064,
-   "eps": {
-    "Ixwk2FL60kw": 8952,
-    "SGbl689wejg": 6373,
-    "n92ZyajLqEI": 3146,
-    "hc1BZurOECQ": 1121,
-    "cO6x-VGAn9Q": 704,
-    "VqyP_tjvxF0": 1170,
-    "Xv6UJe9nz4I": 98,
-    "L4RAkPaUS3U": 354,
-    "yD0O3DseEns": 1285,
-    "By5CDHDFRE4": 956,
-    "6ZE4VpM1goE": 1
-   }
-  },
-  {
-   "t": "2026-12-20T21:10:08+03:00",
-   "subs": 94,
-   "views": 24076,
-   "eps": {
-    "Ixwk2FL60kw": 8952,
-    "SGbl689wejg": 6420,
-    "n92ZyajLqEI": 3146,
-    "hc1BZurOECQ": 1121,
-    "cO6x-VGAn9Q": 704,
-    "VqyP_tjvxF0": 1137,
-    "Xv6UJe9nz4I": 93,
-    "L4RAkPaUS3U": 326,
-    "yD0O3DseEns": 1285,
-    "By5CDHDFRE4": 934,
-    "6ZE4VpM1goE": 1
-   }
-  },
-  {
-   "t": "2026-12-21T02:56:50+03:00",
-   "subs": 97,
-   "views": 24750,
-   "eps": {
-    "Ixwk2FL60kw": 8961,
-    "SGbl689wejg": 6640,
-    "n92ZyajLqEI": 3337,
-    "hc1BZurOECQ": 1129,
-    "cO6x-VGAn9Q": 707,
-    "VqyP_tjvxF0": 1185,
-    "Xv6UJe9nz4I": 100,
-    "L4RAkPaUS3U": 357,
-    "yD0O3DseEns": 1320,
-    "By5CDHDFRE4": 969,
-    "6ZE4VpM1goE": 6
-   }
-  },
-  {
-   "t": "2026-12-21T03:05:59+03:00",
-   "subs": 97,
-   "views": 24756,
-   "eps": {
-    "Ixwk2FL60kw": 8965,
-    "SGbl689wejg": 6642,
-    "n92ZyajLqEI": 3340,
-    "hc1BZurOECQ": 1134,
-    "cO6x-VGAn9Q": 709,
-    "VqyP_tjvxF0": 1202,
-    "Xv6UJe9nz4I": 103,
-    "L4RAkPaUS3U": 362,
-    "yD0O3DseEns": 1323,
-    "By5CDHDFRE4": 970,
-    "6ZE4VpM1goE": 6
-   }
-  },
-  {
-   "t": "2026-12-21T06:39:48+03:00",
-   "subs": 97,
-   "views": 24787,
-   "eps": {
-    "Ixwk2FL60kw": 8965,
-    "SGbl689wejg": 6651,
-    "n92ZyajLqEI": 3348,
-    "hc1BZurOECQ": 1134,
-    "cO6x-VGAn9Q": 710,
-    "VqyP_tjvxF0": 1205,
-    "Xv6UJe9nz4I": 103,
-    "L4RAkPaUS3U": 362,
-    "yD0O3DseEns": 1323,
-    "By5CDHDFRE4": 971,
-    "6ZE4VpM1goE": 6
-   }
-  },
-  {
-   "t": "2026-12-21T07:25:08+03:00",
-   "subs": 97,
-   "views": 24814,
-   "eps": {
-    "Ixwk2FL60kw": 8966,
-    "SGbl689wejg": 6651,
-    "n92ZyajLqEI": 3370,
-    "hc1BZurOECQ": 1135,
-    "cO6x-VGAn9Q": 710,
-    "VqyP_tjvxF0": 1204,
-    "Xv6UJe9nz4I": 104,
-    "L4RAkPaUS3U": 367,
-    "yD0O3DseEns": 1328,
-    "By5CDHDFRE4": 971,
-    "6ZE4VpM1goE": 6
-   }
-  },
-  {
-   "t": "2026-12-21T09:32:34+03:00",
-   "subs": 101,
-   "views": 24841,
-   "eps": {
-    "Ixwk2FL60kw": 8966,
-    "SGbl689wejg": 6660,
-    "n92ZyajLqEI": 3379,
-    "hc1BZurOECQ": 1135,
-    "cO6x-VGAn9Q": 710,
-    "VqyP_tjvxF0": 1205,
-    "Xv6UJe9nz4I": 104,
-    "L4RAkPaUS3U": 367,
-    "yD0O3DseEns": 1328,
-    "By5CDHDFRE4": 971,
-    "6ZE4VpM1goE": 6
-   }
-  },
-  {
-   "t": "2026-12-21T10:54:51+03:00",
-   "subs": 101,
-   "views": 24879,
-   "eps": {
-    "Ixwk2FL60kw": 8966,
-    "SGbl689wejg": 6667,
-    "n92ZyajLqEI": 3379,
-    "hc1BZurOECQ": 1140,
-    "cO6x-VGAn9Q": 710,
-    "VqyP_tjvxF0": 1210,
-    "Xv6UJe9nz4I": 104,
-    "L4RAkPaUS3U": 367,
-    "yD0O3DseEns": 1328,
-    "By5CDHDFRE4": 971,
-    "6ZE4VpM1goE": 6
-   }
-  },
-  {
-   "t": "2026-12-21T11:45:22+03:00",
-   "subs": 102,
-   "views": 24886,
-   "eps": {
-    "Ixwk2FL60kw": 8968,
-    "SGbl689wejg": 6667,
-    "n92ZyajLqEI": 3379,
-    "hc1BZurOECQ": 1148,
-    "cO6x-VGAn9Q": 710,
-    "VqyP_tjvxF0": 1210,
-    "Xv6UJe9nz4I": 106,
-    "L4RAkPaUS3U": 369,
-    "yD0O3DseEns": 1344,
-    "By5CDHDFRE4": 975,
-    "6ZE4VpM1goE": 10
-   }
-  },
-  {
-   "t": "2026-12-21T12:41:02+03:00",
-   "subs": 100,
-   "views": 24942,
-   "eps": {
-    "Ixwk2FL60kw": 8968,
-    "SGbl689wejg": 6667,
-    "n92ZyajLqEI": 3421,
-    "hc1BZurOECQ": 1148,
-    "cO6x-VGAn9Q": 713,
-    "VqyP_tjvxF0": 1210,
-    "Xv6UJe9nz4I": 106,
-    "L4RAkPaUS3U": 369,
-    "yD0O3DseEns": 1344,
-    "By5CDHDFRE4": 975,
-    "6ZE4VpM1goE": 10
-   }
-  },
-  {
-   "t": "2026-12-21T13:30:36+03:00",
-   "subs": 102,
-   "views": 25051,
-   "eps": {
-    "Ixwk2FL60kw": 8968,
-    "SGbl689wejg": 6667,
-    "n92ZyajLqEI": 3421,
-    "hc1BZurOECQ": 1148,
-    "cO6x-VGAn9Q": 713,
-    "VqyP_tjvxF0": 1210,
-    "Xv6UJe9nz4I": 106,
-    "L4RAkPaUS3U": 369,
-    "yD0O3DseEns": 1344,
-    "By5CDHDFRE4": 975,
-    "6ZE4VpM1goE": 10
-   }
-  },
-  {
-   "t": "2026-12-21T14:58:41+03:00",
-   "subs": 104,
-   "views": 25589,
-   "eps": {
-    "Ixwk2FL60kw": 8972,
-    "SGbl689wejg": 6710,
-    "n92ZyajLqEI": 3421,
-    "hc1BZurOECQ": 1148,
-    "cO6x-VGAn9Q": 713,
-    "VqyP_tjvxF0": 1211,
-    "Xv6UJe9nz4I": 106,
-    "L4RAkPaUS3U": 372,
-    "yD0O3DseEns": 1349,
-    "By5CDHDFRE4": 975,
-    "6ZE4VpM1goE": 15
-   }
-  },
-  {
-   "t": "2026-12-21T15:01:47+03:00",
-   "subs": 104,
-   "views": 25642,
-   "eps": {
-    "Ixwk2FL60kw": 8970,
-    "SGbl689wejg": 6680,
-    "n92ZyajLqEI": 3438,
-    "hc1BZurOECQ": 1148,
-    "cO6x-VGAn9Q": 713,
-    "VqyP_tjvxF0": 1211,
-    "Xv6UJe9nz4I": 106,
-    "L4RAkPaUS3U": 372,
-    "yD0O3DseEns": 1349,
-    "By5CDHDFRE4": 980,
-    "6ZE4VpM1goE": 15
-   }
-  },
-  {
-   "t": "2026-12-21T16:53:20+03:00",
-   "subs": 106,
-   "views": 25940,
-   "eps": {
-    "Ixwk2FL60kw": 8970,
-    "SGbl689wejg": 6680,
-    "n92ZyajLqEI": 3438,
-    "hc1BZurOECQ": 1201,
-    "cO6x-VGAn9Q": 713,
-    "VqyP_tjvxF0": 1217,
-    "Xv6UJe9nz4I": 106,
-    "L4RAkPaUS3U": 372,
-    "yD0O3DseEns": 1351,
-    "By5CDHDFRE4": 980,
-    "6ZE4VpM1goE": 15
-   }
-  },
-  {
-   "t": "2026-12-21T17:45:02+03:00",
-   "subs": 106,
-   "views": 26392,
-   "eps": {
-    "Ixwk2FL60kw": 8974,
-    "SGbl689wejg": 6754,
-    "n92ZyajLqEI": 3558,
-    "hc1BZurOECQ": 1201,
-    "cO6x-VGAn9Q": 715,
-    "VqyP_tjvxF0": 1218,
-    "Xv6UJe9nz4I": 108,
-    "L4RAkPaUS3U": 372,
-    "yD0O3DseEns": 1351,
-    "By5CDHDFRE4": 980,
-    "6ZE4VpM1goE": 23
-   }
-  },
-  {
-   "t": "2026-12-21T18:31:37+03:00",
-   "subs": 106,
-   "views": 26393,
-   "eps": {
-    "Ixwk2FL60kw": 8974,
-    "SGbl689wejg": 6770,
-    "n92ZyajLqEI": 3558,
-    "hc1BZurOECQ": 1201,
-    "cO6x-VGAn9Q": 715,
-    "VqyP_tjvxF0": 1217,
-    "Xv6UJe9nz4I": 108,
-    "L4RAkPaUS3U": 372,
-    "yD0O3DseEns": 1349,
-    "By5CDHDFRE4": 977,
-    "6ZE4VpM1goE": 22
-   }
-  },
-  {
-   "t": "2026-12-21T19:45:06+03:00",
-   "subs": 107,
-   "views": 26488,
-   "eps": {
-    "Ixwk2FL60kw": 8974,
-    "SGbl689wejg": 6770,
-    "n92ZyajLqEI": 3604,
-    "hc1BZurOECQ": 1206,
-    "cO6x-VGAn9Q": 716,
-    "VqyP_tjvxF0": 1221,
-    "Xv6UJe9nz4I": 108,
-    "L4RAkPaUS3U": 374,
-    "yD0O3DseEns": 1349,
-    "By5CDHDFRE4": 977,
-    "6ZE4VpM1goE": 22
-   }
-  },
-  {
-   "t": "2026-12-21T20:46:21+03:00",
-   "subs": 107,
-   "views": 26622,
-   "eps": {
-    "Ixwk2FL60kw": 8974,
-    "SGbl689wejg": 6807,
-    "n92ZyajLqEI": 3628,
-    "hc1BZurOECQ": 1206,
-    "cO6x-VGAn9Q": 716,
-    "VqyP_tjvxF0": 1221,
-    "Xv6UJe9nz4I": 108,
-    "L4RAkPaUS3U": 374,
-    "yD0O3DseEns": 1359,
-    "By5CDHDFRE4": 977,
-    "6ZE4VpM1goE": 22
-   }
-  },
-  {
-   "t": "2026-12-21T21:39:52+03:00",
-   "subs": 107,
-   "views": 26585,
-   "eps": {
-    "Ixwk2FL60kw": 8976,
-    "SGbl689wejg": 6808,
-    "n92ZyajLqEI": 3629,
-    "hc1BZurOECQ": 1207,
-    "cO6x-VGAn9Q": 716,
-    "VqyP_tjvxF0": 1221,
-    "Xv6UJe9nz4I": 108,
-    "L4RAkPaUS3U": 377,
-    "yD0O3DseEns": 1359,
-    "By5CDHDFRE4": 981,
-    "6ZE4VpM1goE": 23
-   }
-  },
-  {
-   "t": "2026-12-21T22:52:37+03:00",
-   "subs": 107,
-   "views": 26664,
-   "eps": {
-    "Ixwk2FL60kw": 8979,
-    "SGbl689wejg": 6808,
-    "n92ZyajLqEI": 3629,
-    "hc1BZurOECQ": 1218,
-    "cO6x-VGAn9Q": 721,
-    "VqyP_tjvxF0": 1221,
-    "Xv6UJe9nz4I": 108,
-    "L4RAkPaUS3U": 377,
-    "yD0O3DseEns": 1359,
-    "By5CDHDFRE4": 981,
-    "6ZE4VpM1goE": 31
-   }
-  },
-  {
-   "t": "2026-12-21T23:37:45+03:00",
-   "subs": 107,
-   "views": 26738,
-   "eps": {
-    "Ixwk2FL60kw": 8979,
-    "SGbl689wejg": 6808,
-    "n92ZyajLqEI": 3685,
-    "hc1BZurOECQ": 1218,
-    "cO6x-VGAn9Q": 721,
-    "VqyP_tjvxF0": 1228,
-    "Xv6UJe9nz4I": 110,
-    "L4RAkPaUS3U": 379,
-    "yD0O3DseEns": 1361,
-    "By5CDHDFRE4": 983,
-    "6ZE4VpM1goE": 31
-   }
-  },
-  {
-   "t": "2026-12-22T00:54:30+03:00",
-   "subs": 107,
-   "views": 26845,
-   "eps": {
-    "Ixwk2FL60kw": 8979,
-    "SGbl689wejg": 6808,
-    "n92ZyajLqEI": 3703,
-    "hc1BZurOECQ": 1218,
-    "cO6x-VGAn9Q": 721,
-    "VqyP_tjvxF0": 1228,
-    "Xv6UJe9nz4I": 110,
-    "L4RAkPaUS3U": 383,
-    "yD0O3DseEns": 1361,
-    "By5CDHDFRE4": 983,
-    "6ZE4VpM1goE": 36
-   }
-  },
-  {
-   "t": "2026-12-22T01:27:02+03:00",
-   "subs": 107,
-   "views": 26790,
-   "eps": {
-    "Ixwk2FL60kw": 8979,
-    "SGbl689wejg": 6821,
-    "n92ZyajLqEI": 3718,
-    "hc1BZurOECQ": 1218,
-    "cO6x-VGAn9Q": 721,
-    "VqyP_tjvxF0": 1228,
-    "Xv6UJe9nz4I": 110,
-    "L4RAkPaUS3U": 379,
-    "yD0O3DseEns": 1361,
-    "By5CDHDFRE4": 983,
-    "6ZE4VpM1goE": 37
-   }
-  },
-  {
-   "t": "2026-12-22T02:59:51+03:00",
-   "subs": 106,
-   "views": 26877,
-   "eps": {
-    "Ixwk2FL60kw": 8979,
-    "SGbl689wejg": 6827,
-    "n92ZyajLqEI": 3718,
-    "hc1BZurOECQ": 1222,
-    "cO6x-VGAn9Q": 721,
-    "VqyP_tjvxF0": 1230,
-    "Xv6UJe9nz4I": 111,
-    "L4RAkPaUS3U": 383,
-    "yD0O3DseEns": 1361,
-    "By5CDHDFRE4": 983,
-    "6ZE4VpM1goE": 36
-   }
-  },
-  {
-   "t": "2026-12-22T03:45:50+03:00",
-   "subs": 106,
-   "views": 26886,
-   "eps": {
-    "Ixwk2FL60kw": 8976,
-    "SGbl689wejg": 6827,
-    "n92ZyajLqEI": 3719,
-    "hc1BZurOECQ": 1221,
-    "cO6x-VGAn9Q": 722,
-    "VqyP_tjvxF0": 1230,
-    "Xv6UJe9nz4I": 111,
-    "L4RAkPaUS3U": 384,
-    "yD0O3DseEns": 1361,
-    "By5CDHDFRE4": 984,
-    "6ZE4VpM1goE": 37
-   }
-  },
-  {
-   "t": "2026-12-22T04:10:57+03:00",
-   "subs": 106,
-   "views": 26887,
-   "eps": {
-    "Ixwk2FL60kw": 8976,
-    "SGbl689wejg": 6827,
-    "n92ZyajLqEI": 3718,
-    "hc1BZurOECQ": 1222,
-    "cO6x-VGAn9Q": 721,
-    "VqyP_tjvxF0": 1230,
-    "Xv6UJe9nz4I": 111,
-    "L4RAkPaUS3U": 383,
-    "yD0O3DseEns": 1363,
-    "By5CDHDFRE4": 984,
-    "6ZE4VpM1goE": 37
-   }
-  },
-  {
-   "t": "2026-12-22T05:55:15+03:00",
-   "subs": 106,
-   "views": 26916,
-   "eps": {
-    "Ixwk2FL60kw": 8976,
-    "SGbl689wejg": 6827,
-    "n92ZyajLqEI": 3729,
-    "hc1BZurOECQ": 1227,
-    "cO6x-VGAn9Q": 722,
-    "VqyP_tjvxF0": 1230,
-    "Xv6UJe9nz4I": 111,
-    "L4RAkPaUS3U": 385,
-    "yD0O3DseEns": 1363,
-    "By5CDHDFRE4": 984,
-    "6ZE4VpM1goE": 38
-   }
-  },
-  {
-   "t": "2026-12-22T06:41:52+03:00",
-   "subs": 106,
-   "views": 26904,
-   "eps": {
-    "Ixwk2FL60kw": 8976,
-    "SGbl689wejg": 6828,
-    "n92ZyajLqEI": 3728,
-    "hc1BZurOECQ": 1226,
-    "cO6x-VGAn9Q": 722,
-    "VqyP_tjvxF0": 1230,
-    "Xv6UJe9nz4I": 111,
-    "L4RAkPaUS3U": 384,
-    "yD0O3DseEns": 1362,
-    "By5CDHDFRE4": 984,
-    "6ZE4VpM1goE": 38
-   }
-  },
-  {
-   "t": "2026-12-22T07:57:28+03:00",
-   "subs": 106,
-   "views": 26930,
-   "eps": {
-    "Ixwk2FL60kw": 8977,
-    "SGbl689wejg": 6828,
-    "n92ZyajLqEI": 3730,
-    "hc1BZurOECQ": 1226,
-    "cO6x-VGAn9Q": 722,
-    "VqyP_tjvxF0": 1231,
-    "Xv6UJe9nz4I": 111,
-    "L4RAkPaUS3U": 385,
-    "yD0O3DseEns": 1363,
-    "By5CDHDFRE4": 984,
-    "6ZE4VpM1goE": 38
-   }
-  },
-  {
-   "t": "2026-12-22T08:39:23+03:00",
-   "subs": 106,
-   "views": 26935,
-   "eps": {
-    "Ixwk2FL60kw": 8977,
-    "SGbl689wejg": 6833,
-    "n92ZyajLqEI": 3729,
-    "hc1BZurOECQ": 1227,
-    "cO6x-VGAn9Q": 722,
-    "VqyP_tjvxF0": 1231,
-    "Xv6UJe9nz4I": 111,
-    "L4RAkPaUS3U": 385,
-    "yD0O3DseEns": 1363,
-    "By5CDHDFRE4": 984,
-    "6ZE4VpM1goE": 38
-   }
-  },
-  {
-   "t": "2026-12-22T09:25:46+03:00",
-   "subs": 107,
-   "views": 26938,
-   "eps": {
-    "Ixwk2FL60kw": 8977,
-    "SGbl689wejg": 6833,
-    "n92ZyajLqEI": 3734,
-    "hc1BZurOECQ": 1227,
-    "cO6x-VGAn9Q": 722,
-    "VqyP_tjvxF0": 1231,
-    "Xv6UJe9nz4I": 111,
-    "L4RAkPaUS3U": 385,
-    "yD0O3DseEns": 1363,
-    "By5CDHDFRE4": 986,
-    "6ZE4VpM1goE": 38
-   }
-  },
-  {
-   "t": "2026-12-22T10:39:05+03:00",
-   "subs": 107,
-   "views": 26987,
-   "eps": {
-    "Ixwk2FL60kw": 8979,
-    "SGbl689wejg": 6848,
-    "n92ZyajLqEI": 3733,
-    "hc1BZurOECQ": 1230,
-    "cO6x-VGAn9Q": 723,
-    "VqyP_tjvxF0": 1235,
-    "Xv6UJe9nz4I": 113,
-    "L4RAkPaUS3U": 388,
-    "yD0O3DseEns": 1375,
-    "By5CDHDFRE4": 989,
-    "6ZE4VpM1goE": 42
-   }
-  },
-  {
-   "t": "2026-12-22T11:58:19+03:00",
-   "subs": 107,
-   "views": 27077,
-   "eps": {
-    "Ixwk2FL60kw": 8979,
-    "SGbl689wejg": 6848,
-    "n92ZyajLqEI": 3756,
-    "hc1BZurOECQ": 1231,
-    "cO6x-VGAn9Q": 723,
-    "VqyP_tjvxF0": 1236,
-    "Xv6UJe9nz4I": 113,
-    "L4RAkPaUS3U": 388,
-    "yD0O3DseEns": 1376,
-    "By5CDHDFRE4": 1078,
-    "6ZE4VpM1goE": 39
-   }
-  },
-  {
-   "t": "2026-12-22T12:43:27+03:00",
-   "subs": 107,
-   "views": 27308,
-   "eps": {
-    "Ixwk2FL60kw": 8979,
-    "SGbl689wejg": 6848,
-    "n92ZyajLqEI": 3733,
-    "hc1BZurOECQ": 1230,
-    "cO6x-VGAn9Q": 723,
-    "VqyP_tjvxF0": 1235,
-    "Xv6UJe9nz4I": 113,
-    "L4RAkPaUS3U": 388,
-    "yD0O3DseEns": 1377,
-    "By5CDHDFRE4": 1308,
-    "6ZE4VpM1goE": 42
-   }
-  },
-  {
-   "t": "2026-12-22T13:45:28+03:00",
-   "subs": 107,
-   "views": 27287,
-   "eps": {
-    "Ixwk2FL60kw": 8979,
-    "SGbl689wejg": 6848,
-    "n92ZyajLqEI": 3756,
-    "hc1BZurOECQ": 1231,
-    "cO6x-VGAn9Q": 723,
-    "VqyP_tjvxF0": 1236,
-    "Xv6UJe9nz4I": 113,
-    "L4RAkPaUS3U": 388,
-    "yD0O3DseEns": 1376,
-    "By5CDHDFRE4": 1308,
-    "6ZE4VpM1goE": 43
-   }
-  },
-  {
-   "t": "2026-12-22T14:58:32+03:00",
-   "subs": 108,
-   "views": 27925,
-   "eps": {
-    "Ixwk2FL60kw": 8980,
-    "SGbl689wejg": 6857,
-    "n92ZyajLqEI": 3762,
-    "hc1BZurOECQ": 1232,
-    "cO6x-VGAn9Q": 723,
-    "VqyP_tjvxF0": 1238,
-    "Xv6UJe9nz4I": 113,
-    "L4RAkPaUS3U": 389,
-    "yD0O3DseEns": 1376,
-    "By5CDHDFRE4": 1309,
-    "6ZE4VpM1goE": 43
-   }
-  },
-  {
-   "t": "2026-12-22T15:52:56+03:00",
-   "subs": 109,
-   "views": 28190,
-   "eps": {
-    "Ixwk2FL60kw": 8980,
-    "SGbl689wejg": 6859,
-    "n92ZyajLqEI": 3756,
-    "hc1BZurOECQ": 1233,
-    "cO6x-VGAn9Q": 723,
-    "VqyP_tjvxF0": 1236,
-    "Xv6UJe9nz4I": 113,
-    "L4RAkPaUS3U": 388,
-    "yD0O3DseEns": 1381,
-    "By5CDHDFRE4": 1308,
-    "6ZE4VpM1goE": 43
-   }
-  },
-  {
-   "t": "2026-12-22T16:46:33+03:00",
-   "subs": 110,
-   "views": 28294,
-   "eps": {
-    "Ixwk2FL60kw": 8980,
-    "SGbl689wejg": 6859,
-    "n92ZyajLqEI": 3772,
-    "hc1BZurOECQ": 1233,
-    "cO6x-VGAn9Q": 723,
-    "VqyP_tjvxF0": 1238,
-    "Xv6UJe9nz4I": 113,
-    "L4RAkPaUS3U": 388,
-    "yD0O3DseEns": 1381,
-    "By5CDHDFRE4": 1312,
-    "6ZE4VpM1goE": 44
-   }
-  },
-  {
-   "t": "2026-12-22T17:33:10+03:00",
-   "subs": 112,
-   "views": 28557,
-   "eps": {
-    "Ixwk2FL60kw": 8983,
-    "SGbl689wejg": 6863,
-    "n92ZyajLqEI": 3772,
-    "hc1BZurOECQ": 1233,
-    "cO6x-VGAn9Q": 724,
-    "VqyP_tjvxF0": 1239,
-    "Xv6UJe9nz4I": 114,
-    "L4RAkPaUS3U": 389,
-    "yD0O3DseEns": 1382,
-    "By5CDHDFRE4": 1312,
-    "6ZE4VpM1goE": 43
-   }
-  },
-  {
-   "t": "2026-12-22T18:21:15+03:00",
-   "subs": 112,
-   "views": 28548,
-   "eps": {
-    "Ixwk2FL60kw": 8983,
-    "SGbl689wejg": 6866,
-    "n92ZyajLqEI": 3776,
-    "hc1BZurOECQ": 1238,
-    "cO6x-VGAn9Q": 724,
-    "VqyP_tjvxF0": 1239,
-    "Xv6UJe9nz4I": 114,
-    "L4RAkPaUS3U": 391,
-    "yD0O3DseEns": 1383,
-    "By5CDHDFRE4": 1317,
-    "6ZE4VpM1goE": 44
-   }
-  },
-  {
-   "t": "2026-12-22T19:55:51+03:00",
-   "subs": 113,
-   "views": 28696,
-   "eps": {
-    "Ixwk2FL60kw": 8983,
-    "SGbl689wejg": 6866,
-    "n92ZyajLqEI": 3786,
-    "hc1BZurOECQ": 1238,
-    "cO6x-VGAn9Q": 724,
-    "VqyP_tjvxF0": 1239,
-    "Xv6UJe9nz4I": 114,
-    "L4RAkPaUS3U": 391,
-    "yD0O3DseEns": 1383,
-    "By5CDHDFRE4": 1317,
-    "6ZE4VpM1goE": 44
-   }
-  },
-  {
-   "t": "2026-12-22T20:37:16+03:00",
-   "subs": 116,
-   "views": 28765,
-   "eps": {
-    "Ixwk2FL60kw": 8983,
-    "SGbl689wejg": 6871,
-    "n92ZyajLqEI": 3786,
-    "hc1BZurOECQ": 1238,
-    "cO6x-VGAn9Q": 724,
-    "VqyP_tjvxF0": 1239,
-    "Xv6UJe9nz4I": 114,
-    "L4RAkPaUS3U": 391,
-    "yD0O3DseEns": 1383,
-    "By5CDHDFRE4": 1317,
-    "6ZE4VpM1goE": 44
-   }
-  },
-  {
-   "t": "2026-12-22T21:53:03+03:00",
-   "subs": 116,
-   "views": 28849,
-   "eps": {
-    "Ixwk2FL60kw": 8984,
-    "SGbl689wejg": 6872,
-    "n92ZyajLqEI": 3795,
-    "hc1BZurOECQ": 1239,
-    "cO6x-VGAn9Q": 724,
-    "VqyP_tjvxF0": 1239,
-    "Xv6UJe9nz4I": 114,
-    "L4RAkPaUS3U": 391,
-    "yD0O3DseEns": 1386,
-    "By5CDHDFRE4": 1318,
-    "6ZE4VpM1goE": 44
-   }
-  },
-  {
-   "t": "2026-12-22T22:36:56+03:00",
-   "subs": 116,
-   "views": 28912,
-   "eps": {
-    "Ixwk2FL60kw": 8986,
-    "SGbl689wejg": 6871,
-    "n92ZyajLqEI": 3796,
-    "hc1BZurOECQ": 1240,
-    "cO6x-VGAn9Q": 725,
-    "VqyP_tjvxF0": 1240,
-    "Xv6UJe9nz4I": 118,
-    "L4RAkPaUS3U": 393,
-    "yD0O3DseEns": 1387,
-    "By5CDHDFRE4": 1325,
-    "6ZE4VpM1goE": 44
-   }
-  },
-  {
-   "t": "2026-12-22T23:41:52+03:00",
-   "subs": 116,
-   "views": 28951,
-   "eps": {
-    "Ixwk2FL60kw": 8984,
-    "SGbl689wejg": 6881,
-    "n92ZyajLqEI": 3798,
-    "hc1BZurOECQ": 1240,
-    "cO6x-VGAn9Q": 725,
-    "VqyP_tjvxF0": 1240,
-    "Xv6UJe9nz4I": 118,
-    "L4RAkPaUS3U": 393,
-    "yD0O3DseEns": 1387,
-    "By5CDHDFRE4": 1328,
-    "6ZE4VpM1goE": 47
-   }
-  },
-  {
-   "t": "2026-12-23T00:55:10+03:00",
-   "subs": 116,
-   "views": 29015,
-   "eps": {
-    "Ixwk2FL60kw": 8989,
-    "SGbl689wejg": 6872,
-    "n92ZyajLqEI": 3795,
-    "hc1BZurOECQ": 1242,
-    "cO6x-VGAn9Q": 727,
-    "VqyP_tjvxF0": 1240,
-    "Xv6UJe9nz4I": 118,
-    "L4RAkPaUS3U": 393,
-    "yD0O3DseEns": 1387,
-    "By5CDHDFRE4": 1325,
-    "6ZE4VpM1goE": 46
-   }
-  },
-  {
-   "t": "2026-12-23T02:47:37+03:00",
-   "subs": 116,
-   "views": 29110,
-   "eps": {
-    "Ixwk2FL60kw": 8989,
-    "SGbl689wejg": 6888,
-    "n92ZyajLqEI": 3799,
-    "hc1BZurOECQ": 1242,
-    "cO6x-VGAn9Q": 727,
-    "VqyP_tjvxF0": 1242,
-    "Xv6UJe9nz4I": 119,
-    "L4RAkPaUS3U": 394,
-    "yD0O3DseEns": 1388,
-    "By5CDHDFRE4": 1330,
-    "6ZE4VpM1goE": 49
-   }
-  },
-  {
-   "t": "2026-12-23T03:18:20+03:00",
-   "subs": 116,
-   "views": 29119,
-   "eps": {
-    "Ixwk2FL60kw": 8994,
-    "SGbl689wejg": 6891,
-    "n92ZyajLqEI": 3799,
-    "hc1BZurOECQ": 1242,
-    "cO6x-VGAn9Q": 727,
-    "VqyP_tjvxF0": 1242,
-    "Xv6UJe9nz4I": 119,
-    "L4RAkPaUS3U": 394,
-    "yD0O3DseEns": 1388,
-    "By5CDHDFRE4": 1329,
-    "6ZE4VpM1goE": 49
-   }
-  },
-  {
-   "t": "2026-12-23T04:27:18+03:00",
-   "subs": 116,
-   "views": 29159,
-   "eps": {
-    "Ixwk2FL60kw": 8994,
-    "SGbl689wejg": 6899,
-    "n92ZyajLqEI": 3799,
-    "hc1BZurOECQ": 1242,
-    "cO6x-VGAn9Q": 727,
-    "VqyP_tjvxF0": 1242,
-    "Xv6UJe9nz4I": 119,
-    "L4RAkPaUS3U": 394,
-    "yD0O3DseEns": 1388,
-    "By5CDHDFRE4": 1329,
-    "6ZE4VpM1goE": 49
-   }
-  },
-  {
-   "t": "2026-12-23T05:17:32+03:00",
-   "subs": 116,
-   "views": 29139,
-   "eps": {
-    "Ixwk2FL60kw": 8994,
-    "SGbl689wejg": 6899,
-    "n92ZyajLqEI": 3799,
-    "hc1BZurOECQ": 1242,
-    "cO6x-VGAn9Q": 729,
-    "VqyP_tjvxF0": 1242,
-    "Xv6UJe9nz4I": 119,
-    "L4RAkPaUS3U": 394,
-    "yD0O3DseEns": 1388,
-    "By5CDHDFRE4": 1329,
-    "6ZE4VpM1goE": 50
-   }
-  },
-  {
-   "t": "2026-12-23T06:54:18+03:00",
-   "subs": 116,
-   "views": 29163,
-   "eps": {
-    "Ixwk2FL60kw": 9004,
-    "SGbl689wejg": 6899,
-    "n92ZyajLqEI": 3799,
-    "hc1BZurOECQ": 1244,
-    "cO6x-VGAn9Q": 729,
-    "VqyP_tjvxF0": 1242,
-    "Xv6UJe9nz4I": 119,
-    "L4RAkPaUS3U": 398,
-    "yD0O3DseEns": 1388,
-    "By5CDHDFRE4": 1331,
-    "6ZE4VpM1goE": 51,
-    "y9tCiRjAZvc": 1348,
-    "zkckgAmNsU8": 34,
-    "U5ihJXYO86g": 1478,
-    "ATSIikGedCA": 99
-   }
-  },
-  {
-   "t": "2026-12-23T07:45:00+03:00",
-   "subs": 116,
-   "views": 29165,
-   "eps": {
-    "Ixwk2FL60kw": 9005,
-    "SGbl689wejg": 6899,
-    "n92ZyajLqEI": 3799,
-    "hc1BZurOECQ": 1244,
-    "cO6x-VGAn9Q": 729,
-    "VqyP_tjvxF0": 1242,
-    "Xv6UJe9nz4I": 119,
-    "L4RAkPaUS3U": 398,
-    "yD0O3DseEns": 1389,
-    "By5CDHDFRE4": 1332,
-    "6ZE4VpM1goE": 51,
-    "y9tCiRjAZvc": 1347,
-    "zkckgAmNsU8": 34,
-    "U5ihJXYO86g": 1478,
-    "ATSIikGedCA": 99
-   }
-  },
-  {
-   "t": "2026-12-23T08:34:43+03:00",
-   "subs": 116,
-   "views": 29193,
-   "eps": {
-    "Ixwk2FL60kw": 9005,
-    "SGbl689wejg": 6906,
-    "n92ZyajLqEI": 3799,
-    "hc1BZurOECQ": 1244,
-    "cO6x-VGAn9Q": 729,
-    "VqyP_tjvxF0": 1245,
-    "Xv6UJe9nz4I": 119,
-    "L4RAkPaUS3U": 398,
-    "yD0O3DseEns": 1390,
-    "By5CDHDFRE4": 1331,
-    "6ZE4VpM1goE": 52,
-    "y9tCiRjAZvc": 1348,
-    "zkckgAmNsU8": 34,
-    "U5ihJXYO86g": 1478,
-    "ATSIikGedCA": 99
-   }
-  },
-  {
-   "t": "2026-12-23T09:27:23+03:00",
-   "subs": 116,
-   "views": 29220,
-   "eps": {
-    "Ixwk2FL60kw": 9005,
-    "SGbl689wejg": 6908,
-    "n92ZyajLqEI": 3805,
-    "hc1BZurOECQ": 1249,
-    "cO6x-VGAn9Q": 732,
-    "VqyP_tjvxF0": 1246,
-    "Xv6UJe9nz4I": 121,
-    "L4RAkPaUS3U": 399,
-    "yD0O3DseEns": 1389,
-    "By5CDHDFRE4": 1335,
-    "6ZE4VpM1goE": 53,
-    "y9tCiRjAZvc": 1352,
-    "zkckgAmNsU8": 37,
-    "U5ihJXYO86g": 1489,
-    "ATSIikGedCA": 100
-   }
-  },
-  {
-   "t": "2026-12-23T10:41:08+03:00",
-   "subs": 116,
-   "views": 29224,
-   "eps": {
-    "Ixwk2FL60kw": 9005,
-    "SGbl689wejg": 6906,
-    "n92ZyajLqEI": 3799,
-    "hc1BZurOECQ": 1246,
-    "cO6x-VGAn9Q": 731,
-    "VqyP_tjvxF0": 1245,
-    "Xv6UJe9nz4I": 121,
-    "L4RAkPaUS3U": 400,
-    "yD0O3DseEns": 1390,
-    "By5CDHDFRE4": 1333,
-    "6ZE4VpM1goE": 52,
-    "y9tCiRjAZvc": 1350,
-    "zkckgAmNsU8": 37,
-    "U5ihJXYO86g": 1492,
-    "ATSIikGedCA": 100
-   }
-  },
-  {
-   "t": "2026-12-23T11:57:22+03:00",
-   "subs": 116,
-   "views": 29251,
-   "eps": {
-    "Ixwk2FL60kw": 9012,
-    "SGbl689wejg": 6910,
-    "n92ZyajLqEI": 3805,
-    "hc1BZurOECQ": 1246,
-    "cO6x-VGAn9Q": 731,
-    "VqyP_tjvxF0": 1245,
-    "Xv6UJe9nz4I": 121,
-    "L4RAkPaUS3U": 400,
-    "yD0O3DseEns": 1390,
-    "By5CDHDFRE4": 1333,
-    "6ZE4VpM1goE": 52,
-    "y9tCiRjAZvc": 1350,
-    "zkckgAmNsU8": 37,
-    "U5ihJXYO86g": 1505,
-    "ATSIikGedCA": 100
-   }
-  },
-  {
-   "t": "2026-12-23T12:40:25+03:00",
-   "subs": 116,
-   "views": 29268,
-   "eps": {
-    "Ixwk2FL60kw": 9013,
-    "SGbl689wejg": 6910,
-    "n92ZyajLqEI": 3806,
-    "hc1BZurOECQ": 1251,
-    "cO6x-VGAn9Q": 733,
-    "VqyP_tjvxF0": 1247,
-    "Xv6UJe9nz4I": 121,
-    "L4RAkPaUS3U": 402,
-    "yD0O3DseEns": 1393,
-    "By5CDHDFRE4": 1335,
-    "6ZE4VpM1goE": 54,
-    "y9tCiRjAZvc": 1356,
-    "zkckgAmNsU8": 42,
-    "U5ihJXYO86g": 1505,
-    "ATSIikGedCA": 100
-   }
-  },
-  {
-   "t": "2026-12-23T13:28:17+03:00",
-   "subs": 116,
-   "views": 29274,
-   "eps": {
-    "Ixwk2FL60kw": 9013,
-    "SGbl689wejg": 6910,
-    "n92ZyajLqEI": 3805,
-    "hc1BZurOECQ": 1251,
-    "cO6x-VGAn9Q": 733,
-    "VqyP_tjvxF0": 1245,
-    "Xv6UJe9nz4I": 121,
-    "L4RAkPaUS3U": 402,
-    "yD0O3DseEns": 1393,
-    "By5CDHDFRE4": 1335,
-    "6ZE4VpM1goE": 54,
-    "y9tCiRjAZvc": 1356,
-    "zkckgAmNsU8": 37,
-    "U5ihJXYO86g": 1505,
-    "ATSIikGedCA": 100
-   }
-  },
-  {
-   "t": "2026-12-23T14:49:46+03:00",
-   "subs": 116,
-   "views": 29349,
-   "eps": {
-    "Ixwk2FL60kw": 9059,
-    "SGbl689wejg": 6910,
-    "n92ZyajLqEI": 3806,
-    "hc1BZurOECQ": 1251,
-    "cO6x-VGAn9Q": 733,
-    "VqyP_tjvxF0": 1247,
-    "Xv6UJe9nz4I": 121,
-    "L4RAkPaUS3U": 402,
-    "yD0O3DseEns": 1393,
-    "By5CDHDFRE4": 1335,
-    "6ZE4VpM1goE": 54,
-    "y9tCiRjAZvc": 1357,
-    "zkckgAmNsU8": 42,
-    "U5ihJXYO86g": 1514,
-    "ATSIikGedCA": 100
-   }
-  },
-  {
-   "t": "2026-12-23T15:28:10+03:00",
-   "subs": 116,
-   "views": 29341,
-   "eps": {
-    "Ixwk2FL60kw": 9052,
-    "SGbl689wejg": 6920,
-    "n92ZyajLqEI": 3806,
-    "hc1BZurOECQ": 1252,
-    "cO6x-VGAn9Q": 733,
-    "VqyP_tjvxF0": 1247,
-    "Xv6UJe9nz4I": 121,
-    "L4RAkPaUS3U": 402,
-    "yD0O3DseEns": 1393,
-    "By5CDHDFRE4": 1335,
-    "6ZE4VpM1goE": 54,
-    "y9tCiRjAZvc": 1355,
-    "zkckgAmNsU8": 43,
-    "U5ihJXYO86g": 1514,
-    "ATSIikGedCA": 100
-   }
-  },
-  {
-   "t": "2026-12-23T16:31:53+03:00",
-   "subs": 116,
-   "views": 29456,
-   "eps": {
-    "Ixwk2FL60kw": 9121,
-    "SGbl689wejg": 6936,
-    "n92ZyajLqEI": 3806,
-    "hc1BZurOECQ": 1253,
-    "cO6x-VGAn9Q": 733,
-    "VqyP_tjvxF0": 1248,
-    "Xv6UJe9nz4I": 121,
-    "L4RAkPaUS3U": 402,
-    "yD0O3DseEns": 1393,
-    "By5CDHDFRE4": 1335,
-    "6ZE4VpM1goE": 54,
-    "y9tCiRjAZvc": 1360,
-    "zkckgAmNsU8": 44,
-    "U5ihJXYO86g": 1516,
-    "ATSIikGedCA": 101
-   }
-  },
-  {
-   "t": "2026-12-23T17:25:05+03:00",
-   "subs": 116,
-   "views": 29456,
-   "eps": {
-    "Ixwk2FL60kw": 9121,
-    "SGbl689wejg": 6936,
-    "n92ZyajLqEI": 3806,
-    "hc1BZurOECQ": 1253,
-    "cO6x-VGAn9Q": 733,
-    "VqyP_tjvxF0": 1248,
-    "Xv6UJe9nz4I": 121,
-    "L4RAkPaUS3U": 402,
-    "yD0O3DseEns": 1393,
-    "By5CDHDFRE4": 1335,
-    "6ZE4VpM1goE": 54,
-    "y9tCiRjAZvc": 1360,
-    "zkckgAmNsU8": 44,
-    "U5ihJXYO86g": 1516,
-    "ATSIikGedCA": 101
-   }
-  },
-  {
-   "t": "2026-12-23T18:57:17+03:00",
-   "subs": 116,
-   "views": 29575,
-   "eps": {
-    "Ixwk2FL60kw": 9143,
-    "SGbl689wejg": 6978,
-    "n92ZyajLqEI": 3808,
-    "hc1BZurOECQ": 1254,
-    "cO6x-VGAn9Q": 734,
-    "VqyP_tjvxF0": 1248,
-    "Xv6UJe9nz4I": 122,
-    "L4RAkPaUS3U": 403,
-    "yD0O3DseEns": 1394,
-    "By5CDHDFRE4": 1336,
-    "6ZE4VpM1goE": 55,
-    "y9tCiRjAZvc": 1363,
-    "zkckgAmNsU8": 44,
-    "U5ihJXYO86g": 1523,
-    "ATSIikGedCA": 102
-   }
-  },
-  {
-   "t": "2026-12-23T19:53:53+03:00",
-   "subs": 116,
-   "views": 29581,
-   "eps": {
-    "Ixwk2FL60kw": 9143,
-    "SGbl689wejg": 6978,
-    "n92ZyajLqEI": 3808,
-    "hc1BZurOECQ": 1254,
-    "cO6x-VGAn9Q": 734,
-    "VqyP_tjvxF0": 1248,
-    "Xv6UJe9nz4I": 122,
-    "L4RAkPaUS3U": 403,
-    "yD0O3DseEns": 1394,
-    "By5CDHDFRE4": 1336,
-    "6ZE4VpM1goE": 55,
-    "y9tCiRjAZvc": 1363,
-    "zkckgAmNsU8": 44,
-    "U5ihJXYO86g": 1523,
-    "ATSIikGedCA": 102
-   }
-  },
-  {
-   "t": "2026-12-23T20:38:12+03:00",
-   "subs": 116,
-   "views": 29666,
-   "eps": {
-    "Ixwk2FL60kw": 9146,
-    "SGbl689wejg": 6981,
-    "n92ZyajLqEI": 3808,
-    "hc1BZurOECQ": 1254,
-    "cO6x-VGAn9Q": 734,
-    "VqyP_tjvxF0": 1248,
-    "Xv6UJe9nz4I": 122,
-    "L4RAkPaUS3U": 403,
-    "yD0O3DseEns": 1394,
-    "By5CDHDFRE4": 1335,
-    "6ZE4VpM1goE": 55,
-    "y9tCiRjAZvc": 1365,
-    "zkckgAmNsU8": 44,
-    "U5ihJXYO86g": 1544,
-    "ATSIikGedCA": 102
-   }
-  },
-  {
-   "t": "2026-12-23T21:49:00+03:00",
-   "subs": 117,
-   "views": 29933,
-   "eps": {
-    "Ixwk2FL60kw": 9143,
-    "SGbl689wejg": 6978,
-    "n92ZyajLqEI": 3808,
-    "hc1BZurOECQ": 1254,
-    "cO6x-VGAn9Q": 734,
-    "VqyP_tjvxF0": 1248,
-    "Xv6UJe9nz4I": 122,
-    "L4RAkPaUS3U": 403,
-    "yD0O3DseEns": 1394,
-    "By5CDHDFRE4": 1335,
-    "6ZE4VpM1goE": 55,
-    "y9tCiRjAZvc": 1363,
-    "zkckgAmNsU8": 44,
-    "U5ihJXYO86g": 1534,
-    "ATSIikGedCA": 102
-   }
-  },
-  {
-   "t": "2026-12-23T22:58:08+03:00",
-   "subs": 117,
-   "views": 30092,
-   "eps": {
-    "Ixwk2FL60kw": 9147,
-    "SGbl689wejg": 6981,
-    "n92ZyajLqEI": 3808,
-    "hc1BZurOECQ": 1254,
-    "cO6x-VGAn9Q": 734,
-    "VqyP_tjvxF0": 1249,
-    "Xv6UJe9nz4I": 122,
-    "L4RAkPaUS3U": 406,
-    "yD0O3DseEns": 1394,
-    "By5CDHDFRE4": 1335,
-    "6ZE4VpM1goE": 56,
-    "y9tCiRjAZvc": 1366,
-    "zkckgAmNsU8": 44,
-    "U5ihJXYO86g": 1549,
-    "ATSIikGedCA": 102
-   }
-  },
-  {
-   "t": "2026-12-23T23:29:58+03:00",
-   "subs": 117,
-   "views": 30160,
-   "eps": {
-    "Ixwk2FL60kw": 9152,
-    "SGbl689wejg": 6981,
-    "n92ZyajLqEI": 3811,
-    "hc1BZurOECQ": 1255,
-    "cO6x-VGAn9Q": 734,
-    "VqyP_tjvxF0": 1249,
-    "Xv6UJe9nz4I": 122,
-    "L4RAkPaUS3U": 403,
-    "yD0O3DseEns": 1395,
-    "By5CDHDFRE4": 1335,
-    "6ZE4VpM1goE": 57,
-    "y9tCiRjAZvc": 1365,
-    "zkckgAmNsU8": 45,
-    "U5ihJXYO86g": 1554,
-    "ATSIikGedCA": 103
-   }
-  },
-  {
-   "t": "2026-12-23T23:48:07+03:00",
-   "subs": 117,
-   "views": 30190,
-   "eps": {
-    "Ixwk2FL60kw": 9152,
-    "SGbl689wejg": 6986,
-    "n92ZyajLqEI": 3811,
-    "hc1BZurOECQ": 1255,
-    "cO6x-VGAn9Q": 736,
-    "VqyP_tjvxF0": 1249,
-    "Xv6UJe9nz4I": 124,
-    "L4RAkPaUS3U": 406,
-    "yD0O3DseEns": 1395,
-    "By5CDHDFRE4": 1336,
-    "6ZE4VpM1goE": 57,
-    "y9tCiRjAZvc": 1365,
-    "zkckgAmNsU8": 45,
-    "U5ihJXYO86g": 1554,
-    "ATSIikGedCA": 103
-   }
-  },
-  {
-   "t": "2026-12-24T00:10:34+03:00",
-   "subs": 117,
-   "views": 30256,
-   "eps": {
-    "Ixwk2FL60kw": 9151,
-    "SGbl689wejg": 6986,
-    "n92ZyajLqEI": 3811,
-    "hc1BZurOECQ": 1255,
-    "cO6x-VGAn9Q": 736,
-    "VqyP_tjvxF0": 1249,
-    "Xv6UJe9nz4I": 124,
-    "L4RAkPaUS3U": 406,
-    "yD0O3DseEns": 1395,
-    "By5CDHDFRE4": 1336,
-    "6ZE4VpM1goE": 57,
-    "y9tCiRjAZvc": 1366,
-    "zkckgAmNsU8": 45,
-    "U5ihJXYO86g": 1554,
-    "ATSIikGedCA": 103
-   }
-  },
-  {
-   "t": "2026-12-24T00:21:43+03:00",
-   "subs": 117,
-   "views": 30248,
-   "eps": {
-    "Ixwk2FL60kw": 9152,
-    "SGbl689wejg": 6986,
-    "n92ZyajLqEI": 3811,
-    "hc1BZurOECQ": 1255,
-    "cO6x-VGAn9Q": 736,
-    "VqyP_tjvxF0": 1249,
-    "Xv6UJe9nz4I": 124,
-    "L4RAkPaUS3U": 406,
-    "yD0O3DseEns": 1395,
-    "By5CDHDFRE4": 1336,
-    "6ZE4VpM1goE": 57,
-    "y9tCiRjAZvc": 1366,
-    "zkckgAmNsU8": 45,
-    "U5ihJXYO86g": 1554,
-    "ATSIikGedCA": 103
-   }
-  },
-  {
-   "t": "2026-12-24T00:45:10+03:00",
-   "subs": 117,
-   "views": 30291,
-   "eps": {
-    "Ixwk2FL60kw": 9156,
-    "SGbl689wejg": 6981,
-    "n92ZyajLqEI": 3811,
-    "hc1BZurOECQ": 1254,
-    "cO6x-VGAn9Q": 734,
-    "VqyP_tjvxF0": 1249,
-    "Xv6UJe9nz4I": 124,
-    "L4RAkPaUS3U": 406,
-    "yD0O3DseEns": 1395,
-    "By5CDHDFRE4": 1335,
-    "6ZE4VpM1goE": 57,
-    "y9tCiRjAZvc": 1366,
-    "zkckgAmNsU8": 44,
-    "U5ihJXYO86g": 1554,
-    "ATSIikGedCA": 103
-   }
-  },
-  {
-   "t": "2026-12-24T00:57:36+03:00",
-   "subs": 117,
-   "views": 30313,
-   "eps": {
-    "Ixwk2FL60kw": 9151,
-    "SGbl689wejg": 6986,
-    "n92ZyajLqEI": 3811,
-    "hc1BZurOECQ": 1255,
-    "cO6x-VGAn9Q": 736,
-    "VqyP_tjvxF0": 1249,
-    "Xv6UJe9nz4I": 124,
-    "L4RAkPaUS3U": 406,
-    "yD0O3DseEns": 1395,
-    "By5CDHDFRE4": 1336,
-    "6ZE4VpM1goE": 57,
-    "y9tCiRjAZvc": 1366,
-    "zkckgAmNsU8": 45,
-    "U5ihJXYO86g": 1554,
-    "ATSIikGedCA": 103
-   }
-  },
-  {
-   "t": "2026-12-24T01:24:34+03:00",
-   "subs": 117,
-   "views": 30377,
-   "eps": {
-    "Ixwk2FL60kw": 9157,
-    "SGbl689wejg": 6994,
-    "n92ZyajLqEI": 3811,
-    "hc1BZurOECQ": 1255,
-    "cO6x-VGAn9Q": 736,
-    "VqyP_tjvxF0": 1249,
-    "Xv6UJe9nz4I": 124,
-    "L4RAkPaUS3U": 406,
-    "yD0O3DseEns": 1395,
-    "By5CDHDFRE4": 1336,
-    "6ZE4VpM1goE": 57,
-    "y9tCiRjAZvc": 1366,
-    "zkckgAmNsU8": 45,
-    "U5ihJXYO86g": 1554,
-    "ATSIikGedCA": 103
-   }
-  },
-  {
-   "t": "2026-12-24T01:29:05+03:00",
-   "subs": 117,
-   "views": 30389,
-   "eps": {
-    "Ixwk2FL60kw": 9156,
-    "SGbl689wejg": 6994,
-    "n92ZyajLqEI": 3811,
-    "hc1BZurOECQ": 1255,
-    "cO6x-VGAn9Q": 737,
-    "VqyP_tjvxF0": 1249,
-    "Xv6UJe9nz4I": 124,
-    "L4RAkPaUS3U": 406,
-    "yD0O3DseEns": 1395,
-    "By5CDHDFRE4": 1336,
-    "6ZE4VpM1goE": 57,
-    "y9tCiRjAZvc": 1366,
-    "zkckgAmNsU8": 45,
-    "U5ihJXYO86g": 1554,
-    "ATSIikGedCA": 103
-   }
-  },
-  {
-   "t": "2026-12-24T02:06:18+03:00",
-   "subs": 117,
-   "views": 30453,
-   "eps": {
-    "Ixwk2FL60kw": 9156,
-    "SGbl689wejg": 6986,
-    "n92ZyajLqEI": 3812,
-    "hc1BZurOECQ": 1257,
-    "cO6x-VGAn9Q": 737,
-    "VqyP_tjvxF0": 1250,
-    "Xv6UJe9nz4I": 125,
-    "L4RAkPaUS3U": 406,
-    "yD0O3DseEns": 1396,
-    "By5CDHDFRE4": 1337,
-    "6ZE4VpM1goE": 57,
-    "y9tCiRjAZvc": 1370,
-    "zkckgAmNsU8": 46,
-    "U5ihJXYO86g": 1554,
-    "ATSIikGedCA": 103
-   }
-  },
-  {
-   "t": "2026-12-24T02:40:25+03:00",
-   "subs": 117,
-   "views": 30481,
-   "eps": {
-    "Ixwk2FL60kw": 9152,
-    "SGbl689wejg": 6986,
-    "n92ZyajLqEI": 3811,
-    "hc1BZurOECQ": 1255,
-    "cO6x-VGAn9Q": 736,
-    "VqyP_tjvxF0": 1249,
-    "Xv6UJe9nz4I": 124,
-    "L4RAkPaUS3U": 406,
-    "yD0O3DseEns": 1395,
-    "By5CDHDFRE4": 1336,
-    "6ZE4VpM1goE": 58,
-    "y9tCiRjAZvc": 1366,
-    "zkckgAmNsU8": 45,
-    "U5ihJXYO86g": 1554,
-    "ATSIikGedCA": 106
-   }
-  },
-  {
-   "t": "2026-12-24T02:43:08+03:00",
-   "subs": 117,
-   "views": 30523,
-   "eps": {
-    "Ixwk2FL60kw": 9157,
-    "SGbl689wejg": 6994,
-    "n92ZyajLqEI": 3811,
-    "hc1BZurOECQ": 1255,
-    "cO6x-VGAn9Q": 736,
-    "VqyP_tjvxF0": 1249,
-    "Xv6UJe9nz4I": 125,
-    "L4RAkPaUS3U": 407,
-    "yD0O3DseEns": 1411,
-    "By5CDHDFRE4": 1336,
-    "6ZE4VpM1goE": 58,
-    "y9tCiRjAZvc": 1370,
-    "zkckgAmNsU8": 45,
-    "U5ihJXYO86g": 1554,
-    "ATSIikGedCA": 103
-   }
-  },
-  {
-   "t": "2026-12-24T03:11:14+03:00",
-   "subs": 117,
-   "views": 30581,
-   "eps": {
-    "Ixwk2FL60kw": 9174,
-    "SGbl689wejg": 7001,
-    "n92ZyajLqEI": 3814,
-    "hc1BZurOECQ": 1258,
-    "cO6x-VGAn9Q": 738,
-    "VqyP_tjvxF0": 1252,
-    "Xv6UJe9nz4I": 128,
-    "L4RAkPaUS3U": 409,
-    "yD0O3DseEns": 1413,
-    "By5CDHDFRE4": 1338,
-    "6ZE4VpM1goE": 58,
-    "y9tCiRjAZvc": 1371,
-    "zkckgAmNsU8": 51,
-    "U5ihJXYO86g": 1563,
-    "ATSIikGedCA": 106
-   }
-  },
-  {
-   "t": "2026-12-24T03:15:07+03:00",
-   "subs": 117,
-   "views": 30581,
-   "eps": {
-    "Ixwk2FL60kw": 9174,
-    "SGbl689wejg": 7001,
-    "n92ZyajLqEI": 3814,
-    "hc1BZurOECQ": 1258,
-    "cO6x-VGAn9Q": 738,
-    "VqyP_tjvxF0": 1252,
-    "Xv6UJe9nz4I": 128,
-    "L4RAkPaUS3U": 409,
-    "yD0O3DseEns": 1413,
-    "By5CDHDFRE4": 1338,
-    "6ZE4VpM1goE": 58,
-    "y9tCiRjAZvc": 1371,
-    "zkckgAmNsU8": 51,
-    "U5ihJXYO86g": 1563,
-    "ATSIikGedCA": 106
-   }
-  },
-  {
-   "t": "2026-12-24T04:05:15+03:00",
-   "subs": 117,
-   "views": 30680,
-   "eps": {
-    "Ixwk2FL60kw": 9204,
-    "SGbl689wejg": 7013,
-    "n92ZyajLqEI": 3815,
-    "hc1BZurOECQ": 1261,
-    "cO6x-VGAn9Q": 739,
-    "VqyP_tjvxF0": 1252,
-    "Xv6UJe9nz4I": 128,
-    "L4RAkPaUS3U": 410,
-    "yD0O3DseEns": 1415,
-    "By5CDHDFRE4": 1339,
-    "6ZE4VpM1goE": 59,
-    "y9tCiRjAZvc": 1372,
-    "zkckgAmNsU8": 54,
-    "U5ihJXYO86g": 1564,
-    "ATSIikGedCA": 106
-   }
-  },
-  {
-   "t": "2026-12-24T04:27:05+03:00",
-   "subs": 117,
-   "views": 30613,
-   "eps": {
-    "Ixwk2FL60kw": 9156,
-    "SGbl689wejg": 7008,
-    "n92ZyajLqEI": 3815,
-    "hc1BZurOECQ": 1261,
-    "cO6x-VGAn9Q": 739,
-    "VqyP_tjvxF0": 1253,
-    "Xv6UJe9nz4I": 128,
-    "L4RAkPaUS3U": 406,
-    "yD0O3DseEns": 1415,
-    "By5CDHDFRE4": 1339,
-    "6ZE4VpM1goE": 59,
-    "y9tCiRjAZvc": 1372,
-    "zkckgAmNsU8": 54,
-    "U5ihJXYO86g": 1564,
-    "ATSIikGedCA": 106
-   }
-  },
-  {
-   "t": "2026-12-24T05:00:23+03:00",
-   "subs": 117,
-   "views": 30680,
-   "eps": {
-    "Ixwk2FL60kw": 9204,
-    "SGbl689wejg": 7013,
-    "n92ZyajLqEI": 3815,
-    "hc1BZurOECQ": 1261,
-    "cO6x-VGAn9Q": 739,
-    "VqyP_tjvxF0": 1252,
-    "Xv6UJe9nz4I": 128,
-    "L4RAkPaUS3U": 410,
-    "yD0O3DseEns": 1415,
-    "By5CDHDFRE4": 1339,
-    "6ZE4VpM1goE": 59,
-    "y9tCiRjAZvc": 1372,
-    "zkckgAmNsU8": 54,
-    "U5ihJXYO86g": 1564,
-    "ATSIikGedCA": 106
-   }
-  },
-  {
-   "t": "2026-12-24T05:20:55+03:00",
-   "subs": 117,
-   "views": 30680,
-   "eps": {
-    "Ixwk2FL60kw": 9204,
-    "SGbl689wejg": 7013,
-    "n92ZyajLqEI": 3815,
-    "hc1BZurOECQ": 1261,
-    "cO6x-VGAn9Q": 739,
-    "VqyP_tjvxF0": 1252,
-    "Xv6UJe9nz4I": 128,
-    "L4RAkPaUS3U": 410,
-    "yD0O3DseEns": 1415,
-    "By5CDHDFRE4": 1339,
-    "6ZE4VpM1goE": 59,
-    "y9tCiRjAZvc": 1372,
-    "zkckgAmNsU8": 54,
-    "U5ihJXYO86g": 1564,
-    "ATSIikGedCA": 106
-   }
-  },
-  {
-   "t": "2026-12-24T06:55:55+03:00",
-   "subs": 117,
-   "views": 30692,
-   "eps": {
-    "Ixwk2FL60kw": 9212,
-    "SGbl689wejg": 7014,
-    "n92ZyajLqEI": 3815,
-    "hc1BZurOECQ": 1261,
-    "cO6x-VGAn9Q": 739,
-    "VqyP_tjvxF0": 1255,
-    "Xv6UJe9nz4I": 128,
-    "L4RAkPaUS3U": 410,
-    "yD0O3DseEns": 1415,
-    "By5CDHDFRE4": 1339,
-    "6ZE4VpM1goE": 59,
-    "y9tCiRjAZvc": 1372,
-    "zkckgAmNsU8": 54,
-    "U5ihJXYO86g": 1564,
-    "ATSIikGedCA": 106
-   }
-  },
-  {
-   "t": "2026-12-24T07:25:37+03:00",
-   "subs": 117,
-   "views": 30698,
-   "eps": {
-    "Ixwk2FL60kw": 9212,
-    "SGbl689wejg": 7014,
-    "n92ZyajLqEI": 3815,
-    "hc1BZurOECQ": 1261,
-    "cO6x-VGAn9Q": 739,
-    "VqyP_tjvxF0": 1255,
-    "Xv6UJe9nz4I": 128,
-    "L4RAkPaUS3U": 410,
-    "yD0O3DseEns": 1415,
-    "By5CDHDFRE4": 1339,
-    "6ZE4VpM1goE": 59,
-    "y9tCiRjAZvc": 1372,
-    "zkckgAmNsU8": 54,
-    "U5ihJXYO86g": 1564,
-    "ATSIikGedCA": 108
-   }
-  },
-  {
-   "t": "2026-12-24T07:45:05+03:00",
-   "subs": 117,
-   "views": 30699,
-   "eps": {
-    "Ixwk2FL60kw": 9212,
-    "SGbl689wejg": 7014,
-    "n92ZyajLqEI": 3815,
-    "hc1BZurOECQ": 1261,
-    "cO6x-VGAn9Q": 739,
-    "VqyP_tjvxF0": 1255,
-    "Xv6UJe9nz4I": 128,
-    "L4RAkPaUS3U": 410,
-    "yD0O3DseEns": 1415,
-    "By5CDHDFRE4": 1339,
-    "6ZE4VpM1goE": 59,
-    "y9tCiRjAZvc": 1372,
-    "zkckgAmNsU8": 54,
-    "U5ihJXYO86g": 1564,
-    "ATSIikGedCA": 108
-   }
-  },
-  {
-   "t": "2026-12-24T08:18:10+03:00",
-   "subs": 117,
-   "views": 30695,
-   "eps": {
-    "Ixwk2FL60kw": 9213,
-    "SGbl689wejg": 7014,
-    "n92ZyajLqEI": 3815,
-    "hc1BZurOECQ": 1261,
-    "cO6x-VGAn9Q": 739,
-    "VqyP_tjvxF0": 1253,
-    "Xv6UJe9nz4I": 128,
-    "L4RAkPaUS3U": 410,
-    "yD0O3DseEns": 1415,
-    "By5CDHDFRE4": 1339,
-    "6ZE4VpM1goE": 59,
-    "y9tCiRjAZvc": 1372,
-    "zkckgAmNsU8": 54,
-    "U5ihJXYO86g": 1564,
-    "ATSIikGedCA": 106
-   }
-  },
-  {
-   "t": "2026-12-24T08:36:01+03:00",
-   "subs": 117,
-   "views": 30716,
-   "eps": {
-    "Ixwk2FL60kw": 9214,
-    "SGbl689wejg": 7015,
-    "n92ZyajLqEI": 3816,
-    "hc1BZurOECQ": 1262,
-    "cO6x-VGAn9Q": 740,
-    "VqyP_tjvxF0": 1256,
-    "Xv6UJe9nz4I": 129,
-    "L4RAkPaUS3U": 411,
-    "yD0O3DseEns": 1416,
-    "By5CDHDFRE4": 1340,
-    "6ZE4VpM1goE": 60,
-    "y9tCiRjAZvc": 1373,
-    "zkckgAmNsU8": 55,
-    "U5ihJXYO86g": 1566,
-    "ATSIikGedCA": 109
-   }
-  },
-  {
-   "t": "2026-12-24T09:04:01+03:00",
-   "subs": 117,
-   "views": 30708,
-   "eps": {
-    "Ixwk2FL60kw": 9213,
-    "SGbl689wejg": 7014,
-    "n92ZyajLqEI": 3816,
-    "hc1BZurOECQ": 1261,
-    "cO6x-VGAn9Q": 739,
-    "VqyP_tjvxF0": 1256,
-    "Xv6UJe9nz4I": 129,
-    "L4RAkPaUS3U": 411,
-    "yD0O3DseEns": 1415,
-    "By5CDHDFRE4": 1340,
-    "6ZE4VpM1goE": 59,
-    "y9tCiRjAZvc": 1372,
-    "zkckgAmNsU8": 54,
-    "U5ihJXYO86g": 1564,
-    "ATSIikGedCA": 109
-   }
-  },
-  {
-   "t": "2026-12-24T09:26:30+03:00",
-   "subs": 117,
-   "views": 30700,
-   "eps": {
-    "Ixwk2FL60kw": 9212,
-    "SGbl689wejg": 7014,
-    "n92ZyajLqEI": 3816,
-    "hc1BZurOECQ": 1261,
-    "cO6x-VGAn9Q": 739,
-    "VqyP_tjvxF0": 1255,
-    "Xv6UJe9nz4I": 128,
-    "L4RAkPaUS3U": 411,
-    "yD0O3DseEns": 1415,
-    "By5CDHDFRE4": 1339,
-    "6ZE4VpM1goE": 59,
-    "y9tCiRjAZvc": 1372,
-    "zkckgAmNsU8": 54,
-    "U5ihJXYO86g": 1564,
-    "ATSIikGedCA": 108
-   }
-  },
-  {
-   "t": "2026-12-24T09:59:43+03:00",
-   "subs": 117,
-   "views": 30716,
-   "eps": {
-    "Ixwk2FL60kw": 9214,
-    "SGbl689wejg": 7015,
-    "n92ZyajLqEI": 3816,
-    "hc1BZurOECQ": 1262,
-    "cO6x-VGAn9Q": 740,
-    "VqyP_tjvxF0": 1256,
-    "Xv6UJe9nz4I": 129,
-    "L4RAkPaUS3U": 411,
-    "yD0O3DseEns": 1416,
-    "By5CDHDFRE4": 1340,
-    "6ZE4VpM1goE": 60,
-    "y9tCiRjAZvc": 1373,
-    "zkckgAmNsU8": 55,
-    "U5ihJXYO86g": 1566,
-    "ATSIikGedCA": 109
-   }
-  },
-  {
-   "t": "2026-12-24T10:40:47+03:00",
-   "subs": 117,
-   "views": 30734,
-   "eps": {
-    "Ixwk2FL60kw": 9222,
-    "SGbl689wejg": 7017,
-    "n92ZyajLqEI": 3819,
-    "hc1BZurOECQ": 1262,
-    "cO6x-VGAn9Q": 740,
-    "VqyP_tjvxF0": 1256,
-    "Xv6UJe9nz4I": 129,
-    "L4RAkPaUS3U": 411,
-    "yD0O3DseEns": 1416,
-    "By5CDHDFRE4": 1340,
-    "6ZE4VpM1goE": 60,
-    "y9tCiRjAZvc": 1374,
-    "zkckgAmNsU8": 55,
-    "U5ihJXYO86g": 1568,
-    "ATSIikGedCA": 109
-   }
-  },
-  {
-   "t": "2026-12-24T10:59:01+03:00",
-   "subs": 117,
-   "views": 30745,
-   "eps": {
-    "Ixwk2FL60kw": 9212,
-    "SGbl689wejg": 7015,
-    "n92ZyajLqEI": 3816,
-    "hc1BZurOECQ": 1262,
-    "cO6x-VGAn9Q": 740,
-    "VqyP_tjvxF0": 1256,
-    "Xv6UJe9nz4I": 129,
-    "L4RAkPaUS3U": 411,
-    "yD0O3DseEns": 1416,
-    "By5CDHDFRE4": 1340,
-    "6ZE4VpM1goE": 60,
-    "y9tCiRjAZvc": 1374,
-    "zkckgAmNsU8": 55,
-    "U5ihJXYO86g": 1565,
-    "ATSIikGedCA": 109
-   }
-  },
-  {
-   "t": "2026-12-24T11:36:30+03:00",
-   "subs": 117,
-   "views": 30743,
-   "eps": {
-    "Ixwk2FL60kw": 9224,
-    "SGbl689wejg": 7017,
-    "n92ZyajLqEI": 3819,
-    "hc1BZurOECQ": 1262,
-    "cO6x-VGAn9Q": 740,
-    "VqyP_tjvxF0": 1256,
-    "Xv6UJe9nz4I": 129,
-    "L4RAkPaUS3U": 411,
-    "yD0O3DseEns": 1416,
-    "By5CDHDFRE4": 1340,
-    "6ZE4VpM1goE": 60,
-    "y9tCiRjAZvc": 1374,
-    "zkckgAmNsU8": 55,
-    "U5ihJXYO86g": 1568,
-    "ATSIikGedCA": 109
-   }
-  },
-  {
-   "t": "2026-12-24T11:48:53+03:00",
-   "subs": 117,
-   "views": 30738,
-   "eps": {
-    "Ixwk2FL60kw": 9224,
-    "SGbl689wejg": 7015,
-    "n92ZyajLqEI": 3816,
-    "hc1BZurOECQ": 1262,
-    "cO6x-VGAn9Q": 740,
-    "VqyP_tjvxF0": 1256,
-    "Xv6UJe9nz4I": 129,
-    "L4RAkPaUS3U": 411,
-    "yD0O3DseEns": 1416,
-    "By5CDHDFRE4": 1340,
-    "6ZE4VpM1goE": 60,
-    "y9tCiRjAZvc": 1374,
-    "zkckgAmNsU8": 55,
-    "U5ihJXYO86g": 1568,
-    "ATSIikGedCA": 109
-   }
-  },
-  {
-   "t": "2026-12-24T12:27:57+03:00",
-   "subs": 117,
-   "views": 30763,
-   "eps": {
-    "Ixwk2FL60kw": 9224,
-    "SGbl689wejg": 7017,
-    "n92ZyajLqEI": 3819,
-    "hc1BZurOECQ": 1262,
-    "cO6x-VGAn9Q": 740,
-    "VqyP_tjvxF0": 1256,
-    "Xv6UJe9nz4I": 129,
-    "L4RAkPaUS3U": 411,
-    "yD0O3DseEns": 1416,
-    "By5CDHDFRE4": 1340,
-    "6ZE4VpM1goE": 60,
-    "y9tCiRjAZvc": 1374,
-    "zkckgAmNsU8": 55,
-    "U5ihJXYO86g": 1568,
-    "ATSIikGedCA": 109
-   }
-  },
-  {
-   "t": "2026-12-24T12:34:47+03:00",
-   "subs": 117,
-   "views": 30753,
-   "eps": {
-    "Ixwk2FL60kw": 9224,
-    "SGbl689wejg": 7017,
-    "n92ZyajLqEI": 3822,
-    "hc1BZurOECQ": 1262,
-    "cO6x-VGAn9Q": 740,
-    "VqyP_tjvxF0": 1256,
-    "Xv6UJe9nz4I": 131,
-    "L4RAkPaUS3U": 413,
-    "yD0O3DseEns": 1416,
-    "By5CDHDFRE4": 1341,
-    "6ZE4VpM1goE": 60,
-    "y9tCiRjAZvc": 1378,
-    "zkckgAmNsU8": 55,
-    "U5ihJXYO86g": 1568,
-    "ATSIikGedCA": 109
-   }
-  },
-  {
-   "t": "2026-12-24T13:16:19+03:00",
-   "subs": 118,
-   "views": 30756,
-   "eps": {
-    "Ixwk2FL60kw": 9224,
-    "SGbl689wejg": 7016,
-    "n92ZyajLqEI": 3822,
-    "hc1BZurOECQ": 1262,
-    "cO6x-VGAn9Q": 740,
-    "VqyP_tjvxF0": 1256,
-    "Xv6UJe9nz4I": 129,
-    "L4RAkPaUS3U": 413,
-    "yD0O3DseEns": 1416,
-    "By5CDHDFRE4": 1341,
-    "6ZE4VpM1goE": 60,
-    "y9tCiRjAZvc": 1378,
-    "zkckgAmNsU8": 55,
-    "U5ihJXYO86g": 1568,
-    "ATSIikGedCA": 109
-   }
-  },
-  {
-   "t": "2026-12-24T13:22:05+03:00",
-   "subs": 118,
-   "views": 30754,
-   "eps": {
-    "Ixwk2FL60kw": 9224,
-    "SGbl689wejg": 7017,
-    "n92ZyajLqEI": 3822,
-    "hc1BZurOECQ": 1262,
-    "cO6x-VGAn9Q": 740,
-    "VqyP_tjvxF0": 1256,
-    "Xv6UJe9nz4I": 131,
-    "L4RAkPaUS3U": 413,
-    "yD0O3DseEns": 1416,
-    "By5CDHDFRE4": 1341,
-    "6ZE4VpM1goE": 60,
-    "y9tCiRjAZvc": 1378,
-    "zkckgAmNsU8": 55,
-    "U5ihJXYO86g": 1568,
-    "ATSIikGedCA": 109
-   }
-  },
-  {
-   "t": "2026-12-24T14:09:38+03:00",
-   "subs": 117,
-   "views": 30831,
-   "eps": {
-    "Ixwk2FL60kw": 9264,
-    "SGbl689wejg": 7021,
-    "n92ZyajLqEI": 3822,
-    "hc1BZurOECQ": 1262,
-    "cO6x-VGAn9Q": 740,
-    "VqyP_tjvxF0": 1257,
-    "Xv6UJe9nz4I": 131,
-    "L4RAkPaUS3U": 411,
-    "yD0O3DseEns": 1416,
-    "By5CDHDFRE4": 1340,
-    "6ZE4VpM1goE": 60,
-    "y9tCiRjAZvc": 1378,
-    "zkckgAmNsU8": 55,
-    "U5ihJXYO86g": 1568,
-    "ATSIikGedCA": 109
-   }
-  },
-  {
-   "t": "2026-12-24T14:13:11+03:00",
-   "subs": 117,
-   "views": 30813,
-   "eps": {
-    "Ixwk2FL60kw": 9264,
-    "SGbl689wejg": 7017,
-    "n92ZyajLqEI": 3822,
-    "hc1BZurOECQ": 1263,
-    "cO6x-VGAn9Q": 741,
-    "VqyP_tjvxF0": 1257,
-    "Xv6UJe9nz4I": 129,
-    "L4RAkPaUS3U": 413,
-    "yD0O3DseEns": 1417,
-    "By5CDHDFRE4": 1341,
-    "6ZE4VpM1goE": 60,
-    "y9tCiRjAZvc": 1378,
-    "zkckgAmNsU8": 57,
-    "U5ihJXYO86g": 1568,
-    "ATSIikGedCA": 111
-   }
-  },
-  {
-   "t": "2026-12-24T14:50:14+03:00",
-   "subs": 118,
-   "views": 30855,
-   "eps": {
-    "Ixwk2FL60kw": 9262,
-    "SGbl689wejg": 7023,
-    "n92ZyajLqEI": 3819,
-    "hc1BZurOECQ": 1263,
-    "cO6x-VGAn9Q": 740,
-    "VqyP_tjvxF0": 1257,
-    "Xv6UJe9nz4I": 131,
-    "L4RAkPaUS3U": 413,
-    "yD0O3DseEns": 1417,
-    "By5CDHDFRE4": 1340,
-    "6ZE4VpM1goE": 61,
-    "y9tCiRjAZvc": 1378,
-    "zkckgAmNsU8": 57,
-    "U5ihJXYO86g": 1581,
-    "ATSIikGedCA": 111
-   }
-  },
-  {
-   "t": "2026-12-24T14:52:51+03:00",
-   "subs": 118,
-   "views": 30851,
-   "eps": {
-    "Ixwk2FL60kw": 9264,
-    "SGbl689wejg": 7017,
-    "n92ZyajLqEI": 3822,
-    "hc1BZurOECQ": 1263,
-    "cO6x-VGAn9Q": 741,
-    "VqyP_tjvxF0": 1257,
-    "Xv6UJe9nz4I": 129,
-    "L4RAkPaUS3U": 413,
-    "yD0O3DseEns": 1417,
-    "By5CDHDFRE4": 1341,
-    "6ZE4VpM1goE": 60,
-    "y9tCiRjAZvc": 1378,
-    "zkckgAmNsU8": 57,
-    "U5ihJXYO86g": 1568,
-    "ATSIikGedCA": 111
-   }
-  },
-  {
-   "t": "2026-12-24T15:30:17+03:00",
-   "subs": 118,
-   "views": 30854,
-   "eps": {
-    "Ixwk2FL60kw": 9273,
-    "SGbl689wejg": 7021,
-    "n92ZyajLqEI": 3822,
-    "hc1BZurOECQ": 1263,
-    "cO6x-VGAn9Q": 741,
-    "VqyP_tjvxF0": 1257,
-    "Xv6UJe9nz4I": 131,
-    "L4RAkPaUS3U": 413,
-    "yD0O3DseEns": 1417,
-    "By5CDHDFRE4": 1341,
-    "6ZE4VpM1goE": 61,
-    "y9tCiRjAZvc": 1378,
-    "zkckgAmNsU8": 57,
-    "U5ihJXYO86g": 1581,
-    "ATSIikGedCA": 111
-   }
-  },
-  {
-   "t": "2026-12-24T15:30:40+03:00",
-   "subs": 118,
-   "views": 30823,
-   "eps": {
-    "Ixwk2FL60kw": 9264,
-    "SGbl689wejg": 7017,
-    "n92ZyajLqEI": 3822,
-    "hc1BZurOECQ": 1262,
-    "cO6x-VGAn9Q": 742,
-    "VqyP_tjvxF0": 1257,
-    "Xv6UJe9nz4I": 131,
-    "L4RAkPaUS3U": 413,
-    "yD0O3DseEns": 1417,
-    "By5CDHDFRE4": 1341,
-    "6ZE4VpM1goE": 60,
-    "y9tCiRjAZvc": 1378,
-    "zkckgAmNsU8": 55,
-    "U5ihJXYO86g": 1581,
-    "ATSIikGedCA": 109
-   }
-  },
-  {
-   "t": "2026-12-24T16:31:28+03:00",
-   "subs": 118,
-   "views": 30866,
-   "eps": {
-    "Ixwk2FL60kw": 9264,
-    "SGbl689wejg": 7017,
-    "n92ZyajLqEI": 3822,
-    "hc1BZurOECQ": 1263,
-    "cO6x-VGAn9Q": 741,
-    "VqyP_tjvxF0": 1257,
-    "Xv6UJe9nz4I": 131,
-    "L4RAkPaUS3U": 413,
-    "yD0O3DseEns": 1417,
-    "By5CDHDFRE4": 1341,
-    "6ZE4VpM1goE": 61,
-    "y9tCiRjAZvc": 1378,
-    "zkckgAmNsU8": 57,
-    "U5ihJXYO86g": 1581,
-    "ATSIikGedCA": 111
-   }
-  },
-  {
-   "t": "2026-12-24T16:32:33+03:00",
-   "subs": 118,
-   "views": 30879,
-   "eps": {
-    "Ixwk2FL60kw": 9264,
-    "SGbl689wejg": 7029,
-    "n92ZyajLqEI": 3822,
-    "hc1BZurOECQ": 1263,
-    "cO6x-VGAn9Q": 742,
-    "VqyP_tjvxF0": 1257,
-    "Xv6UJe9nz4I": 131,
-    "L4RAkPaUS3U": 413,
-    "yD0O3DseEns": 1417,
-    "By5CDHDFRE4": 1341,
-    "6ZE4VpM1goE": 61,
-    "y9tCiRjAZvc": 1378,
-    "zkckgAmNsU8": 57,
-    "U5ihJXYO86g": 1581,
-    "ATSIikGedCA": 111
-   }
-  },
-  {
-   "t": "2026-12-24T17:21:44+03:00",
-   "subs": 118,
-   "views": 30879,
-   "eps": {
-    "Ixwk2FL60kw": 9264,
-    "SGbl689wejg": 7029,
-    "n92ZyajLqEI": 3822,
-    "hc1BZurOECQ": 1263,
-    "cO6x-VGAn9Q": 742,
-    "VqyP_tjvxF0": 1257,
-    "Xv6UJe9nz4I": 131,
-    "L4RAkPaUS3U": 413,
-    "yD0O3DseEns": 1417,
-    "By5CDHDFRE4": 1341,
-    "6ZE4VpM1goE": 61,
-    "y9tCiRjAZvc": 1378,
-    "zkckgAmNsU8": 57,
-    "U5ihJXYO86g": 1581,
-    "ATSIikGedCA": 111
-   }
-  },
-  {
-   "t": "2026-12-24T17:22:56+03:00",
-   "subs": 118,
-   "views": 30872,
-   "eps": {
-    "Ixwk2FL60kw": 9264,
-    "SGbl689wejg": 7029,
-    "n92ZyajLqEI": 3822,
-    "hc1BZurOECQ": 1263,
-    "cO6x-VGAn9Q": 742,
-    "VqyP_tjvxF0": 1257,
-    "Xv6UJe9nz4I": 131,
-    "L4RAkPaUS3U": 413,
-    "yD0O3DseEns": 1417,
-    "By5CDHDFRE4": 1341,
-    "6ZE4VpM1goE": 61,
-    "y9tCiRjAZvc": 1378,
-    "zkckgAmNsU8": 57,
-    "U5ihJXYO86g": 1581,
-    "ATSIikGedCA": 111
-   }
-  },
-  {
-   "t": "2026-12-24T18:09:32+03:00",
-   "subs": 118,
-   "views": 30958,
-   "eps": {
-    "Ixwk2FL60kw": 9302,
-    "SGbl689wejg": 7032,
-    "n92ZyajLqEI": 3824,
-    "hc1BZurOECQ": 1264,
-    "cO6x-VGAn9Q": 743,
-    "VqyP_tjvxF0": 1258,
-    "Xv6UJe9nz4I": 133,
-    "L4RAkPaUS3U": 415,
-    "yD0O3DseEns": 1418,
-    "By5CDHDFRE4": 1343,
-    "6ZE4VpM1goE": 62,
-    "y9tCiRjAZvc": 1379,
-    "zkckgAmNsU8": 58,
-    "U5ihJXYO86g": 1588,
-    "ATSIikGedCA": 112
-   }
-  },
-  {
-   "t": "2026-12-24T18:11:30+03:00",
-   "subs": 118,
-   "views": 30919,
-   "eps": {
-    "Ixwk2FL60kw": 9302,
-    "SGbl689wejg": 7029,
-    "n92ZyajLqEI": 3822,
-    "hc1BZurOECQ": 1263,
-    "cO6x-VGAn9Q": 742,
-    "VqyP_tjvxF0": 1257,
-    "Xv6UJe9nz4I": 131,
-    "L4RAkPaUS3U": 413,
-    "yD0O3DseEns": 1417,
-    "By5CDHDFRE4": 1341,
-    "6ZE4VpM1goE": 61,
-    "y9tCiRjAZvc": 1378,
-    "zkckgAmNsU8": 57,
-    "U5ihJXYO86g": 1581,
-    "ATSIikGedCA": 111
-   }
-  },
-  {
-   "t": "2026-12-24T18:52:57+03:00",
-   "subs": 118,
-   "views": 30958,
-   "eps": {
-    "Ixwk2FL60kw": 9302,
-    "SGbl689wejg": 7032,
-    "n92ZyajLqEI": 3824,
-    "hc1BZurOECQ": 1264,
-    "cO6x-VGAn9Q": 743,
-    "VqyP_tjvxF0": 1258,
-    "Xv6UJe9nz4I": 133,
-    "L4RAkPaUS3U": 415,
-    "yD0O3DseEns": 1418,
-    "By5CDHDFRE4": 1343,
-    "6ZE4VpM1goE": 62,
-    "y9tCiRjAZvc": 1379,
-    "zkckgAmNsU8": 58,
-    "U5ihJXYO86g": 1588,
-    "ATSIikGedCA": 112
-   }
-  },
-  {
-   "t": "2026-12-24T18:54:38+03:00",
-   "subs": 118,
-   "views": 30958,
-   "eps": {
-    "Ixwk2FL60kw": 9302,
-    "SGbl689wejg": 7032,
-    "n92ZyajLqEI": 3824,
-    "hc1BZurOECQ": 1264,
-    "cO6x-VGAn9Q": 743,
-    "VqyP_tjvxF0": 1258,
-    "Xv6UJe9nz4I": 133,
-    "L4RAkPaUS3U": 415,
-    "yD0O3DseEns": 1418,
-    "By5CDHDFRE4": 1343,
-    "6ZE4VpM1goE": 62,
-    "y9tCiRjAZvc": 1379,
-    "zkckgAmNsU8": 58,
-    "U5ihJXYO86g": 1588,
-    "ATSIikGedCA": 112
-   }
-  },
-  {
-   "t": "2026-12-24T19:30:29+03:00",
-   "subs": 118,
-   "views": 30963,
-   "eps": {
-    "Ixwk2FL60kw": 9302,
-    "SGbl689wejg": 7029,
-    "n92ZyajLqEI": 3822,
-    "hc1BZurOECQ": 1264,
-    "cO6x-VGAn9Q": 742,
-    "VqyP_tjvxF0": 1257,
-    "Xv6UJe9nz4I": 131,
-    "L4RAkPaUS3U": 413,
-    "yD0O3DseEns": 1417,
-    "By5CDHDFRE4": 1343,
-    "6ZE4VpM1goE": 62,
-    "y9tCiRjAZvc": 1378,
-    "zkckgAmNsU8": 57,
-    "U5ihJXYO86g": 1589,
-    "ATSIikGedCA": 111
-   }
-  },
-  {
-   "t": "2026-12-24T19:39:05+03:00",
-   "subs": 118,
-   "views": 30939,
-   "eps": {
-    "Ixwk2FL60kw": 9302,
-    "SGbl689wejg": 7029,
-    "n92ZyajLqEI": 3824,
-    "hc1BZurOECQ": 1264,
-    "cO6x-VGAn9Q": 743,
-    "VqyP_tjvxF0": 1258,
-    "Xv6UJe9nz4I": 131,
-    "L4RAkPaUS3U": 415,
-    "yD0O3DseEns": 1419,
-    "By5CDHDFRE4": 1343,
-    "6ZE4VpM1goE": 61,
-    "y9tCiRjAZvc": 1379,
-    "zkckgAmNsU8": 57,
-    "U5ihJXYO86g": 1589,
-    "ATSIikGedCA": 111
-   }
-  },
-  {
-   "t": "2026-12-24T20:14:35+03:00",
-   "subs": 118,
-   "views": 30971,
-   "eps": {
-    "Ixwk2FL60kw": 9302,
-    "SGbl689wejg": 7032,
-    "n92ZyajLqEI": 3822,
-    "hc1BZurOECQ": 1264,
-    "cO6x-VGAn9Q": 742,
-    "VqyP_tjvxF0": 1258,
-    "Xv6UJe9nz4I": 133,
-    "L4RAkPaUS3U": 413,
-    "yD0O3DseEns": 1417,
-    "By5CDHDFRE4": 1343,
-    "6ZE4VpM1goE": 62,
-    "y9tCiRjAZvc": 1378,
-    "zkckgAmNsU8": 57,
-    "U5ihJXYO86g": 1589,
-    "ATSIikGedCA": 111
-   }
-  },
-  {
-   "t": "2026-12-24T20:22:02+03:00",
-   "subs": 118,
-   "views": 30979,
-   "eps": {
-    "Ixwk2FL60kw": 9310,
-    "SGbl689wejg": 7032,
-    "n92ZyajLqEI": 3824,
-    "hc1BZurOECQ": 1264,
-    "cO6x-VGAn9Q": 743,
-    "VqyP_tjvxF0": 1258,
-    "Xv6UJe9nz4I": 133,
-    "L4RAkPaUS3U": 415,
-    "yD0O3DseEns": 1419,
-    "By5CDHDFRE4": 1343,
-    "6ZE4VpM1goE": 62,
-    "y9tCiRjAZvc": 1379,
-    "zkckgAmNsU8": 58,
-    "U5ihJXYO86g": 1590,
-    "ATSIikGedCA": 112
-   }
-  },
-  {
-   "t": "2026-12-24T20:51:26+03:00",
-   "subs": 118,
-   "views": 30999,
-   "eps": {
-    "Ixwk2FL60kw": 9318,
-    "SGbl689wejg": 7032,
-    "n92ZyajLqEI": 3824,
-    "hc1BZurOECQ": 1264,
-    "cO6x-VGAn9Q": 743,
-    "VqyP_tjvxF0": 1258,
-    "Xv6UJe9nz4I": 133,
-    "L4RAkPaUS3U": 415,
-    "yD0O3DseEns": 1419,
-    "By5CDHDFRE4": 1343,
-    "6ZE4VpM1goE": 62,
-    "y9tCiRjAZvc": 1379,
-    "zkckgAmNsU8": 58,
-    "U5ihJXYO86g": 1590,
-    "ATSIikGedCA": 112
-   }
-  },
-  {
-   "t": "2026-12-24T20:59:18+03:00",
-   "subs": 118,
-   "views": 31017,
-   "eps": {
-    "Ixwk2FL60kw": 9302,
-    "SGbl689wejg": 7037,
-    "n92ZyajLqEI": 3824,
-    "hc1BZurOECQ": 1264,
-    "cO6x-VGAn9Q": 743,
-    "VqyP_tjvxF0": 1258,
-    "Xv6UJe9nz4I": 133,
-    "L4RAkPaUS3U": 415,
-    "yD0O3DseEns": 1419,
-    "By5CDHDFRE4": 1343,
-    "6ZE4VpM1goE": 62,
-    "y9tCiRjAZvc": 1379,
-    "zkckgAmNsU8": 58,
-    "U5ihJXYO86g": 1590,
-    "ATSIikGedCA": 113
-   }
-  },
-  {
-   "t": "2026-12-24T21:22:18+03:00",
-   "subs": 118,
-   "views": 31056,
-   "eps": {
-    "Ixwk2FL60kw": 9318,
-    "SGbl689wejg": 7040,
-    "n92ZyajLqEI": 3824,
-    "hc1BZurOECQ": 1264,
-    "cO6x-VGAn9Q": 743,
-    "VqyP_tjvxF0": 1258,
-    "Xv6UJe9nz4I": 133,
-    "L4RAkPaUS3U": 415,
-    "yD0O3DseEns": 1419,
-    "By5CDHDFRE4": 1343,
-    "6ZE4VpM1goE": 62,
-    "y9tCiRjAZvc": 1379,
-    "zkckgAmNsU8": 58,
-    "U5ihJXYO86g": 1590,
-    "ATSIikGedCA": 112
-   }
-  },
-  {
-   "t": "2026-12-24T21:38:05+03:00",
-   "subs": 118,
-   "views": 31073,
-   "eps": {
-    "Ixwk2FL60kw": 9318,
-    "SGbl689wejg": 7040,
-    "n92ZyajLqEI": 3824,
-    "hc1BZurOECQ": 1264,
-    "cO6x-VGAn9Q": 743,
-    "VqyP_tjvxF0": 1258,
-    "Xv6UJe9nz4I": 133,
-    "L4RAkPaUS3U": 415,
-    "yD0O3DseEns": 1419,
-    "By5CDHDFRE4": 1343,
-    "6ZE4VpM1goE": 62,
-    "y9tCiRjAZvc": 1379,
-    "zkckgAmNsU8": 58,
-    "U5ihJXYO86g": 1590,
-    "ATSIikGedCA": 112
-   }
-  },
-  {
-   "t": "2026-12-24T22:13:13+03:00",
-   "subs": 118,
-   "views": 31060,
-   "eps": {
-    "Ixwk2FL60kw": 9302,
-    "SGbl689wejg": 7037,
-    "n92ZyajLqEI": 3824,
-    "hc1BZurOECQ": 1264,
-    "cO6x-VGAn9Q": 743,
-    "VqyP_tjvxF0": 1258,
-    "Xv6UJe9nz4I": 133,
-    "L4RAkPaUS3U": 415,
-    "yD0O3DseEns": 1419,
-    "By5CDHDFRE4": 1343,
-    "6ZE4VpM1goE": 62,
-    "y9tCiRjAZvc": 1379,
-    "zkckgAmNsU8": 58,
-    "U5ihJXYO86g": 1590,
-    "ATSIikGedCA": 113
-   }
-  },
-  {
-   "t": "2026-12-24T22:25:06+03:00",
-   "subs": 118,
-   "views": 31083,
-   "eps": {
-    "Ixwk2FL60kw": 9325,
-    "SGbl689wejg": 7037,
-    "n92ZyajLqEI": 3824,
-    "hc1BZurOECQ": 1264,
-    "cO6x-VGAn9Q": 743,
-    "VqyP_tjvxF0": 1258,
-    "Xv6UJe9nz4I": 133,
-    "L4RAkPaUS3U": 415,
-    "yD0O3DseEns": 1419,
-    "By5CDHDFRE4": 1343,
-    "6ZE4VpM1goE": 62,
-    "y9tCiRjAZvc": 1379,
-    "zkckgAmNsU8": 58,
-    "U5ihJXYO86g": 1590,
-    "ATSIikGedCA": 113
-   }
-  },
-  {
-   "t": "2026-12-24T22:50:54+03:00",
-   "subs": 118,
-   "views": 31080,
-   "eps": {
-    "Ixwk2FL60kw": 9371,
-    "SGbl689wejg": 7061,
-    "n92ZyajLqEI": 3826,
-    "hc1BZurOECQ": 1265,
-    "cO6x-VGAn9Q": 744,
-    "VqyP_tjvxF0": 1260,
-    "Xv6UJe9nz4I": 135,
-    "L4RAkPaUS3U": 416,
-    "yD0O3DseEns": 1420,
-    "By5CDHDFRE4": 1345,
-    "6ZE4VpM1goE": 63,
-    "y9tCiRjAZvc": 1380,
-    "zkckgAmNsU8": 62,
-    "U5ihJXYO86g": 1598,
-    "ATSIikGedCA": 114
-   }
-  },
-  {
-   "t": "2026-12-24T23:06:12+03:00",
-   "subs": 118,
-   "views": 31103,
-   "eps": {
-    "Ixwk2FL60kw": 9318,
-    "SGbl689wejg": 7040,
-    "n92ZyajLqEI": 3826,
-    "hc1BZurOECQ": 1265,
-    "cO6x-VGAn9Q": 743,
-    "VqyP_tjvxF0": 1260,
-    "Xv6UJe9nz4I": 135,
-    "L4RAkPaUS3U": 416,
-    "yD0O3DseEns": 1420,
-    "By5CDHDFRE4": 1345,
-    "6ZE4VpM1goE": 63,
-    "y9tCiRjAZvc": 1380,
-    "zkckgAmNsU8": 62,
-    "U5ihJXYO86g": 1590,
-    "ATSIikGedCA": 114
-   }
-  },
-  {
-   "t": "2026-12-24T23:25:32+03:00",
-   "subs": 118,
-   "views": 31103,
-   "eps": {
-    "Ixwk2FL60kw": 9325,
-    "SGbl689wejg": 7037,
-    "n92ZyajLqEI": 3824,
-    "hc1BZurOECQ": 1264,
-    "cO6x-VGAn9Q": 743,
-    "VqyP_tjvxF0": 1258,
-    "Xv6UJe9nz4I": 133,
-    "L4RAkPaUS3U": 416,
-    "yD0O3DseEns": 1419,
-    "By5CDHDFRE4": 1345,
-    "6ZE4VpM1goE": 63,
-    "y9tCiRjAZvc": 1379,
-    "zkckgAmNsU8": 58,
-    "U5ihJXYO86g": 1590,
-    "ATSIikGedCA": 113
-   }
-  }
- ],
- "flow": {
-  "balance": 9231,
-  "per_episode": 45,
-  "updated_at": "2026-12-23T06:48:30+03:00"
- },
- "flow_alert_at": "2026-12-20T18:03:13+03:00",
- "studio": {
-  "ctr": "7.2%",
-  "avg_view_duration": "0:27",
-  "week": "آخر 28 يوم (حتى 18 ديسمبر)",
-  "by": "فيصل، مراقب القناة",
-  "checked_at": "2026-12-20T01:38:00+03:00",
-  "status": "تم التحديث"
- },
- "comments": [
-  {
-   "author": "@YusefIbrahim-f4v",
-   "text": "الرياض و المدينة المنورة",
-   "city": "مكة المكرمة",
-   "video_id": "Ixwk2FL60kw",
-   "cid": "UgxsfmvA0xddxtcnXsB4AaABAg",
-   "t": "2026-12-23T22:12:48Z",
-   "likes": 0
-  },
-  {
-   "author": "@FAHADAlasmari-p9w",
-   "text": "اهه ي الديره 🥲❤️",
-   "city": "محايل عسير",
-   "video_id": "zkckgAmNsU8",
-   "cid": "Ugyo7Lg1eKTQVgNLLHR4AaABAg",
-   "t": "2026-12-23T03:21:06Z",
-   "likes": 0
-  },
-  {
-   "author": "@MUHANNA169",
-   "text": "تكفى مريفق",
-   "city": "الخبر",
-   "video_id": "ATSIikGedCA",
-   "cid": "UgxxlC9cTdKTycz5csN4AaABAg",
-   "t": "2026-12-22T22:18:40Z",
-   "likes": 0
-  },
-  {
-   "author": "@منيرهعلي-ك6ث",
-   "text": "❤❤❤❤❤❤❤😊😊😊😊😊😊",
-   "city": "الطائف",
-   "video_id": "L4RAkPaUS3U",
-   "cid": "UgxUZS_kcQbk10_7Swd4AaABAg",
-   "t": "2026-12-21T11:21:16Z",
-   "likes": 1
-  },
-  {
-   "author": "@MUHANNA169",
-   "text": "حائل تكفة",
-   "city": "الرياض",
-   "video_id": "SGbl689wejg",
-   "cid": "UgyxNGeScXd57wFXGT54AaABAg",
-   "t": "2026-12-20T19:17:23Z",
-   "likes": 0
-  },
-  {
-   "author": "@محمد-ط8ه8س",
-   "text": "واو",
-   "city": "حائل",
-   "video_id": "VqyP_tjvxF0",
-   "cid": "UgzV-xAQZDT7G_9S1KV4AaABAg",
-   "t": "2026-12-20T09:50:48Z",
-   "likes": 0
-  },
-  {
-   "author": "@منيرهعلي-ك6ث",
-   "text": "ما شاء الله تبارك الله",
-   "city": "أبها",
-   "video_id": "hc1BZurOECQ",
-   "cid": "UgwIKSAnzpO1xzzER5B4AaABAg",
-   "t": "2026-12-19T14:23:55Z",
-   "likes": 0
-  },
-  {
-   "author": "@FAHADAlasmari-p9w",
-   "text": "الباحه 🕺",
-   "city": "أبها",
-   "video_id": "hc1BZurOECQ",
-   "cid": "UgwW0BnGG4IC11OIpPh4AaABAg",
-   "t": "2026-12-19T11:27:43Z",
-   "likes": 0
-  },
-  {
-   "author": "@FAHADAlasmari-p9w",
-   "text": "👏👏❤️",
-   "city": "أبها",
-   "video_id": "hc1BZurOECQ",
-   "cid": "UgwhTlmNzgdFAQvjr3t4AaABAg",
-   "t": "2026-12-19T11:27:10Z",
-   "likes": 0
-  },
-  {
-   "author": "@فتحية-ق2ف",
-   "text": "ماشاءالله تبارك الله",
-   "city": "أبها",
-   "video_id": "hc1BZurOECQ",
-   "cid": "UgzdRlefPG9F3vyhWpN4AaABAg",
-   "t": "2026-12-19T09:59:20Z",
-   "likes": 0
-  },
-  {
-   "author": "@yw3y",
-   "text": "❤❤❤❤",
-   "city": "مكة المكرمة",
-   "video_id": "Ixwk2FL60kw",
-   "cid": "Ugy6oe0HmfSC6Vdn8654AaABAg",
-   "t": "2026-12-19T09:53:54Z",
-   "likes": 0
-  },
-  {
-   "author": "@ابومتعب-ك7ر",
-   "text": "ما شاء الله عليك يا سعود",
-   "city": "مكة المكرمة",
-   "video_id": "Ixwk2FL60kw",
-   "cid": "UgxddJ3DjMVSBCI2uKJ4AaABAg",
-   "t": "2026-12-18T19:44:28Z",
-   "likes": 0
-  },
-  {
-   "author": "@JwMa-qu9ry",
-   "text": "🇨🇮🇨🇮",
-   "city": "الرياض",
-   "video_id": "SGbl689wejg",
-   "cid": "Ugx7gXdSeDdN0aS8A6B4AaABAg",
-   "t": "2026-12-18T17:35:13Z",
-   "likes": 0
-  },
-  {
-   "author": "@faisalalobayian6708",
-   "text": "Kuwait 🇰🇼🇰🇼🇰🇼🇰🇼🇰🇼🇰🇼🇰🇼",
-   "city": "الرياض",
-   "video_id": "SGbl689wejg",
-   "cid": "Ugxb94PlQu11oZHBwxx4AaABAg",
-   "t": "2026-12-18T17:06:08Z",
-   "likes": 0
-  },
-  {
-   "author": "@wrdahalazaz4017",
-   "text": "طوبتت",
-   "city": "مكة المكرمة",
-   "video_id": "Ixwk2FL60kw",
-   "cid": "UgzTNIqFlInWQTwJmOt4AaABAg",
-   "t": "2026-12-18T15:44:20Z",
-   "likes": 0
-  },
-  {
-   "author": "@ناويناوي-خ6خ",
-   "text": "نبي القصيم وبعد جدة",
-   "city": "حائل",
-   "video_id": "VqyP_tjvxF0",
-   "cid": "Ugxa9_2xmDrGJo6W8l54AaABAg",
-   "t": "2026-12-18T15:19:03Z",
-   "likes": 0
-  },
-  {
-   "author": "@ناويناوي-خ6خ",
-   "text": "الطايف",
-   "city": "مكة المكرمة",
-   "video_id": "Ixwk2FL60kw",
-   "cid": "UgxdxOHhbEHP7EG1wCp4AaABAg",
-   "t": "2026-12-18T15:17:02Z",
-   "likes": 0
-  },
-  {
-   "author": "@FAHADAlasmari-p9w",
-   "text": "نبغى زياره لمنطقة عسير ❤️",
-   "city": "حائل",
-   "video_id": "VqyP_tjvxF0",
-   "cid": "UgyPyNARC4vLhEgXPxh4AaABAg",
-   "t": "2026-12-18T14:20:57Z",
-   "likes": 0
-  },
-  {
-   "author": "@شقراءحبيلي",
-   "text": "ما شاء الله عليك مع صقر ما شاء الله ما شاء الله انا محسود صقرك",
-   "city": "مكة المكرمة",
-   "video_id": "Ixwk2FL60kw",
-   "cid": "UgwkpusnJ7bIcByJjgZ4AaABAg",
-   "t": "2026-12-18T11:49:05Z",
-   "likes": 1
-  },
-  {
-   "author": "@MUHANNA169",
-   "text": "حائل",
-   "city": "المدينة المنورة",
-   "video_id": "n92ZyajLqEI",
-   "cid": "Ugxifg5do4SCh4fhE994AaABAg",
-   "t": "2026-12-18T09:48:05Z",
-   "likes": 0
-  },
-  {
-   "author": "@AlhussainKhn",
-   "text": "❤❤❤❤❤❤😂",
-   "city": "الرياض",
-   "video_id": "SGbl689wejg",
-   "cid": "Ugx9A0RuDHKsbeNL8Hp4AaABAg",
-   "t": "2026-12-18T08:43:21Z",
-   "likes": 1
-  },
-  {
-   "author": "@حلوالحارثي-م9ث",
-   "text": "الطايف",
-   "city": "الرياض",
-   "video_id": "SGbl689wejg",
-   "cid": "UgwwzYJ5D-EK5wtKpLF4AaABAg",
-   "t": "2026-12-18T08:35:59Z",
-   "likes": 0
-  },
-  {
-   "author": "@ساراالحربي-س1ش",
-   "text": "نبغى العلااااا ي سعود",
-   "city": "الرياض",
-   "video_id": "SGbl689wejg",
-   "cid": "UgzXU14EgVLFTQv18xp4AaABAg",
-   "t": "2026-12-18T08:32:44Z",
-   "likes": 0
-  }
- ]
+  "flow": {
+    "balance": 9231,
+    "per_episode": 45,
+    "updated_at": "2026-12-23T06:48:30+03:00"
+  },
+  "flow_alert_at": "2026-12-20T18:03:13+03:00",
+  "studio": {
+    "ctr": "7.2%",
+    "avg_view_duration": "0:27",
+    "week": "آخر 28 يوم (حتى 18 ديسمبر)",
+    "by": "فيصل، مراقب القناة",
+    "checked_at": "2026-12-20T01:38:00+03:00",
+    "status": "تم التحديث"
+  },
+  "comments": [
+    {
+      "author": "@YusefIbrahim-f4v",
+      "text": "الرياض و المدينة المنورة",
+      "city": "مكة المكرمة",
+      "video_id": "Ixwk2FL60kw",
+      "cid": "UgxsfmvA0xddxtcnXsB4AaABAg",
+      "t": "2026-12-23T22:12:48Z",
+      "likes": 0
+    },
+    {
+      "author": "@FAHADAlasmari-p9w",
+      "text": "اهه ي الديره 🥲❤️",
+      "city": "محايل عسير",
+      "video_id": "zkckgAmNsU8",
+      "cid": "Ugyo7Lg1eKTQVgNLLHR4AaABAg",
+      "t": "2026-12-23T03:21:06Z",
+      "likes": 0
+    },
+    {
+      "author": "@MUHANNA169",
+      "text": "تكفى مريفق",
+      "city": "الخبر",
+      "video_id": "ATSIikGedCA",
+      "cid": "UgxxlC9cTdKTycz5csN4AaABAg",
+      "t": "2026-12-22T22:18:40Z",
+      "likes": 0
+    },
+    {
+      "author": "@منيرهعلي-ك6ث",
+      "text": "❤❤❤❤❤❤❤😊😊😊😊😊😊",
+      "city": "الطائف",
+      "video_id": "L4RAkPaUS3U",
+      "cid": "UgxUZS_kcQbk10_7Swd4AaABAg",
+      "t": "2026-12-21T11:21:16Z",
+      "likes": 1
+    },
+    {
+      "author": "@MUHANNA169",
+      "text": "حائل تكفة",
+      "city": "الرياض",
+      "video_id": "SGbl689wejg",
+      "cid": "UgyxNGeScXd57wFXGT54AaABAg",
+      "t": "2026-12-20T19:17:23Z",
+      "likes": 0
+    },
+    {
+      "author": "@محمد-ط8ه8س",
+      "text": "واو",
+      "city": "حائل",
+      "video_id": "VqyP_tjvxF0",
+      "cid": "UgzV-xAQZDT7G_9S1KV4AaABAg",
+      "t": "2026-12-20T09:50:48Z",
+      "likes": 0
+    },
+    {
+      "author": "@منيرهعلي-ك6ث",
+      "text": "ما شاء الله تبارك الله",
+      "city": "أبها",
+      "video_id": "hc1BZurOECQ",
+      "cid": "UgwIKSAnzpO1xzzER5B4AaABAg",
+      "t": "2026-12-19T14:23:55Z",
+      "likes": 0
+    },
+    {
+      "author": "@FAHADAlasmari-p9w",
+      "text": "الباحه 🕺",
+      "city": "أبها",
+      "video_id": "hc1BZurOECQ",
+      "cid": "UgwW0BnGG4IC11OIpPh4AaABAg",
+      "t": "2026-12-19T11:27:43Z",
+      "likes": 0
+    },
+    {
+      "author": "@FAHADAlasmari-p9w",
+      "text": "👏👏❤️",
+      "city": "أبها",
+      "video_id": "hc1BZurOECQ",
+      "cid": "UgwhTlmNzgdFAQvjr3t4AaABAg",
+      "t": "2026-12-19T11:27:10Z",
+      "likes": 0
+    },
+    {
+      "author": "@فتحية-ق2ف",
+      "text": "ماشاءالله تبارك الله",
+      "city": "أبها",
+      "video_id": "hc1BZurOECQ",
+      "cid": "UgzdRlefPG9F3vyhWpN4AaABAg",
+      "t": "2026-12-19T09:59:20Z",
+      "likes": 0
+    },
+    {
+      "author": "@yw3y",
+      "text": "❤❤❤❤",
+      "city": "مكة المكرمة",
+      "video_id": "Ixwk2FL60kw",
+      "cid": "Ugy6oe0HmfSC6Vdn8654AaABAg",
+      "t": "2026-12-19T09:53:54Z",
+      "likes": 0
+    },
+    {
+      "author": "@ابومتعب-ك7ر",
+      "text": "ما شاء الله عليك يا سعود",
+      "city": "مكة المكرمة",
+      "video_id": "Ixwk2FL60kw",
+      "cid": "UgxddJ3DjMVSBCI2uKJ4AaABAg",
+      "t": "2026-12-18T19:44:28Z",
+      "likes": 0
+    },
+    {
+      "author": "@JwMa-qu9ry",
+      "text": "🇨🇮🇨🇮",
+      "city": "الرياض",
+      "video_id": "SGbl689wejg",
+      "cid": "Ugx7gXdSeDdN0aS8A6B4AaABAg",
+      "t": "2026-12-18T17:35:13Z",
+      "likes": 0
+    },
+    {
+      "author": "@faisalalobayian6708",
+      "text": "Kuwait 🇰🇼🇰🇼🇰🇼🇰🇼🇰🇼🇰🇼🇰🇼",
+      "city": "الرياض",
+      "video_id": "SGbl689wejg",
+      "cid": "Ugxb94PlQu11oZHBwxx4AaABAg",
+      "t": "2026-12-18T17:06:08Z",
+      "likes": 0
+    },
+    {
+      "author": "@wrdahalazaz4017",
+      "text": "طوبتت",
+      "city": "مكة المكرمة",
+      "video_id": "Ixwk2FL60kw",
+      "cid": "UgzTNIqFlInWQTwJmOt4AaABAg",
+      "t": "2026-12-18T15:44:20Z",
+      "likes": 0
+    },
+    {
+      "author": "@ناويناوي-خ6خ",
+      "text": "نبي القصيم وبعد جدة",
+      "city": "حائل",
+      "video_id": "VqyP_tjvxF0",
+      "cid": "Ugxa9_2xmDrGJo6W8l54AaABAg",
+      "t": "2026-12-18T15:19:03Z",
+      "likes": 0
+    },
+    {
+      "author": "@ناويناوي-خ6خ",
+      "text": "الطايف",
+      "city": "مكة المكرمة",
+      "video_id": "Ixwk2FL60kw",
+      "cid": "UgxdxOHhbEHP7EG1wCp4AaABAg",
+      "t": "2026-12-18T15:17:02Z",
+      "likes": 0
+    },
+    {
+      "author": "@FAHADAlasmari-p9w",
+      "text": "نبغى زياره لمنطقة عسير ❤️",
+      "city": "حائل",
+      "video_id": "VqyP_tjvxF0",
+      "cid": "UgyPyNARC4vLhEgXPxh4AaABAg",
+      "t": "2026-12-18T14:20:57Z",
+      "likes": 0
+    },
+    {
+      "author": "@شقراءحبيلي",
+      "text": "ما شاء الله عليك مع صقر ما شاء الله ما شاء الله انا محسود صقرك",
+      "city": "مكة المكرمة",
+      "video_id": "Ixwk2FL60kw",
+      "cid": "UgwkpusnJ7bIcByJjgZ4AaABAg",
+      "t": "2026-12-18T11:49:05Z",
+      "likes": 1
+    },
+    {
+      "author": "@MUHANNA169",
+      "text": "حائل",
+      "city": "المدينة المنورة",
+      "video_id": "n92ZyajLqEI",
+      "cid": "Ugxifg5do4SCh4fhE994AaABAg",
+      "t": "2026-12-18T09:48:05Z",
+      "likes": 0
+    },
+    {
+      "author": "@AlhussainKhn",
+      "text": "❤❤❤❤❤❤😂",
+      "city": "الرياض",
+      "video_id": "SGbl689wejg",
+      "cid": "Ugx9A0RuDHKsbeNL8Hp4AaABAg",
+      "t": "2026-12-18T08:43:21Z",
+      "likes": 1
+    },
+    {
+      "author": "@حلوالحارثي-م9ث",
+      "text": "الطايف",
+      "city": "الرياض",
+      "video_id": "SGbl689wejg",
+      "cid": "UgwwzYJ5D-EK5wtKpLF4AaABAg",
+      "t": "2026-12-18T08:35:59Z",
+      "likes": 0
+    },
+    {
+      "author": "@ساراالحربي-س1ش",
+      "text": "نبغى العلااااا ي سعود",
+      "city": "الرياض",
+      "video_id": "SGbl689wejg",
+      "cid": "UgzXU14EgVLFTQv18xp4AaABAg",
+      "t": "2026-12-18T08:32:44Z",
+      "likes": 0
+    }
+  ]
 }
