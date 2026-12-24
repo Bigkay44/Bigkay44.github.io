@@ -663,43 +663,43 @@
  ],
  "tiktok": {
   "followers": 5,
-  "total_likes": 5,
+  "total_likes": 8,
   "status": "سليم — لا قيود",
   "videos": [
    {
     "city": "الرياض",
-    "views": 6,
+    "views": 8,
     "shares": 9,
     "likes": 1
    },
    {
     "city": "مكة",
-    "views": 3,
+    "views": 5,
     "shares": 6,
     "likes": 1
    },
    {
     "city": "المدينة",
-    "views": 1,
+    "views": 3,
     "shares": 0,
-    "likes": 0
+    "likes": 1
    },
    {
     "city": "العلا",
-    "views": 3,
+    "views": 5,
     "shares": 0,
-    "likes": 0
+    "likes": 1
    },
    {
     "city": "حائل",
-    "views": 81,
+    "views": 85,
     "shares": 0,
-    "likes": 3
+    "likes": 4
    }
   ],
   "warmup": "جارية — إيقاف نشر مؤقت",
   "test": "بانتظار التحديد",
-  "checked_at": "2026-12-23T21:40:00+03:00",
+  "checked_at": "2026-12-24T09:40:00+03:00",
   "by": "سعود، مسؤول تيك توك"
  },
  "x": {
