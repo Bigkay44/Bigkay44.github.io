@@ -1,13 +1,13 @@
 {
- "updated_at": "2026-12-25T21:05:07+03:00",
+ "updated_at": "2026-12-25T21:27:02+03:00",
  "source": "GitHub Actions — YouTube API",
  "youtube": {
   "subscribers": 127,
   "goal_subscribers": 1000,
-  "total_views": 32340,
+  "total_views": 32298,
   "goal_views": 25000,
-  "total_likes": 760,
-  "total_comments": 51,
+  "total_likes": 759,
+  "total_comments": 50,
   "growth_today": 817,
   "episodes": [
    {
@@ -18,20 +18,20 @@
     "comments": 12,
     "views_mark": 9668,
     "published_at": "2026-12-18T08:42:02Z",
-    "growth_24h": 393,
-    "vph": 54.7,
+    "growth_24h": 377,
+    "vph": 54.5,
     "outlier": 5.7
    },
    {
     "city": "الرياض",
     "id": "SGbl689wejg",
-    "views": 7076,
+    "views": 7078,
     "likes": 115,
     "comments": 11,
     "views_mark": 7001,
     "published_at": "2026-12-18T08:15:25Z",
-    "growth_24h": 39,
-    "vph": 39.8,
+    "growth_24h": 38,
+    "vph": 39.7,
     "outlier": 4.16
    },
    {
@@ -151,32 +151,32 @@
     "views_mark": 1318,
     "published_at": "2026-12-21T09:45:27Z",
     "growth_24h": 6,
-    "vph": 13.3,
+    "vph": 13.2,
     "outlier": 0.81
    },
    {
     "city": "محايل عسير",
     "id": "zkckgAmNsU8",
-    "views": 63,
-    "likes": 7,
+    "views": 65,
+    "likes": 6,
     "comments": 2,
     "views_mark": 9,
     "published_at": "2026-12-21T17:33:58Z",
-    "growth_24h": 5,
+    "growth_24h": 7,
     "vph": 0.7,
     "outlier": 0.04
    },
    {
     "city": "الباحة",
     "id": "U5ihJXYO86g",
-    "views": 1622,
-    "likes": 55,
+    "views": 1629,
+    "likes": 57,
     "comments": 2,
     "views_mark": 1581,
     "published_at": "2026-12-22T09:45:22Z",
-    "growth_24h": 32,
+    "growth_24h": 39,
     "vph": 20.2,
-    "outlier": 0.95
+    "outlier": 0.96
    },
    {
     "city": "الخبر",
@@ -186,7 +186,7 @@
     "comments": 3,
     "views_mark": 99,
     "published_at": "2026-12-22T16:45:10Z",
-    "growth_24h": 2,
+    "growth_24h": 3,
     "vph": 1.6,
     "outlier": 0.07
    },
@@ -205,13 +205,13 @@
    {
     "city": "الدمام",
     "id": "QxqWoMtGEyw",
-    "views": 984,
-    "likes": 21,
+    "views": 981,
+    "likes": 20,
     "comments": 1,
     "views_mark": 985,
     "published_at": "2026-12-23T16:45:19Z",
     "growth_24h": null,
-    "vph": 19.9,
+    "vph": 19.7,
     "outlier": 0.58
    },
    {
@@ -223,20 +223,20 @@
     "views_mark": 161,
     "published_at": "2026-12-24T16:45:07Z",
     "growth_24h": null,
-    "vph": 6.6,
+    "vph": 6.5,
     "outlier": 0.1
    },
    {
     "city": "الأحساء",
     "id": "TSiQ_a0FXVc",
-    "views": 663,
-    "likes": 14,
-    "comments": 2,
+    "views": 615,
+    "likes": 13,
+    "comments": 1,
     "views_mark": 648,
     "published_at": "2026-12-25T10:30:03Z",
     "growth_24h": null,
-    "vph": 87.4,
-    "outlier": 0.39
+    "vph": 77.4,
+    "outlier": 0.36
    }
   ],
   "next": {
@@ -246,6 +246,14 @@
  },
  "events_baseline": true,
  "events": [
+  {
+   "t": "2026-12-25T21:27:02+03:00",
+   "kind": "like",
+   "cat": "win",
+   "text": "❤️ +2 إعجاب جديد على حلقة <b>الباحة</b>.",
+   "video_id": "U5ihJXYO86g",
+   "url": "https://www.youtube.com/watch?v=U5ihJXYO86g"
+  },
   {
    "t": "2026-12-25T20:54:56+03:00",
    "kind": "comment",
@@ -695,14 +703,6 @@
    "text": "📈 حلقة <b>الباحة</b> زادت <b>104 مشاهدة</b> — وصلت 1581.",
    "video_id": "U5ihJXYO86g",
    "url": "https://www.youtube.com/watch?v=U5ihJXYO86g"
-  },
-  {
-   "t": "2026-12-24T14:09:38+03:00",
-   "kind": "like",
-   "cat": "win",
-   "text": "❤️ إعجاب جديد على حلقة <b>مكة المكرمة</b>.",
-   "video_id": "Ixwk2FL60kw",
-   "url": "https://www.youtube.com/watch?v=Ixwk2FL60kw"
   }
  ],
  "tiktok": {
@@ -4241,6 +4241,32 @@
     "QxqWoMtGEyw": 984,
     "kgVMmivfTXg": 166,
     "TSiQ_a0FXVc": 663
+   }
+  },
+  {
+   "t": "2026-12-25T21:27:02+03:00",
+   "subs": 127,
+   "views": 32298,
+   "eps": {
+    "Ixwk2FL60kw": 9695,
+    "SGbl689wejg": 7078,
+    "n92ZyajLqEI": 3827,
+    "hc1BZurOECQ": 1266,
+    "cO6x-VGAn9Q": 747,
+    "VqyP_tjvxF0": 1259,
+    "Xv6UJe9nz4I": 134,
+    "L4RAkPaUS3U": 416,
+    "yD0O3DseEns": 1424,
+    "By5CDHDFRE4": 1346,
+    "6ZE4VpM1goE": 64,
+    "y9tCiRjAZvc": 1385,
+    "zkckgAmNsU8": 65,
+    "U5ihJXYO86g": 1629,
+    "ATSIikGedCA": 115,
+    "_oqrBF8wJXY": 85,
+    "QxqWoMtGEyw": 981,
+    "kgVMmivfTXg": 166,
+    "TSiQ_a0FXVc": 615
    }
   }
  ],
