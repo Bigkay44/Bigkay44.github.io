@@ -1,26 +1,26 @@
 {
- "updated_at": "2026-12-25T22:13:09+03:00",
+ "updated_at": "2026-12-25T22:31:19+03:00",
  "source": "GitHub Actions — YouTube API",
  "youtube": {
   "subscribers": 127,
   "goal_subscribers": 1000,
   "total_views": 32363,
   "goal_views": 25000,
-  "total_likes": 761,
-  "total_comments": 50,
+  "total_likes": 762,
+  "total_comments": 51,
   "growth_today": 817,
   "episodes": [
    {
     "city": "مكة المكرمة",
     "id": "Ixwk2FL60kw",
-    "views": 9753,
+    "views": 9758,
     "likes": 185,
     "comments": 12,
     "views_mark": 9668,
     "published_at": "2026-12-18T08:42:02Z",
-    "growth_24h": 435,
+    "growth_24h": 440,
     "vph": 54.6,
-    "outlier": 5.73
+    "outlier": 5.72
    },
    {
     "city": "الرياض",
@@ -31,8 +31,8 @@
     "views_mark": 7001,
     "published_at": "2026-12-18T08:15:25Z",
     "growth_24h": 40,
-    "vph": 39.6,
-    "outlier": 4.16
+    "vph": 39.5,
+    "outlier": 4.15
    },
    {
     "city": "المدينة المنورة",
@@ -43,8 +43,8 @@
     "views_mark": 3819,
     "published_at": "2026-12-18T08:56:49Z",
     "growth_24h": 3,
-    "vph": 21.5,
-    "outlier": 2.25
+    "vph": 21.4,
+    "outlier": 2.24
    },
    {
     "city": "أبها",
@@ -115,18 +115,18 @@
     "views_mark": 1368,
     "published_at": "2026-12-18T16:45:11Z",
     "growth_24h": 5,
-    "vph": 8.4,
-    "outlier": 0.84
+    "vph": 8.3,
+    "outlier": 0.83
    },
    {
     "city": "رجال ألمع",
     "id": "By5CDHDFRE4",
-    "views": 1347,
+    "views": 1346,
     "likes": 20,
     "comments": 0,
     "views_mark": 1268,
     "published_at": "2026-12-20T09:45:34Z",
-    "growth_24h": 4,
+    "growth_24h": 3,
     "vph": 10.4,
     "outlier": 0.79
    },
@@ -157,24 +157,24 @@
    {
     "city": "محايل عسير",
     "id": "zkckgAmNsU8",
-    "views": 64,
+    "views": 63,
     "likes": 7,
     "comments": 2,
     "views_mark": 9,
     "published_at": "2026-12-21T17:33:58Z",
-    "growth_24h": 6,
-    "vph": 0.7,
+    "growth_24h": 5,
+    "vph": 0.6,
     "outlier": 0.04
    },
    {
     "city": "الباحة",
     "id": "U5ihJXYO86g",
-    "views": 1629,
+    "views": 1632,
     "likes": 57,
     "comments": 2,
     "views_mark": 1581,
     "published_at": "2026-12-22T09:45:22Z",
-    "growth_24h": 39,
+    "growth_24h": 42,
     "vph": 20.0,
     "outlier": 0.96
    },
@@ -205,13 +205,13 @@
    {
     "city": "الدمام",
     "id": "QxqWoMtGEyw",
-    "views": 985,
+    "views": 984,
     "likes": 21,
     "comments": 1,
     "views_mark": 985,
     "published_at": "2026-12-23T16:45:19Z",
     "growth_24h": null,
-    "vph": 19.5,
+    "vph": 19.4,
     "outlier": 0.58
    },
    {
@@ -223,20 +223,20 @@
     "views_mark": 161,
     "published_at": "2026-12-24T16:45:07Z",
     "growth_24h": null,
-    "vph": 6.3,
+    "vph": 6.2,
     "outlier": 0.1
    },
    {
     "city": "الأحساء",
     "id": "TSiQ_a0FXVc",
-    "views": 615,
-    "likes": 13,
-    "comments": 1,
+    "views": 663,
+    "likes": 14,
+    "comments": 2,
     "views_mark": 648,
     "published_at": "2026-12-25T10:30:03Z",
     "growth_24h": null,
-    "vph": 70.5,
-    "outlier": 0.36
+    "vph": 73.5,
+    "outlier": 0.39
    }
   ],
   "next": {
@@ -246,6 +246,22 @@
  },
  "events_baseline": true,
  "events": [
+  {
+   "t": "2026-12-25T22:31:19+03:00",
+   "kind": "like",
+   "cat": "win",
+   "text": "❤️ إعجاب جديد على حلقة <b>الأحساء</b>.",
+   "video_id": "TSiQ_a0FXVc",
+   "url": "https://www.youtube.com/watch?v=TSiQ_a0FXVc"
+  },
+  {
+   "t": "2026-12-25T22:31:19+03:00",
+   "kind": "comment",
+   "cat": "action",
+   "text": "💬 تعليق جديد من <b>@كيان-ظ3ظ1د</b> على حلقة <b>الأحساء</b>: «واو❤❤❤❤❤»",
+   "video_id": "TSiQ_a0FXVc",
+   "url": "https://www.youtube.com/watch?v=TSiQ_a0FXVc"
+  },
   {
    "t": "2026-12-25T21:50:27+03:00",
    "kind": "like",
@@ -684,22 +700,6 @@
   },
   {
    "t": "2026-12-24T21:22:18+03:00",
-   "kind": "like",
-   "cat": "win",
-   "text": "❤️ إعجاب جديد على حلقة <b>مكة المكرمة</b>.",
-   "video_id": "Ixwk2FL60kw",
-   "url": "https://www.youtube.com/watch?v=Ixwk2FL60kw"
-  },
-  {
-   "t": "2026-12-24T20:59:18+03:00",
-   "kind": "like",
-   "cat": "win",
-   "text": "❤️ إعجاب جديد على حلقة <b>الباحة</b>.",
-   "video_id": "U5ihJXYO86g",
-   "url": "https://www.youtube.com/watch?v=U5ihJXYO86g"
-  },
-  {
-   "t": "2026-12-24T20:51:26+03:00",
    "kind": "like",
    "cat": "win",
    "text": "❤️ إعجاب جديد على حلقة <b>مكة المكرمة</b>.",
@@ -4303,6 +4303,32 @@
     "QxqWoMtGEyw": 985,
     "kgVMmivfTXg": 167,
     "TSiQ_a0FXVc": 615
+   }
+  },
+  {
+   "t": "2026-12-25T22:31:19+03:00",
+   "subs": 127,
+   "views": 32363,
+   "eps": {
+    "Ixwk2FL60kw": 9758,
+    "SGbl689wejg": 7080,
+    "n92ZyajLqEI": 3827,
+    "hc1BZurOECQ": 1266,
+    "cO6x-VGAn9Q": 747,
+    "VqyP_tjvxF0": 1259,
+    "Xv6UJe9nz4I": 134,
+    "L4RAkPaUS3U": 416,
+    "yD0O3DseEns": 1424,
+    "By5CDHDFRE4": 1346,
+    "6ZE4VpM1goE": 64,
+    "y9tCiRjAZvc": 1385,
+    "zkckgAmNsU8": 63,
+    "U5ihJXYO86g": 1632,
+    "ATSIikGedCA": 115,
+    "_oqrBF8wJXY": 85,
+    "QxqWoMtGEyw": 984,
+    "kgVMmivfTXg": 167,
+    "TSiQ_a0FXVc": 663
    }
   }
  ],
