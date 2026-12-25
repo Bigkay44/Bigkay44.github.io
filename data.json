@@ -6,8 +6,8 @@
   "goal_subscribers": 1000,
   "total_views": 31979,
   "goal_views": 25000,
-  "total_likes": 706,
-  "total_comments": 43,
+  "total_likes": 737,
+  "total_comments": 47,
   "growth_today": 817,
   "episodes": [
    {
@@ -189,6 +189,54 @@
     "growth_24h": 8,
     "vph": 1.7,
     "outlier": 0.06
+   },
+   {
+    "city": "الظهران",
+    "id": "_oqrBF8wJXY",
+    "views": 86,
+    "likes": 1,
+    "comments": 1,
+    "views_mark": 86,
+    "published_at": "2026-12-23T09:45:00Z",
+    "growth_24h": 0,
+    "vph": 0,
+    "outlier": 0
+   },
+   {
+    "city": "الدمام",
+    "id": "QxqWoMtGEyw",
+    "views": 985,
+    "likes": 20,
+    "comments": 1,
+    "views_mark": 985,
+    "published_at": "2026-12-23T16:45:00Z",
+    "growth_24h": 0,
+    "vph": 0,
+    "outlier": 0
+   },
+   {
+    "city": "الجبيل",
+    "id": "kgVMmivfTXg",
+    "views": 161,
+    "likes": 2,
+    "comments": 1,
+    "views_mark": 161,
+    "published_at": "2026-12-24T16:45:00Z",
+    "growth_24h": 0,
+    "vph": 0,
+    "outlier": 0
+   },
+   {
+    "city": "الأحساء",
+    "id": "TSiQ_a0FXVc",
+    "views": 314,
+    "likes": 8,
+    "comments": 1,
+    "views_mark": 314,
+    "published_at": "2026-12-25T10:30:00Z",
+    "growth_24h": 0,
+    "vph": 0,
+    "outlier": 0
    }
   ],
   "next": {
