@@ -1,10 +1,10 @@
 {
- "updated_at": "2026-12-25T19:20:14+03:00",
+ "updated_at": "2026-12-25T19:44:01+03:00",
  "source": "GitHub Actions — YouTube API",
  "youtube": {
   "subscribers": 127,
   "goal_subscribers": 1000,
-  "total_views": 32168,
+  "total_views": 32213,
   "goal_views": 25000,
   "total_likes": 744,
   "total_comments": 49,
@@ -19,8 +19,8 @@
     "views_mark": 9668,
     "published_at": "2026-12-18T08:42:02Z",
     "growth_24h": 393,
-    "vph": 55.2,
-    "outlier": 5.73
+    "vph": 55.1,
+    "outlier": 5.72
    },
    {
     "city": "الرياض",
@@ -30,9 +30,9 @@
     "comments": 11,
     "views_mark": 7001,
     "published_at": "2026-12-18T08:15:25Z",
-    "growth_24h": 44,
-    "vph": 40.2,
-    "outlier": 4.18
+    "growth_24h": 47,
+    "vph": 40.1,
+    "outlier": 4.17
    },
    {
     "city": "المدينة المنورة",
@@ -90,7 +90,7 @@
     "comments": 0,
     "views_mark": 79,
     "published_at": "2026-12-18T09:12:27Z",
-    "growth_24h": 2,
+    "growth_24h": 4,
     "vph": 0.8,
     "outlier": 0.08
    },
@@ -109,7 +109,7 @@
    {
     "city": "جدة",
     "id": "yD0O3DseEns",
-    "views": 1422,
+    "views": 1423,
     "likes": 41,
     "comments": 1,
     "views_mark": 1368,
@@ -121,14 +121,14 @@
    {
     "city": "رجال ألمع",
     "id": "By5CDHDFRE4",
-    "views": 1346,
+    "views": 1345,
     "likes": 19,
     "comments": 0,
     "views_mark": 1268,
     "published_at": "2026-12-20T09:45:34Z",
-    "growth_24h": 3,
+    "growth_24h": 2,
     "vph": 10.6,
-    "outlier": 0.8
+    "outlier": 0.79
    },
    {
     "city": "النماص",
@@ -138,7 +138,7 @@
     "comments": 1,
     "views_mark": 1,
     "published_at": "2026-12-20T16:45:07Z",
-    "growth_24h": 2,
+    "growth_24h": 3,
     "vph": 0.5,
     "outlier": 0.04
    },
@@ -151,7 +151,7 @@
     "views_mark": 1318,
     "published_at": "2026-12-21T09:45:27Z",
     "growth_24h": 5,
-    "vph": 13.5,
+    "vph": 13.4,
     "outlier": 0.82
    },
    {
@@ -162,7 +162,7 @@
     "comments": 2,
     "views_mark": 9,
     "published_at": "2026-12-21T17:33:58Z",
-    "growth_24h": 7,
+    "growth_24h": 8,
     "vph": 0.7,
     "outlier": 0.04
    },
@@ -174,8 +174,8 @@
     "comments": 2,
     "views_mark": 1581,
     "published_at": "2026-12-22T09:45:22Z",
-    "growth_24h": 34,
-    "vph": 20.6,
+    "growth_24h": 33,
+    "vph": 20.5,
     "outlier": 0.96
    },
    {
@@ -186,7 +186,7 @@
     "comments": 3,
     "views_mark": 99,
     "published_at": "2026-12-22T16:45:10Z",
-    "growth_24h": 3,
+    "growth_24h": 4,
     "vph": 1.6,
     "outlier": 0.07
    },
@@ -205,13 +205,13 @@
    {
     "city": "الدمام",
     "id": "QxqWoMtGEyw",
-    "views": 985,
+    "views": 982,
     "likes": 20,
     "comments": 1,
     "views_mark": 985,
     "published_at": "2026-12-23T16:45:19Z",
     "growth_24h": null,
-    "vph": 20.7,
+    "vph": 20.5,
     "outlier": 0.58
    },
    {
@@ -223,20 +223,20 @@
     "views_mark": 161,
     "published_at": "2026-12-24T16:45:07Z",
     "growth_24h": null,
-    "vph": 6.8,
+    "vph": 6.7,
     "outlier": 0.09
    },
    {
     "city": "الأحساء",
     "id": "TSiQ_a0FXVc",
-    "views": 501,
+    "views": 546,
     "likes": 13,
     "comments": 1,
-    "views_mark": 422,
+    "views_mark": 546,
     "published_at": "2026-12-25T10:30:03Z",
     "growth_24h": null,
-    "vph": 85.8,
-    "outlier": 0.3
+    "vph": 87.6,
+    "outlier": 0.32
    }
   ],
   "next": {
@@ -246,6 +246,14 @@
  },
  "events_baseline": true,
  "events": [
+  {
+   "t": "2026-12-25T19:44:01+03:00",
+   "kind": "views",
+   "cat": "win",
+   "text": "📈 حلقة <b>الأحساء</b> زادت <b>124 مشاهدة</b> — وصلت 546.",
+   "video_id": "TSiQ_a0FXVc",
+   "url": "https://www.youtube.com/watch?v=TSiQ_a0FXVc"
+  },
   {
    "t": "2026-12-25T19:20:14+03:00",
    "kind": "subs",
@@ -691,14 +699,6 @@
    "text": "❤️ إعجاب جديد على حلقة <b>رجال ألمع</b>.",
    "video_id": "By5CDHDFRE4",
    "url": "https://www.youtube.com/watch?v=By5CDHDFRE4"
-  },
-  {
-   "t": "2026-12-23T07:36:22+03:00",
-   "kind": "like",
-   "cat": "win",
-   "text": "❤️ إعجاب جديد على حلقة <b>مكة المكرمة</b>.",
-   "video_id": "Ixwk2FL60kw",
-   "url": "https://www.youtube.com/watch?v=Ixwk2FL60kw"
   }
  ],
  "tiktok": {
@@ -2828,28 +2828,6 @@
    }
   },
   {
-   "t": "2026-12-24T19:30:29+03:00",
-   "subs": 118,
-   "views": 30963,
-   "eps": {
-    "Ixwk2FL60kw": 9302,
-    "SGbl689wejg": 7029,
-    "n92ZyajLqEI": 3822,
-    "hc1BZurOECQ": 1264,
-    "cO6x-VGAn9Q": 742,
-    "VqyP_tjvxF0": 1257,
-    "Xv6UJe9nz4I": 131,
-    "L4RAkPaUS3U": 413,
-    "yD0O3DseEns": 1417,
-    "By5CDHDFRE4": 1343,
-    "6ZE4VpM1goE": 62,
-    "y9tCiRjAZvc": 1378,
-    "zkckgAmNsU8": 57,
-    "U5ihJXYO86g": 1589,
-    "ATSIikGedCA": 111
-   }
-  },
-  {
    "t": "2026-12-24T19:39:05+03:00",
    "subs": 118,
    "views": 30939,
@@ -4169,6 +4147,32 @@
     "QxqWoMtGEyw": 985,
     "kgVMmivfTXg": 160,
     "TSiQ_a0FXVc": 501
+   }
+  },
+  {
+   "t": "2026-12-25T19:44:01+03:00",
+   "subs": 127,
+   "views": 32213,
+   "eps": {
+    "Ixwk2FL60kw": 9695,
+    "SGbl689wejg": 7076,
+    "n92ZyajLqEI": 3826,
+    "hc1BZurOECQ": 1265,
+    "cO6x-VGAn9Q": 747,
+    "VqyP_tjvxF0": 1260,
+    "Xv6UJe9nz4I": 135,
+    "L4RAkPaUS3U": 417,
+    "yD0O3DseEns": 1423,
+    "By5CDHDFRE4": 1345,
+    "6ZE4VpM1goE": 64,
+    "y9tCiRjAZvc": 1384,
+    "zkckgAmNsU8": 65,
+    "U5ihJXYO86g": 1622,
+    "ATSIikGedCA": 115,
+    "_oqrBF8wJXY": 83,
+    "QxqWoMtGEyw": 982,
+    "kgVMmivfTXg": 160,
+    "TSiQ_a0FXVc": 546
    }
   }
  ],
