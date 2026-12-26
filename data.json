@@ -1,10 +1,10 @@
 {
- "updated_at": "2026-12-26T05:20:30+03:00",
+ "updated_at": "2026-12-26T05:29:23+03:00",
  "source": "GitHub Actions — YouTube API",
  "youtube": {
   "subscribers": 127,
   "goal_subscribers": 1000,
-  "total_views": 32531,
+  "total_views": 32537,
   "goal_views": 25000,
   "total_likes": 764,
   "total_comments": 51,
@@ -13,14 +13,14 @@
    {
     "city": "مكة المكرمة",
     "id": "Ixwk2FL60kw",
-    "views": 9781,
+    "views": 9793,
     "likes": 185,
     "comments": 12,
     "views_mark": 9781,
     "published_at": "2026-12-18T08:42:02Z",
-    "growth_24h": 290,
+    "growth_24h": 330,
     "vph": 52.7,
-    "outlier": 5.71
+    "outlier": 5.72
    },
    {
     "city": "الرياض",
@@ -30,8 +30,8 @@
     "comments": 11,
     "views_mark": 7001,
     "published_at": "2026-12-18T08:15:25Z",
-    "growth_24h": 21,
-    "vph": 38.1,
+    "growth_24h": 16,
+    "vph": 38.0,
     "outlier": 4.14
    },
    {
@@ -42,7 +42,7 @@
     "comments": 2,
     "views_mark": 3819,
     "published_at": "2026-12-18T08:56:49Z",
-    "growth_24h": -8,
+    "growth_24h": -7,
     "vph": 20.6,
     "outlier": 2.23
    },
@@ -78,7 +78,7 @@
     "comments": 4,
     "views_mark": 1202,
     "published_at": "2026-12-18T11:04:51Z",
-    "growth_24h": -3,
+    "growth_24h": -1,
     "vph": 6.9,
     "outlier": 0.73
    },
@@ -90,7 +90,7 @@
     "comments": 0,
     "views_mark": 79,
     "published_at": "2026-12-18T09:12:27Z",
-    "growth_24h": -1,
+    "growth_24h": -3,
     "vph": 0.7,
     "outlier": 0.08
    },
@@ -114,7 +114,7 @@
     "comments": 1,
     "views_mark": 1368,
     "published_at": "2026-12-18T16:45:11Z",
-    "growth_24h": 2,
+    "growth_24h": 1,
     "vph": 8.0,
     "outlier": 0.83
    },
@@ -150,7 +150,7 @@
     "comments": 1,
     "views_mark": 1318,
     "published_at": "2026-12-21T09:45:27Z",
-    "growth_24h": 2,
+    "growth_24h": 1,
     "vph": 12.3,
     "outlier": 0.81
    },
@@ -169,12 +169,12 @@
    {
     "city": "الباحة",
     "id": "U5ihJXYO86g",
-    "views": 1640,
+    "views": 1643,
     "likes": 57,
     "comments": 2,
     "views_mark": 1581,
     "published_at": "2026-12-22T09:45:22Z",
-    "growth_24h": 32,
+    "growth_24h": 35,
     "vph": 18.5,
     "outlier": 0.96
    },
@@ -211,7 +211,7 @@
     "views_mark": 985,
     "published_at": "2026-12-23T16:45:19Z",
     "growth_24h": null,
-    "vph": 17.3,
+    "vph": 17.2,
     "outlier": 0.58
    },
    {
@@ -223,7 +223,7 @@
     "views_mark": 161,
     "published_at": "2026-12-24T16:45:07Z",
     "growth_24h": null,
-    "vph": 5.3,
+    "vph": 5.2,
     "outlier": 0.1
    },
    {
@@ -235,7 +235,7 @@
     "views_mark": 648,
     "published_at": "2026-12-25T10:30:03Z",
     "growth_24h": null,
-    "vph": 45.6,
+    "vph": 45.2,
     "outlier": 0.42
    }
   ],
@@ -3038,28 +3038,6 @@
    }
   },
   {
-   "t": "2026-12-25T05:26:31+03:00",
-   "subs": 120,
-   "views": 31380,
-   "eps": {
-    "Ixwk2FL60kw": 9463,
-    "SGbl689wejg": 7069,
-    "n92ZyajLqEI": 3826,
-    "hc1BZurOECQ": 1265,
-    "cO6x-VGAn9Q": 747,
-    "VqyP_tjvxF0": 1258,
-    "Xv6UJe9nz4I": 135,
-    "L4RAkPaUS3U": 417,
-    "yD0O3DseEns": 1421,
-    "By5CDHDFRE4": 1346,
-    "6ZE4VpM1goE": 64,
-    "y9tCiRjAZvc": 1383,
-    "zkckgAmNsU8": 63,
-    "U5ihJXYO86g": 1608,
-    "ATSIikGedCA": 116
-   }
-  },
-  {
    "t": "2026-12-25T05:27:49+03:00",
    "subs": 120,
    "views": 31401,
@@ -4626,6 +4604,32 @@
     "y9tCiRjAZvc": 1384,
     "zkckgAmNsU8": 68,
     "U5ihJXYO86g": 1640,
+    "ATSIikGedCA": 117,
+    "_oqrBF8wJXY": 87,
+    "QxqWoMtGEyw": 994,
+    "kgVMmivfTXg": 177,
+    "TSiQ_a0FXVc": 723
+   }
+  },
+  {
+   "t": "2026-12-26T05:29:23+03:00",
+   "subs": 127,
+   "views": 32537,
+   "eps": {
+    "Ixwk2FL60kw": 9793,
+    "SGbl689wejg": 7085,
+    "n92ZyajLqEI": 3819,
+    "hc1BZurOECQ": 1263,
+    "cO6x-VGAn9Q": 744,
+    "VqyP_tjvxF0": 1258,
+    "Xv6UJe9nz4I": 132,
+    "L4RAkPaUS3U": 414,
+    "yD0O3DseEns": 1422,
+    "By5CDHDFRE4": 1350,
+    "6ZE4VpM1goE": 62,
+    "y9tCiRjAZvc": 1384,
+    "zkckgAmNsU8": 68,
+    "U5ihJXYO86g": 1643,
     "ATSIikGedCA": 117,
     "_oqrBF8wJXY": 87,
     "QxqWoMtGEyw": 994,
