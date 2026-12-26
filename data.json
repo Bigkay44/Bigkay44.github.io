@@ -1,10 +1,10 @@
 {
- "updated_at": "2026-12-27T01:43:52+03:00",
+ "updated_at": "2026-12-27T01:50:43+03:00",
  "source": "GitHub Actions — YouTube API",
  "youtube": {
   "subscribers": 128,
   "goal_subscribers": 1000,
-  "total_views": 33111,
+  "total_views": 33181,
   "goal_views": 25000,
   "total_likes": 793,
   "total_comments": 52,
@@ -13,14 +13,14 @@
    {
     "city": "مكة المكرمة",
     "id": "Ixwk2FL60kw",
-    "views": 9940,
+    "views": 9915,
     "likes": 186,
     "comments": 12,
     "views_mark": 9881,
     "published_at": "2026-12-18T08:42:02Z",
-    "growth_24h": 159,
-    "vph": 48.2,
-    "outlier": 6.0
+    "growth_24h": 134,
+    "vph": 48.1,
+    "outlier": 5.98
    },
    {
     "city": "الرياض",
@@ -121,13 +121,13 @@
    {
     "city": "رجال ألمع",
     "id": "By5CDHDFRE4",
-    "views": 1359,
+    "views": 1355,
     "likes": 21,
     "comments": 0,
     "views_mark": 1268,
     "published_at": "2026-12-20T09:45:34Z",
-    "growth_24h": 9,
-    "vph": 8.7,
+    "growth_24h": 5,
+    "vph": 8.6,
     "outlier": 0.82
    },
    {
@@ -157,14 +157,14 @@
    {
     "city": "محايل عسير",
     "id": "zkckgAmNsU8",
-    "views": 74,
+    "views": 76,
     "likes": 8,
     "comments": 2,
     "views_mark": 9,
     "published_at": "2026-12-21T17:33:58Z",
-    "growth_24h": 6,
+    "growth_24h": 8,
     "vph": 0.6,
-    "outlier": 0.04
+    "outlier": 0.05
    },
    {
     "city": "الباحة",
@@ -205,12 +205,12 @@
    {
     "city": "الدمام",
     "id": "QxqWoMtGEyw",
-    "views": 1017,
+    "views": 1018,
     "likes": 22,
     "comments": 1,
     "views_mark": 985,
     "published_at": "2026-12-23T16:45:19Z",
-    "growth_24h": 25,
+    "growth_24h": 26,
     "vph": 13.0,
     "outlier": 0.61
    },
@@ -242,14 +242,14 @@
     "city": "القطيف",
     "id": "SNwQkP-OJf0",
     "title": "القطيف | قرقور يصيد السمك لحاله؟ 🐟",
-    "views": 105,
+    "views": 132,
     "likes": 4,
     "comments": 1,
-    "views_mark": 10,
+    "views_mark": 132,
     "published_at": "2026-12-26T16:45:27Z",
     "growth_24h": null,
-    "vph": 17.6,
-    "outlier": 0.06
+    "vph": 21.7,
+    "outlier": 0.08
    }
   ],
   "next": {
@@ -259,6 +259,14 @@
  },
  "events_baseline": true,
  "events": [
+  {
+   "t": "2026-12-27T01:50:43+03:00",
+   "kind": "views",
+   "cat": "win",
+   "text": "📈 حلقة <b>القطيف</b> زادت <b>122 مشاهدة</b> — وصلت 132.",
+   "video_id": "SNwQkP-OJf0",
+   "url": "https://www.youtube.com/watch?v=SNwQkP-OJf0"
+  },
   {
    "t": "2026-12-27T00:44:43+03:00",
    "kind": "like",
@@ -728,14 +736,6 @@
    "text": "❤️ إعجاب جديد على حلقة <b>تنومة</b>.",
    "video_id": "y9tCiRjAZvc",
    "url": "https://www.youtube.com/watch?v=y9tCiRjAZvc"
-  },
-  {
-   "t": "2026-12-25T20:54:56+03:00",
-   "kind": "like",
-   "cat": "win",
-   "text": "❤️ إعجاب جديد على حلقة <b>محايل عسير</b>.",
-   "video_id": "zkckgAmNsU8",
-   "url": "https://www.youtube.com/watch?v=zkckgAmNsU8"
   }
  ],
  "tiktok": {
@@ -5549,6 +5549,33 @@
     "kgVMmivfTXg": 212,
     "TSiQ_a0FXVc": 889,
     "SNwQkP-OJf0": 105
+   }
+  },
+  {
+   "t": "2026-12-27T01:50:43+03:00",
+   "subs": 128,
+   "views": 33181,
+   "eps": {
+    "Ixwk2FL60kw": 9915,
+    "SGbl689wejg": 7101,
+    "n92ZyajLqEI": 3827,
+    "hc1BZurOECQ": 1267,
+    "cO6x-VGAn9Q": 748,
+    "VqyP_tjvxF0": 1265,
+    "Xv6UJe9nz4I": 142,
+    "L4RAkPaUS3U": 419,
+    "yD0O3DseEns": 1429,
+    "By5CDHDFRE4": 1355,
+    "6ZE4VpM1goE": 69,
+    "y9tCiRjAZvc": 1389,
+    "zkckgAmNsU8": 76,
+    "U5ihJXYO86g": 1655,
+    "ATSIikGedCA": 132,
+    "_oqrBF8wJXY": 95,
+    "QxqWoMtGEyw": 1018,
+    "kgVMmivfTXg": 212,
+    "TSiQ_a0FXVc": 889,
+    "SNwQkP-OJf0": 132
    }
   }
  ],
