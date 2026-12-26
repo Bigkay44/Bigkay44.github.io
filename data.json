@@ -1,10 +1,10 @@
 {
- "updated_at": "2026-12-26T13:53:19+03:00",
+ "updated_at": "2026-12-26T14:15:37+03:00",
  "source": "GitHub Actions — YouTube API",
  "youtube": {
   "subscribers": 128,
   "goal_subscribers": 1000,
-  "total_views": 32621,
+  "total_views": 32628,
   "goal_views": 25000,
   "total_likes": 770,
   "total_comments": 51,
@@ -19,8 +19,8 @@
     "views_mark": 9781,
     "published_at": "2026-12-18T08:42:02Z",
     "growth_24h": 243,
-    "vph": 50.5,
-    "outlier": 5.72
+    "vph": 50.4,
+    "outlier": 5.71
    },
    {
     "city": "الرياض",
@@ -31,7 +31,7 @@
     "views_mark": 7001,
     "published_at": "2026-12-18T08:15:25Z",
     "growth_24h": 17,
-    "vph": 36.4,
+    "vph": 36.3,
     "outlier": 4.13
    },
    {
@@ -44,7 +44,7 @@
     "published_at": "2026-12-18T08:56:49Z",
     "growth_24h": -6,
     "vph": 19.7,
-    "outlier": 2.23
+    "outlier": 2.22
    },
    {
     "city": "أبها",
@@ -103,7 +103,7 @@
     "views_mark": 367,
     "published_at": "2026-12-18T09:56:07Z",
     "growth_24h": -2,
-    "vph": 2.2,
+    "vph": 2.1,
     "outlier": 0.24
    },
    {
@@ -187,7 +187,7 @@
     "views_mark": 99,
     "published_at": "2026-12-22T16:45:10Z",
     "growth_24h": 3,
-    "vph": 1.4,
+    "vph": 1.3,
     "outlier": 0.07
    },
    {
@@ -229,14 +229,14 @@
    {
     "city": "الأحساء",
     "id": "TSiQ_a0FXVc",
-    "views": 759,
+    "views": 766,
     "likes": 19,
     "comments": 2,
     "views_mark": 753,
     "published_at": "2026-12-25T10:30:03Z",
     "growth_24h": null,
-    "vph": 31.1,
-    "outlier": 0.44
+    "vph": 30.9,
+    "outlier": 0.45
    }
   ],
   "next": {
@@ -5045,6 +5045,32 @@
     "QxqWoMtGEyw": 995,
     "kgVMmivfTXg": 186,
     "TSiQ_a0FXVc": 759
+   }
+  },
+  {
+   "t": "2026-12-26T14:15:37+03:00",
+   "subs": 128,
+   "views": 32628,
+   "eps": {
+    "Ixwk2FL60kw": 9812,
+    "SGbl689wejg": 7087,
+    "n92ZyajLqEI": 3820,
+    "hc1BZurOECQ": 1264,
+    "cO6x-VGAn9Q": 745,
+    "VqyP_tjvxF0": 1259,
+    "Xv6UJe9nz4I": 133,
+    "L4RAkPaUS3U": 415,
+    "yD0O3DseEns": 1423,
+    "By5CDHDFRE4": 1351,
+    "6ZE4VpM1goE": 63,
+    "y9tCiRjAZvc": 1385,
+    "zkckgAmNsU8": 69,
+    "U5ihJXYO86g": 1643,
+    "ATSIikGedCA": 122,
+    "_oqrBF8wJXY": 88,
+    "QxqWoMtGEyw": 995,
+    "kgVMmivfTXg": 186,
+    "TSiQ_a0FXVc": 766
    }
   }
  ],
