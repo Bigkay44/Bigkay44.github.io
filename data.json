@@ -1,10 +1,10 @@
 {
- "updated_at": "2026-12-27T04:45:22+03:00",
+ "updated_at": "2026-12-27T05:15:09+03:00",
  "source": "GitHub Actions — YouTube API",
  "youtube": {
   "subscribers": 128,
   "goal_subscribers": 1000,
-  "total_views": 33288,
+  "total_views": 33290,
   "goal_views": 25000,
   "total_likes": 793,
   "total_comments": 52,
@@ -19,18 +19,18 @@
     "views_mark": 9996,
     "published_at": "2026-12-18T08:42:02Z",
     "growth_24h": 215,
-    "vph": 47.9,
+    "vph": 47.8,
     "outlier": 6.01
    },
    {
     "city": "الرياض",
     "id": "SGbl689wejg",
-    "views": 7104,
+    "views": 7113,
     "likes": 116,
     "comments": 11,
     "views_mark": 7101,
     "published_at": "2026-12-18T08:15:25Z",
-    "growth_24h": 17,
+    "growth_24h": 26,
     "vph": 33.9,
     "outlier": 4.27
    },
@@ -121,12 +121,12 @@
    {
     "city": "رجال ألمع",
     "id": "By5CDHDFRE4",
-    "views": 1359,
+    "views": 1361,
     "likes": 21,
     "comments": 0,
     "views_mark": 1268,
     "published_at": "2026-12-20T09:45:34Z",
-    "growth_24h": 8,
+    "growth_24h": 10,
     "vph": 8.5,
     "outlier": 0.82
    },
@@ -152,7 +152,7 @@
     "published_at": "2026-12-21T09:45:27Z",
     "growth_24h": 7,
     "vph": 10.2,
-    "outlier": 0.84
+    "outlier": 0.83
    },
    {
     "city": "محايل عسير",
@@ -175,8 +175,8 @@
     "views_mark": 1581,
     "published_at": "2026-12-22T09:45:22Z",
     "growth_24h": 14,
-    "vph": 14.8,
-    "outlier": 1.0
+    "vph": 14.7,
+    "outlier": 0.99
    },
    {
     "city": "الخبر",
@@ -211,7 +211,7 @@
     "views_mark": 985,
     "published_at": "2026-12-23T16:45:19Z",
     "growth_24h": 28,
-    "vph": 12.6,
+    "vph": 12.5,
     "outlier": 0.61
    },
    {
@@ -223,7 +223,7 @@
     "views_mark": 161,
     "published_at": "2026-12-24T16:45:07Z",
     "growth_24h": 35,
-    "vph": 3.8,
+    "vph": 3.7,
     "outlier": 0.13
    },
    {
@@ -235,21 +235,21 @@
     "views_mark": 855,
     "published_at": "2026-12-25T10:30:03Z",
     "growth_24h": 159,
-    "vph": 22.6,
+    "vph": 22.4,
     "outlier": 0.53
    },
    {
     "city": "القطيف",
     "id": "SNwQkP-OJf0",
     "title": "القطيف | قرقور يصيد السمك لحاله؟ 🐟",
-    "views": 141,
+    "views": 169,
     "likes": 4,
     "comments": 1,
     "views_mark": 132,
     "published_at": "2026-12-26T16:45:27Z",
     "growth_24h": null,
-    "vph": 15.7,
-    "outlier": 0.08
+    "vph": 17.8,
+    "outlier": 0.1
    }
   ],
   "next": {
@@ -5689,6 +5689,33 @@
     "kgVMmivfTXg": 214,
     "TSiQ_a0FXVc": 889,
     "SNwQkP-OJf0": 141
+   }
+  },
+  {
+   "t": "2026-12-27T05:15:09+03:00",
+   "subs": 128,
+   "views": 33290,
+   "eps": {
+    "Ixwk2FL60kw": 10008,
+    "SGbl689wejg": 7113,
+    "n92ZyajLqEI": 3829,
+    "hc1BZurOECQ": 1269,
+    "cO6x-VGAn9Q": 750,
+    "VqyP_tjvxF0": 1267,
+    "Xv6UJe9nz4I": 144,
+    "L4RAkPaUS3U": 421,
+    "yD0O3DseEns": 1434,
+    "By5CDHDFRE4": 1361,
+    "6ZE4VpM1goE": 71,
+    "y9tCiRjAZvc": 1391,
+    "zkckgAmNsU8": 76,
+    "U5ihJXYO86g": 1657,
+    "ATSIikGedCA": 134,
+    "_oqrBF8wJXY": 100,
+    "QxqWoMtGEyw": 1022,
+    "kgVMmivfTXg": 214,
+    "TSiQ_a0FXVc": 889,
+    "SNwQkP-OJf0": 169
    }
   }
  ],
