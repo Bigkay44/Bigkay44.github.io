@@ -1,26 +1,26 @@
 {
- "updated_at": "2026-12-27T10:46:11+03:00",
+ "updated_at": "2026-12-27T11:21:20+03:00",
  "source": "GitHub Actions — YouTube API",
  "youtube": {
   "subscribers": 129,
   "goal_subscribers": 1000,
-  "total_views": 33387,
+  "total_views": 33473,
   "goal_views": 25000,
-  "total_likes": 796,
+  "total_likes": 797,
   "total_comments": 52,
   "growth_today": 817,
   "episodes": [
    {
     "city": "مكة المكرمة",
     "id": "Ixwk2FL60kw",
-    "views": 10018,
-    "likes": 187,
+    "views": 10026,
+    "likes": 188,
     "comments": 12,
     "views_mark": 9996,
     "published_at": "2026-12-18T08:42:02Z",
-    "growth_24h": 217,
-    "vph": 46.6,
-    "outlier": 6.0
+    "growth_24h": 222,
+    "vph": 46.5,
+    "outlier": 6.01
    },
    {
     "city": "الرياض",
@@ -31,7 +31,7 @@
     "views_mark": 7101,
     "published_at": "2026-12-18T08:15:25Z",
     "growth_24h": 27,
-    "vph": 33.0,
+    "vph": 32.9,
     "outlier": 4.26
    },
    {
@@ -44,7 +44,7 @@
     "published_at": "2026-12-18T08:56:49Z",
     "growth_24h": 11,
     "vph": 17.8,
-    "outlier": 2.3
+    "outlier": 2.29
    },
    {
     "city": "أبها",
@@ -186,7 +186,7 @@
     "comments": 3,
     "views_mark": 99,
     "published_at": "2026-12-22T16:45:10Z",
-    "growth_24h": 17,
+    "growth_24h": 13,
     "vph": 1.2,
     "outlier": 0.08
    },
@@ -205,13 +205,13 @@
    {
     "city": "الدمام",
     "id": "QxqWoMtGEyw",
-    "views": 1023,
+    "views": 1024,
     "likes": 22,
     "comments": 1,
     "views_mark": 985,
     "published_at": "2026-12-23T16:45:19Z",
     "growth_24h": 29,
-    "vph": 11.8,
+    "vph": 11.7,
     "outlier": 0.61
    },
    {
@@ -234,8 +234,8 @@
     "comments": 2,
     "views_mark": 970,
     "published_at": "2026-12-25T10:30:03Z",
-    "growth_24h": 148,
-    "vph": 19.7,
+    "growth_24h": 147,
+    "vph": 19.5,
     "outlier": 0.54
    },
    {
@@ -248,7 +248,7 @@
     "views_mark": 132,
     "published_at": "2026-12-26T16:45:27Z",
     "growth_24h": null,
-    "vph": 11.7,
+    "vph": 11.2,
     "outlier": 0.1
    }
   ],
@@ -259,6 +259,14 @@
  },
  "events_baseline": true,
  "events": [
+  {
+   "t": "2026-12-27T11:21:20+03:00",
+   "kind": "like",
+   "cat": "win",
+   "text": "❤️ إعجاب جديد على حلقة <b>مكة المكرمة</b>.",
+   "video_id": "Ixwk2FL60kw",
+   "url": "https://www.youtube.com/watch?v=Ixwk2FL60kw"
+  },
   {
    "t": "2026-12-27T10:39:55+03:00",
    "kind": "subs",
@@ -726,14 +734,6 @@
    "text": "❤️ +2 إعجاب جديد على حلقة <b>الباحة</b>.",
    "video_id": "U5ihJXYO86g",
    "url": "https://www.youtube.com/watch?v=U5ihJXYO86g"
-  },
-  {
-   "t": "2026-12-25T20:54:56+03:00",
-   "kind": "comment",
-   "cat": "action",
-   "text": "💬 تعليق جديد من <b>@656102</b> على حلقة <b>مكة المكرمة</b>: «جميل يازين الصقر»",
-   "video_id": "Ixwk2FL60kw",
-   "url": "https://www.youtube.com/watch?v=Ixwk2FL60kw"
   }
  ],
  "tiktok": {
@@ -3653,32 +3653,6 @@
    }
   },
   {
-   "t": "2026-12-26T10:23:11+03:00",
-   "subs": 128,
-   "views": 32586,
-   "eps": {
-    "Ixwk2FL60kw": 9801,
-    "SGbl689wejg": 7087,
-    "n92ZyajLqEI": 3820,
-    "hc1BZurOECQ": 1264,
-    "cO6x-VGAn9Q": 745,
-    "VqyP_tjvxF0": 1259,
-    "Xv6UJe9nz4I": 133,
-    "L4RAkPaUS3U": 415,
-    "yD0O3DseEns": 1423,
-    "By5CDHDFRE4": 1351,
-    "6ZE4VpM1goE": 63,
-    "y9tCiRjAZvc": 1385,
-    "zkckgAmNsU8": 69,
-    "U5ihJXYO86g": 1643,
-    "ATSIikGedCA": 118,
-    "_oqrBF8wJXY": 88,
-    "QxqWoMtGEyw": 994,
-    "kgVMmivfTXg": 180,
-    "TSiQ_a0FXVc": 746
-   }
-  },
-  {
    "t": "2026-12-26T10:46:44+03:00",
    "subs": 128,
    "views": 32590,
@@ -5720,6 +5694,33 @@
     "ATSIikGedCA": 135,
     "_oqrBF8wJXY": 101,
     "QxqWoMtGEyw": 1023,
+    "kgVMmivfTXg": 215,
+    "TSiQ_a0FXVc": 894,
+    "SNwQkP-OJf0": 175
+   }
+  },
+  {
+   "t": "2026-12-27T11:21:20+03:00",
+   "subs": 129,
+   "views": 33473,
+   "eps": {
+    "Ixwk2FL60kw": 10026,
+    "SGbl689wejg": 7114,
+    "n92ZyajLqEI": 3831,
+    "hc1BZurOECQ": 1274,
+    "cO6x-VGAn9Q": 753,
+    "VqyP_tjvxF0": 1270,
+    "Xv6UJe9nz4I": 146,
+    "L4RAkPaUS3U": 425,
+    "yD0O3DseEns": 1435,
+    "By5CDHDFRE4": 1362,
+    "6ZE4VpM1goE": 72,
+    "y9tCiRjAZvc": 1392,
+    "zkckgAmNsU8": 85,
+    "U5ihJXYO86g": 1658,
+    "ATSIikGedCA": 135,
+    "_oqrBF8wJXY": 101,
+    "QxqWoMtGEyw": 1024,
     "kgVMmivfTXg": 215,
     "TSiQ_a0FXVc": 894,
     "SNwQkP-OJf0": 175
