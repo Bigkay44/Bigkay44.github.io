@@ -1,10 +1,10 @@
 {
- "updated_at": "2026-12-28T02:18:46+03:00",
+ "updated_at": "2026-12-28T02:25:44+03:00",
  "source": "GitHub Actions — YouTube API",
  "youtube": {
   "subscribers": 134,
   "goal_subscribers": 1000,
-  "total_views": 34882,
+  "total_views": 34895,
   "goal_views": 25000,
   "total_likes": 826,
   "total_comments": 53,
@@ -19,7 +19,7 @@
     "views_mark": 9996,
     "published_at": "2026-12-18T08:42:02Z",
     "growth_24h": 107,
-    "vph": 43.6,
+    "vph": 43.5,
     "outlier": 6.05
    },
    {
@@ -32,7 +32,7 @@
     "published_at": "2026-12-18T08:15:25Z",
     "growth_24h": 14,
     "vph": 30.8,
-    "outlier": 4.29
+    "outlier": 4.28
    },
    {
     "city": "المدينة المنورة",
@@ -68,7 +68,7 @@
     "published_at": "2026-12-19T16:45:38Z",
     "growth_24h": 8,
     "vph": 3.8,
-    "outlier": 0.46
+    "outlier": 0.45
    },
    {
     "city": "حائل",
@@ -109,12 +109,12 @@
    {
     "city": "جدة",
     "id": "yD0O3DseEns",
-    "views": 1441,
+    "views": 1446,
     "likes": 43,
     "comments": 1,
     "views_mark": 1368,
     "published_at": "2026-12-18T16:45:11Z",
-    "growth_24h": 12,
+    "growth_24h": 17,
     "vph": 6.5,
     "outlier": 0.87
    },
@@ -145,36 +145,36 @@
    {
     "city": "تنومة",
     "id": "y9tCiRjAZvc",
-    "views": 1398,
+    "views": 1399,
     "likes": 34,
     "comments": 1,
     "views_mark": 1318,
     "published_at": "2026-12-21T09:45:27Z",
-    "growth_24h": 9,
+    "growth_24h": 10,
     "vph": 8.9,
     "outlier": 0.84
    },
    {
     "city": "محايل عسير",
     "id": "zkckgAmNsU8",
-    "views": 96,
+    "views": 101,
     "likes": 8,
     "comments": 2,
     "views_mark": 9,
     "published_at": "2026-12-21T17:33:58Z",
-    "growth_24h": 22,
-    "vph": 0.6,
+    "growth_24h": 27,
+    "vph": 0.7,
     "outlier": 0.06
    },
    {
     "city": "الباحة",
     "id": "U5ihJXYO86g",
-    "views": 1665,
+    "views": 1667,
     "likes": 58,
     "comments": 2,
     "views_mark": 1581,
     "published_at": "2026-12-22T09:45:22Z",
-    "growth_24h": 10,
+    "growth_24h": 12,
     "vph": 12.5,
     "outlier": 1.0
    },
@@ -193,26 +193,26 @@
    {
     "city": "الظهران",
     "id": "_oqrBF8wJXY",
-    "views": 104,
+    "views": 105,
     "likes": 4,
     "comments": 1,
     "views_mark": 86,
     "published_at": "2026-12-23T09:45:03Z",
-    "growth_24h": 9,
-    "vph": 0.9,
+    "growth_24h": 10,
+    "vph": 1.0,
     "outlier": 0.06
    },
    {
     "city": "الدمام",
     "id": "QxqWoMtGEyw",
-    "views": 1087,
+    "views": 1089,
     "likes": 25,
     "comments": 1,
     "views_mark": 1087,
     "published_at": "2026-12-23T16:45:19Z",
-    "growth_24h": 70,
+    "growth_24h": 72,
     "vph": 10.6,
-    "outlier": 0.65
+    "outlier": 0.66
    },
    {
     "city": "الجبيل",
@@ -229,27 +229,27 @@
    {
     "city": "الأحساء",
     "id": "TSiQ_a0FXVc",
-    "views": 993,
+    "views": 999,
     "likes": 24,
     "comments": 2,
     "views_mark": 970,
     "published_at": "2026-12-25T10:30:03Z",
-    "growth_24h": 104,
-    "vph": 16.3,
+    "growth_24h": 110,
+    "vph": 16.4,
     "outlier": 0.6
    },
    {
     "city": "القطيف",
     "id": "SNwQkP-OJf0",
     "title": "القطيف | قرقور يصيد السمك لحاله؟ 🐟",
-    "views": 248,
+    "views": 270,
     "likes": 8,
     "comments": 1,
     "views_mark": 233,
     "published_at": "2026-12-26T16:45:27Z",
-    "growth_24h": 107,
-    "vph": 8.1,
-    "outlier": 0.15
+    "growth_24h": 129,
+    "vph": 8.8,
+    "outlier": 0.16
    },
    {
     "city": "مكة المكرمة ٢",
@@ -261,7 +261,7 @@
     "views_mark": 1111,
     "published_at": "2026-12-27T16:45:37Z",
     "growth_24h": null,
-    "vph": 173.2,
+    "vph": 170.2,
     "outlier": 0.68
    }
   ],
@@ -5868,6 +5868,34 @@
     "kgVMmivfTXg": 218,
     "TSiQ_a0FXVc": 993,
     "SNwQkP-OJf0": 248,
+    "xslPe5A2Dzc": 1135
+   }
+  },
+  {
+   "t": "2026-12-28T02:25:44+03:00",
+   "subs": 134,
+   "views": 34895,
+   "eps": {
+    "Ixwk2FL60kw": 10047,
+    "SGbl689wejg": 7115,
+    "n92ZyajLqEI": 3839,
+    "hc1BZurOECQ": 1277,
+    "cO6x-VGAn9Q": 756,
+    "VqyP_tjvxF0": 1275,
+    "Xv6UJe9nz4I": 152,
+    "L4RAkPaUS3U": 431,
+    "yD0O3DseEns": 1446,
+    "By5CDHDFRE4": 1365,
+    "6ZE4VpM1goE": 76,
+    "y9tCiRjAZvc": 1399,
+    "zkckgAmNsU8": 101,
+    "U5ihJXYO86g": 1667,
+    "ATSIikGedCA": 138,
+    "_oqrBF8wJXY": 105,
+    "QxqWoMtGEyw": 1089,
+    "kgVMmivfTXg": 218,
+    "TSiQ_a0FXVc": 999,
+    "SNwQkP-OJf0": 270,
     "xslPe5A2Dzc": 1135
    }
   }
