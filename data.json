@@ -1,12 +1,12 @@
 {
- "updated_at": "2026-12-28T00:52:08+03:00",
+ "updated_at": "2026-12-28T00:55:43+03:00",
  "source": "GitHub Actions — YouTube API",
  "youtube": {
   "subscribers": 134,
   "goal_subscribers": 1000,
-  "total_views": 34694,
+  "total_views": 34735,
   "goal_views": 25000,
-  "total_likes": 825,
+  "total_likes": 826,
   "total_comments": 53,
   "growth_today": 817,
   "episodes": [
@@ -20,7 +20,7 @@
     "published_at": "2026-12-18T08:42:02Z",
     "growth_24h": 176,
     "vph": 43.8,
-    "outlier": 6.09
+    "outlier": 6.08
    },
    {
     "city": "الرياض",
@@ -32,7 +32,7 @@
     "published_at": "2026-12-18T08:15:25Z",
     "growth_24h": 14,
     "vph": 31.0,
-    "outlier": 4.31
+    "outlier": 4.3
    },
    {
     "city": "المدينة المنورة",
@@ -44,7 +44,7 @@
     "published_at": "2026-12-18T08:56:49Z",
     "growth_24h": 15,
     "vph": 16.8,
-    "outlier": 2.33
+    "outlier": 2.32
    },
    {
     "city": "أبها",
@@ -109,24 +109,24 @@
    {
     "city": "جدة",
     "id": "yD0O3DseEns",
-    "views": 1441,
+    "views": 1445,
     "likes": 43,
     "comments": 1,
     "views_mark": 1368,
     "published_at": "2026-12-18T16:45:11Z",
-    "growth_24h": 15,
+    "growth_24h": 19,
     "vph": 6.5,
     "outlier": 0.87
    },
    {
     "city": "رجال ألمع",
     "id": "By5CDHDFRE4",
-    "views": 1365,
+    "views": 1366,
     "likes": 21,
     "comments": 0,
     "views_mark": 1268,
     "published_at": "2026-12-20T09:45:34Z",
-    "growth_24h": 11,
+    "growth_24h": 12,
     "vph": 7.6,
     "outlier": 0.83
    },
@@ -169,12 +169,12 @@
    {
     "city": "الباحة",
     "id": "U5ihJXYO86g",
-    "views": 1665,
+    "views": 1666,
     "likes": 58,
     "comments": 2,
     "views_mark": 1581,
     "published_at": "2026-12-22T09:45:22Z",
-    "growth_24h": 16,
+    "growth_24h": 17,
     "vph": 12.6,
     "outlier": 1.01
    },
@@ -211,7 +211,7 @@
     "views_mark": 1087,
     "published_at": "2026-12-23T16:45:19Z",
     "growth_24h": 76,
-    "vph": 10.8,
+    "vph": 10.7,
     "outlier": 0.66
    },
    {
@@ -242,27 +242,27 @@
     "city": "القطيف",
     "id": "SNwQkP-OJf0",
     "title": "القطيف | قرقور يصيد السمك لحاله؟ 🐟",
-    "views": 233,
-    "likes": 7,
+    "views": 259,
+    "likes": 8,
     "comments": 1,
     "views_mark": 233,
     "published_at": "2026-12-26T16:45:27Z",
-    "growth_24h": 128,
-    "vph": 8.0,
-    "outlier": 0.14
+    "growth_24h": 154,
+    "vph": 8.9,
+    "outlier": 0.16
    },
    {
     "city": "مكة المكرمة ٢",
     "id": "xslPe5A2Dzc",
     "title": "مكة المكرمة ٢ 🕋 | ثوب الكعبة يُطرّز بخيوط الذهب… كم شهر ياخذ؟ 🧵",
-    "views": 933,
+    "views": 980,
     "likes": 21,
     "comments": 1,
-    "views_mark": 851,
+    "views_mark": 980,
     "published_at": "2026-12-27T16:45:37Z",
     "growth_24h": null,
-    "vph": 182.6,
-    "outlier": 0.57
+    "vph": 189.6,
+    "outlier": 0.59
    }
   ],
   "next": {
@@ -272,6 +272,22 @@
  },
  "events_baseline": true,
  "events": [
+  {
+   "t": "2026-12-28T00:55:43+03:00",
+   "kind": "like",
+   "cat": "win",
+   "text": "❤️ إعجاب جديد على حلقة <b>القطيف</b>.",
+   "video_id": "SNwQkP-OJf0",
+   "url": "https://www.youtube.com/watch?v=SNwQkP-OJf0"
+  },
+  {
+   "t": "2026-12-28T00:55:43+03:00",
+   "kind": "views",
+   "cat": "win",
+   "text": "📈 حلقة <b>مكة المكرمة ٢</b> زادت <b>129 مشاهدة</b> — وصلت 980.",
+   "video_id": "xslPe5A2Dzc",
+   "url": "https://www.youtube.com/watch?v=xslPe5A2Dzc"
+  },
   {
    "t": "2026-12-28T00:18:55+03:00",
    "kind": "like",
@@ -719,22 +735,6 @@
    "text": "📈 حلقة <b>الرياض</b> زادت <b>100 مشاهدة</b> — وصلت 7101.",
    "video_id": "SGbl689wejg",
    "url": "https://www.youtube.com/watch?v=SGbl689wejg"
-  },
-  {
-   "t": "2026-12-26T22:52:48+03:00",
-   "kind": "views",
-   "cat": "win",
-   "text": "📈 حلقة <b>مكة المكرمة</b> زادت <b>100 مشاهدة</b> — وصلت 9881.",
-   "video_id": "Ixwk2FL60kw",
-   "url": "https://www.youtube.com/watch?v=Ixwk2FL60kw"
-  },
-  {
-   "t": "2026-12-26T21:48:20+03:00",
-   "kind": "like",
-   "cat": "win",
-   "text": "❤️ إعجاب جديد على حلقة <b>مكة المكرمة</b>.",
-   "video_id": "Ixwk2FL60kw",
-   "url": "https://www.youtube.com/watch?v=Ixwk2FL60kw"
   }
  ],
  "tiktok": {
@@ -3851,33 +3851,6 @@
    }
   },
   {
-   "t": "2026-12-27T00:44:43+03:00",
-   "subs": 128,
-   "views": 33022,
-   "eps": {
-    "Ixwk2FL60kw": 9871,
-    "SGbl689wejg": 7101,
-    "n92ZyajLqEI": 3824,
-    "hc1BZurOECQ": 1267,
-    "cO6x-VGAn9Q": 748,
-    "VqyP_tjvxF0": 1265,
-    "Xv6UJe9nz4I": 139,
-    "L4RAkPaUS3U": 419,
-    "yD0O3DseEns": 1426,
-    "By5CDHDFRE4": 1354,
-    "6ZE4VpM1goE": 66,
-    "y9tCiRjAZvc": 1389,
-    "zkckgAmNsU8": 74,
-    "U5ihJXYO86g": 1649,
-    "ATSIikGedCA": 126,
-    "_oqrBF8wJXY": 95,
-    "QxqWoMtGEyw": 1011,
-    "kgVMmivfTXg": 208,
-    "TSiQ_a0FXVc": 884,
-    "SNwQkP-OJf0": 105
-   }
-  },
-  {
    "t": "2026-12-27T00:52:13+03:00",
    "subs": 128,
    "views": 33022,
@@ -5838,6 +5811,34 @@
     "TSiQ_a0FXVc": 997,
     "SNwQkP-OJf0": 233,
     "xslPe5A2Dzc": 933
+   }
+  },
+  {
+   "t": "2026-12-28T00:55:43+03:00",
+   "subs": 134,
+   "views": 34735,
+   "eps": {
+    "Ixwk2FL60kw": 10047,
+    "SGbl689wejg": 7115,
+    "n92ZyajLqEI": 3839,
+    "hc1BZurOECQ": 1277,
+    "cO6x-VGAn9Q": 756,
+    "VqyP_tjvxF0": 1275,
+    "Xv6UJe9nz4I": 152,
+    "L4RAkPaUS3U": 431,
+    "yD0O3DseEns": 1445,
+    "By5CDHDFRE4": 1366,
+    "6ZE4VpM1goE": 76,
+    "y9tCiRjAZvc": 1398,
+    "zkckgAmNsU8": 99,
+    "U5ihJXYO86g": 1666,
+    "ATSIikGedCA": 138,
+    "_oqrBF8wJXY": 104,
+    "QxqWoMtGEyw": 1087,
+    "kgVMmivfTXg": 218,
+    "TSiQ_a0FXVc": 997,
+    "SNwQkP-OJf0": 259,
+    "xslPe5A2Dzc": 980
    }
   }
  ],
