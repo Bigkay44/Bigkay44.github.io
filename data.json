@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-27T03:56:02+03:00",
+ "updated_at": "2026-12-27T04:25:24+03:00",
  "source": "GitHub Actions — YouTube API",
  "youtube": {
   "subscribers": 128,
@@ -13,26 +13,26 @@
    {
     "city": "مكة المكرمة",
     "id": "Ixwk2FL60kw",
-    "views": 9940,
+    "views": 9996,
     "likes": 186,
     "comments": 12,
-    "views_mark": 9881,
+    "views_mark": 9996,
     "published_at": "2026-12-18T08:42:02Z",
-    "growth_24h": 164,
-    "vph": 47.7,
-    "outlier": 5.99
+    "growth_24h": 220,
+    "vph": 47.9,
+    "outlier": 6.01
    },
    {
     "city": "الرياض",
     "id": "SGbl689wejg",
-    "views": 7104,
+    "views": 7105,
     "likes": 116,
     "comments": 11,
     "views_mark": 7101,
     "published_at": "2026-12-18T08:15:25Z",
-    "growth_24h": 19,
+    "growth_24h": 20,
     "vph": 34.0,
-    "outlier": 4.28
+    "outlier": 4.27
    },
    {
     "city": "المدينة المنورة",
@@ -44,7 +44,7 @@
     "published_at": "2026-12-18T08:56:49Z",
     "growth_24h": 8,
     "vph": 18.4,
-    "outlier": 2.31
+    "outlier": 2.3
    },
    {
     "city": "أبها",
@@ -61,25 +61,25 @@
    {
     "city": "خميس مشيط",
     "id": "cO6x-VGAn9Q",
-    "views": 750,
+    "views": 752,
     "likes": 13,
     "comments": 0,
     "views_mark": 703,
     "published_at": "2026-12-19T16:45:38Z",
-    "growth_24h": 6,
+    "growth_24h": 8,
     "vph": 4.3,
     "outlier": 0.45
    },
    {
     "city": "حائل",
     "id": "VqyP_tjvxF0",
-    "views": 1267,
+    "views": 1269,
     "likes": 43,
     "comments": 4,
     "views_mark": 1202,
     "published_at": "2026-12-18T11:04:51Z",
-    "growth_24h": 9,
-    "vph": 6.2,
+    "growth_24h": 11,
+    "vph": 6.1,
     "outlier": 0.76
    },
    {
@@ -97,12 +97,12 @@
    {
     "city": "الطائف",
     "id": "L4RAkPaUS3U",
-    "views": 421,
+    "views": 423,
     "likes": 14,
     "comments": 1,
     "views_mark": 367,
     "published_at": "2026-12-18T09:56:07Z",
-    "growth_24h": 1,
+    "growth_24h": 3,
     "vph": 2.0,
     "outlier": 0.25
    },
@@ -175,7 +175,7 @@
     "views_mark": 1581,
     "published_at": "2026-12-22T09:45:22Z",
     "growth_24h": 16,
-    "vph": 14.9,
+    "vph": 14.8,
     "outlier": 1.0
    },
    {
@@ -205,13 +205,13 @@
    {
     "city": "الدمام",
     "id": "QxqWoMtGEyw",
-    "views": 1017,
+    "views": 1018,
     "likes": 22,
     "comments": 1,
     "views_mark": 985,
     "published_at": "2026-12-23T16:45:19Z",
-    "growth_24h": 24,
-    "vph": 12.7,
+    "growth_24h": 25,
+    "vph": 12.6,
     "outlier": 0.61
    },
    {
@@ -223,7 +223,7 @@
     "views_mark": 161,
     "published_at": "2026-12-24T16:45:07Z",
     "growth_24h": 35,
-    "vph": 3.8,
+    "vph": 3.7,
     "outlier": 0.13
    },
    {
@@ -235,20 +235,20 @@
     "views_mark": 855,
     "published_at": "2026-12-25T10:30:03Z",
     "growth_24h": 166,
-    "vph": 23.1,
-    "outlier": 0.54
+    "vph": 22.8,
+    "outlier": 0.53
    },
    {
     "city": "القطيف",
     "id": "SNwQkP-OJf0",
     "title": "القطيف | قرقور يصيد السمك لحاله؟ 🐟",
-    "views": 141,
+    "views": 132,
     "likes": 4,
     "comments": 1,
     "views_mark": 132,
     "published_at": "2026-12-26T16:45:27Z",
     "growth_24h": null,
-    "vph": 17.2,
+    "vph": 15.2,
     "outlier": 0.08
    }
   ],
@@ -259,6 +259,14 @@
  },
  "events_baseline": true,
  "events": [
+  {
+   "t": "2026-12-27T04:25:24+03:00",
+   "kind": "views",
+   "cat": "win",
+   "text": "📈 حلقة <b>مكة المكرمة</b> زادت <b>115 مشاهدة</b> — وصلت 9996.",
+   "video_id": "Ixwk2FL60kw",
+   "url": "https://www.youtube.com/watch?v=Ixwk2FL60kw"
+  },
   {
    "t": "2026-12-27T01:50:43+03:00",
    "kind": "views",
@@ -728,14 +736,6 @@
    "text": "❤️ إعجاب جديد على حلقة <b>النماص</b>.",
    "video_id": "6ZE4VpM1goE",
    "url": "https://www.youtube.com/watch?v=6ZE4VpM1goE"
-  },
-  {
-   "t": "2026-12-25T20:54:56+03:00",
-   "kind": "like",
-   "cat": "win",
-   "text": "❤️ إعجاب جديد على حلقة <b>تنومة</b>.",
-   "video_id": "y9tCiRjAZvc",
-   "url": "https://www.youtube.com/watch?v=y9tCiRjAZvc"
   }
  ],
  "tiktok": {
@@ -5661,6 +5661,33 @@
     "kgVMmivfTXg": 212,
     "TSiQ_a0FXVc": 889,
     "SNwQkP-OJf0": 141
+   }
+  },
+  {
+   "t": "2026-12-27T04:25:24+03:00",
+   "subs": 128,
+   "views": 33198,
+   "eps": {
+    "Ixwk2FL60kw": 9996,
+    "SGbl689wejg": 7105,
+    "n92ZyajLqEI": 3827,
+    "hc1BZurOECQ": 1269,
+    "cO6x-VGAn9Q": 752,
+    "VqyP_tjvxF0": 1269,
+    "Xv6UJe9nz4I": 142,
+    "L4RAkPaUS3U": 423,
+    "yD0O3DseEns": 1429,
+    "By5CDHDFRE4": 1359,
+    "6ZE4VpM1goE": 69,
+    "y9tCiRjAZvc": 1391,
+    "zkckgAmNsU8": 76,
+    "U5ihJXYO86g": 1655,
+    "ATSIikGedCA": 132,
+    "_oqrBF8wJXY": 100,
+    "QxqWoMtGEyw": 1018,
+    "kgVMmivfTXg": 212,
+    "TSiQ_a0FXVc": 889,
+    "SNwQkP-OJf0": 132
    }
   }
  ],
