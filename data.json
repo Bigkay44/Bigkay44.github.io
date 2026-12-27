@@ -1,10 +1,10 @@
 {
- "updated_at": "2026-12-27T14:31:40+03:00",
+ "updated_at": "2026-12-27T14:52:58+03:00",
  "source": "GitHub Actions — YouTube API",
  "youtube": {
   "subscribers": 129,
   "goal_subscribers": 1000,
-  "total_views": 33536,
+  "total_views": 33530,
   "goal_views": 25000,
   "total_likes": 799,
   "total_comments": 52,
@@ -13,13 +13,13 @@
    {
     "city": "مكة المكرمة",
     "id": "Ixwk2FL60kw",
-    "views": 10039,
+    "views": 10040,
     "likes": 188,
     "comments": 12,
     "views_mark": 9996,
     "published_at": "2026-12-18T08:42:02Z",
-    "growth_24h": 227,
-    "vph": 45.9,
+    "growth_24h": 228,
+    "vph": 45.8,
     "outlier": 5.99
    },
    {
@@ -32,7 +32,7 @@
     "published_at": "2026-12-18T08:15:25Z",
     "growth_24h": 28,
     "vph": 32.4,
-    "outlier": 4.24
+    "outlier": 4.25
    },
    {
     "city": "المدينة المنورة",
@@ -145,13 +145,13 @@
    {
     "city": "تنومة",
     "id": "y9tCiRjAZvc",
-    "views": 1394,
+    "views": 1393,
     "likes": 34,
     "comments": 1,
     "views_mark": 1318,
     "published_at": "2026-12-21T09:45:27Z",
-    "growth_24h": 9,
-    "vph": 9.6,
+    "growth_24h": 8,
+    "vph": 9.5,
     "outlier": 0.83
    },
    {
@@ -205,12 +205,12 @@
    {
     "city": "الدمام",
     "id": "QxqWoMtGEyw",
-    "views": 1037,
+    "views": 1038,
     "likes": 23,
     "comments": 1,
     "views_mark": 985,
     "published_at": "2026-12-23T16:45:19Z",
-    "growth_24h": 41,
+    "growth_24h": 42,
     "vph": 11.4,
     "outlier": 0.62
    },
@@ -229,26 +229,26 @@
    {
     "city": "الأحساء",
     "id": "TSiQ_a0FXVc",
-    "views": 973,
+    "views": 975,
     "likes": 22,
     "comments": 2,
     "views_mark": 970,
     "published_at": "2026-12-25T10:30:03Z",
-    "growth_24h": 214,
-    "vph": 19.8,
+    "growth_24h": 216,
+    "vph": 19.7,
     "outlier": 0.58
    },
    {
     "city": "القطيف",
     "id": "SNwQkP-OJf0",
     "title": "القطيف | قرقور يصيد السمك لحاله؟ 🐟",
-    "views": 191,
+    "views": 182,
     "likes": 5,
     "comments": 1,
     "views_mark": 132,
     "published_at": "2026-12-26T16:45:27Z",
     "growth_24h": null,
-    "vph": 10.2,
+    "vph": 9.5,
     "outlier": 0.11
    }
   ],
@@ -3705,58 +3705,6 @@
    }
   },
   {
-   "t": "2026-12-26T14:16:42+03:00",
-   "subs": 128,
-   "views": 32625,
-   "eps": {
-    "Ixwk2FL60kw": 9812,
-    "SGbl689wejg": 7087,
-    "n92ZyajLqEI": 3820,
-    "hc1BZurOECQ": 1264,
-    "cO6x-VGAn9Q": 745,
-    "VqyP_tjvxF0": 1259,
-    "Xv6UJe9nz4I": 133,
-    "L4RAkPaUS3U": 415,
-    "yD0O3DseEns": 1423,
-    "By5CDHDFRE4": 1351,
-    "6ZE4VpM1goE": 63,
-    "y9tCiRjAZvc": 1385,
-    "zkckgAmNsU8": 69,
-    "U5ihJXYO86g": 1645,
-    "ATSIikGedCA": 122,
-    "_oqrBF8wJXY": 88,
-    "QxqWoMtGEyw": 996,
-    "kgVMmivfTXg": 186,
-    "TSiQ_a0FXVc": 759
-   }
-  },
-  {
-   "t": "2026-12-26T14:46:34+03:00",
-   "subs": 128,
-   "views": 32632,
-   "eps": {
-    "Ixwk2FL60kw": 9812,
-    "SGbl689wejg": 7087,
-    "n92ZyajLqEI": 3820,
-    "hc1BZurOECQ": 1264,
-    "cO6x-VGAn9Q": 745,
-    "VqyP_tjvxF0": 1259,
-    "Xv6UJe9nz4I": 133,
-    "L4RAkPaUS3U": 415,
-    "yD0O3DseEns": 1423,
-    "By5CDHDFRE4": 1351,
-    "6ZE4VpM1goE": 63,
-    "y9tCiRjAZvc": 1385,
-    "zkckgAmNsU8": 69,
-    "U5ihJXYO86g": 1645,
-    "ATSIikGedCA": 122,
-    "_oqrBF8wJXY": 88,
-    "QxqWoMtGEyw": 996,
-    "kgVMmivfTXg": 186,
-    "TSiQ_a0FXVc": 759
-   }
-  },
-  {
    "t": "2026-12-26T14:49:38+03:00",
    "subs": 128,
    "views": 32625,
@@ -5708,6 +5656,33 @@
     "kgVMmivfTXg": 216,
     "TSiQ_a0FXVc": 973,
     "SNwQkP-OJf0": 191
+   }
+  },
+  {
+   "t": "2026-12-27T14:52:58+03:00",
+   "subs": 129,
+   "views": 33530,
+   "eps": {
+    "Ixwk2FL60kw": 10040,
+    "SGbl689wejg": 7115,
+    "n92ZyajLqEI": 3833,
+    "hc1BZurOECQ": 1275,
+    "cO6x-VGAn9Q": 754,
+    "VqyP_tjvxF0": 1271,
+    "Xv6UJe9nz4I": 147,
+    "L4RAkPaUS3U": 426,
+    "yD0O3DseEns": 1436,
+    "By5CDHDFRE4": 1363,
+    "6ZE4VpM1goE": 73,
+    "y9tCiRjAZvc": 1393,
+    "zkckgAmNsU8": 86,
+    "U5ihJXYO86g": 1659,
+    "ATSIikGedCA": 136,
+    "_oqrBF8wJXY": 102,
+    "QxqWoMtGEyw": 1038,
+    "kgVMmivfTXg": 216,
+    "TSiQ_a0FXVc": 975,
+    "SNwQkP-OJf0": 182
    }
   }
  ],
