@@ -1,12 +1,12 @@
 {
- "updated_at": "2026-12-27T23:52:51+03:00",
+ "updated_at": "2026-12-27T23:57:37+03:00",
  "source": "GitHub Actions — YouTube API",
  "youtube": {
   "subscribers": 134,
   "goal_subscribers": 1000,
-  "total_views": 34520,
+  "total_views": 34527,
   "goal_views": 25000,
-  "total_likes": 825,
+  "total_likes": 824,
   "total_comments": 53,
   "growth_today": 817,
   "episodes": [
@@ -18,7 +18,7 @@
     "comments": 12,
     "views_mark": 9996,
     "published_at": "2026-12-18T08:42:02Z",
-    "growth_24h": 197,
+    "growth_24h": 176,
     "vph": 44.0,
     "outlier": 6.11
    },
@@ -30,7 +30,7 @@
     "comments": 11,
     "views_mark": 7101,
     "published_at": "2026-12-18T08:15:25Z",
-    "growth_24h": 15,
+    "growth_24h": 14,
     "vph": 31.1,
     "outlier": 4.33
    },
@@ -54,7 +54,7 @@
     "comments": 5,
     "views_mark": 1203,
     "published_at": "2026-12-19T09:45:17Z",
-    "growth_24h": 11,
+    "growth_24h": 10,
     "vph": 6.3,
     "outlier": 0.78
    },
@@ -66,7 +66,7 @@
     "comments": 0,
     "views_mark": 703,
     "published_at": "2026-12-19T16:45:38Z",
-    "growth_24h": 9,
+    "growth_24h": 8,
     "vph": 3.9,
     "outlier": 0.46
    },
@@ -90,7 +90,7 @@
     "comments": 0,
     "views_mark": 79,
     "published_at": "2026-12-18T09:12:27Z",
-    "growth_24h": 12,
+    "growth_24h": 13,
     "vph": 0.7,
     "outlier": 0.09
    },
@@ -102,7 +102,7 @@
     "comments": 1,
     "views_mark": 367,
     "published_at": "2026-12-18T09:56:07Z",
-    "growth_24h": 13,
+    "growth_24h": 12,
     "vph": 1.9,
     "outlier": 0.26
    },
@@ -114,7 +114,7 @@
     "comments": 1,
     "views_mark": 1368,
     "published_at": "2026-12-18T16:45:11Z",
-    "growth_24h": 14,
+    "growth_24h": 15,
     "vph": 6.5,
     "outlier": 0.88
    },
@@ -126,7 +126,7 @@
     "comments": 0,
     "views_mark": 1268,
     "published_at": "2026-12-20T09:45:34Z",
-    "growth_24h": 10,
+    "growth_24h": 11,
     "vph": 7.6,
     "outlier": 0.83
    },
@@ -150,7 +150,7 @@
     "comments": 1,
     "views_mark": 1318,
     "published_at": "2026-12-21T09:45:27Z",
-    "growth_24h": 10,
+    "growth_24h": 9,
     "vph": 9.0,
     "outlier": 0.85
    },
@@ -198,7 +198,7 @@
     "comments": 1,
     "views_mark": 86,
     "published_at": "2026-12-23T09:45:03Z",
-    "growth_24h": 10,
+    "growth_24h": 9,
     "vph": 1.0,
     "outlier": 0.06
    },
@@ -210,8 +210,8 @@
     "comments": 1,
     "views_mark": 1087,
     "published_at": "2026-12-23T16:45:19Z",
-    "growth_24h": 74,
-    "vph": 10.9,
+    "growth_24h": 76,
+    "vph": 10.8,
     "outlier": 0.66
    },
    {
@@ -255,14 +255,14 @@
     "city": "مكة المكرمة ٢",
     "id": "xslPe5A2Dzc",
     "title": "مكة المكرمة ٢ 🕋 | ثوب الكعبة يُطرّز بخيوط الذهب… كم شهر ياخذ؟ 🧵",
-    "views": 809,
-    "likes": 21,
+    "views": 816,
+    "likes": 20,
     "comments": 1,
     "views_mark": 718,
     "published_at": "2026-12-27T16:45:37Z",
     "growth_24h": null,
-    "vph": 196.3,
-    "outlier": 0.49
+    "vph": 194.3,
+    "outlier": 0.5
    }
   ],
   "next": {
@@ -3824,33 +3824,6 @@
    }
   },
   {
-   "t": "2026-12-26T23:47:28+03:00",
-   "subs": 128,
-   "views": 33004,
-   "eps": {
-    "Ixwk2FL60kw": 9850,
-    "SGbl689wejg": 7100,
-    "n92ZyajLqEI": 3824,
-    "hc1BZurOECQ": 1266,
-    "cO6x-VGAn9Q": 747,
-    "VqyP_tjvxF0": 1265,
-    "Xv6UJe9nz4I": 140,
-    "L4RAkPaUS3U": 418,
-    "yD0O3DseEns": 1427,
-    "By5CDHDFRE4": 1355,
-    "6ZE4VpM1goE": 66,
-    "y9tCiRjAZvc": 1388,
-    "zkckgAmNsU8": 74,
-    "U5ihJXYO86g": 1649,
-    "ATSIikGedCA": 126,
-    "_oqrBF8wJXY": 94,
-    "QxqWoMtGEyw": 1013,
-    "kgVMmivfTXg": 208,
-    "TSiQ_a0FXVc": 884,
-    "SNwQkP-OJf0": 105
-   }
-  },
-  {
    "t": "2026-12-26T23:53:07+03:00",
    "subs": 128,
    "views": 32988,
@@ -5807,6 +5780,34 @@
     "TSiQ_a0FXVc": 980,
     "SNwQkP-OJf0": 233,
     "xslPe5A2Dzc": 809
+   }
+  },
+  {
+   "t": "2026-12-27T23:57:37+03:00",
+   "subs": 134,
+   "views": 34527,
+   "eps": {
+    "Ixwk2FL60kw": 10047,
+    "SGbl689wejg": 7115,
+    "n92ZyajLqEI": 3839,
+    "hc1BZurOECQ": 1277,
+    "cO6x-VGAn9Q": 756,
+    "VqyP_tjvxF0": 1275,
+    "Xv6UJe9nz4I": 152,
+    "L4RAkPaUS3U": 431,
+    "yD0O3DseEns": 1441,
+    "By5CDHDFRE4": 1365,
+    "6ZE4VpM1goE": 76,
+    "y9tCiRjAZvc": 1398,
+    "zkckgAmNsU8": 99,
+    "U5ihJXYO86g": 1665,
+    "ATSIikGedCA": 138,
+    "_oqrBF8wJXY": 104,
+    "QxqWoMtGEyw": 1087,
+    "kgVMmivfTXg": 218,
+    "TSiQ_a0FXVc": 980,
+    "SNwQkP-OJf0": 233,
+    "xslPe5A2Dzc": 816
    }
   }
  ],
