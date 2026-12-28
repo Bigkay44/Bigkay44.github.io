@@ -1,10 +1,10 @@
 {
- "updated_at": "2026-12-28T16:29:54+03:00",
+ "updated_at": "2026-12-28T16:47:29+03:00",
  "source": "GitHub Actions — YouTube API",
  "youtube": {
   "subscribers": 134,
   "goal_subscribers": 1000,
-  "total_views": 35057,
+  "total_views": 35074,
   "goal_views": 25000,
   "total_likes": 831,
   "total_comments": 53,
@@ -13,13 +13,13 @@
    {
     "city": "مكة المكرمة",
     "id": "Ixwk2FL60kw",
-    "views": 10050,
+    "views": 10052,
     "likes": 187,
     "comments": 12,
     "views_mark": 9996,
     "published_at": "2026-12-18T08:42:02Z",
-    "growth_24h": 1,
-    "vph": 41.1,
+    "growth_24h": 12,
+    "vph": 41.0,
     "outlier": 6.02
    },
    {
@@ -30,7 +30,7 @@
     "comments": 11,
     "views_mark": 7101,
     "published_at": "2026-12-18T08:15:25Z",
-    "growth_24h": 6,
+    "growth_24h": 7,
     "vph": 29.0,
     "outlier": 4.27
    },
@@ -42,33 +42,33 @@
     "comments": 2,
     "views_mark": 3819,
     "published_at": "2026-12-18T08:56:49Z",
-    "growth_24h": 9,
+    "growth_24h": 5,
     "vph": 15.7,
     "outlier": 2.3
    },
    {
     "city": "أبها",
     "id": "hc1BZurOECQ",
-    "views": 1279,
+    "views": 1280,
     "likes": 38,
     "comments": 5,
     "views_mark": 1203,
     "published_at": "2026-12-19T09:45:17Z",
-    "growth_24h": 4,
+    "growth_24h": 5,
     "vph": 5.8,
     "outlier": 0.77
    },
    {
     "city": "خميس مشيط",
     "id": "cO6x-VGAn9Q",
-    "views": 759,
+    "views": 760,
     "likes": 13,
     "comments": 0,
     "views_mark": 703,
     "published_at": "2026-12-19T16:45:38Z",
-    "growth_24h": 5,
+    "growth_24h": 6,
     "vph": 3.6,
-    "outlier": 0.45
+    "outlier": 0.46
    },
    {
     "city": "حائل",
@@ -85,12 +85,12 @@
    {
     "city": "العلا",
     "id": "Xv6UJe9nz4I",
-    "views": 154,
+    "views": 155,
     "likes": 11,
     "comments": 0,
     "views_mark": 79,
     "published_at": "2026-12-18T09:12:27Z",
-    "growth_24h": 7,
+    "growth_24h": 8,
     "vph": 0.6,
     "outlier": 0.09
    },
@@ -121,48 +121,48 @@
    {
     "city": "رجال ألمع",
     "id": "By5CDHDFRE4",
-    "views": 1370,
+    "views": 1371,
     "likes": 21,
     "comments": 0,
     "views_mark": 1368,
     "published_at": "2026-12-20T09:45:34Z",
-    "growth_24h": 7,
+    "growth_24h": 8,
     "vph": 7.0,
     "outlier": 0.82
    },
    {
     "city": "النماص",
     "id": "6ZE4VpM1goE",
-    "views": 79,
+    "views": 80,
     "likes": 6,
     "comments": 1,
     "views_mark": 1,
     "published_at": "2026-12-20T16:45:07Z",
-    "growth_24h": 6,
+    "growth_24h": 7,
     "vph": 0.4,
     "outlier": 0.05
    },
    {
     "city": "تنومة",
     "id": "y9tCiRjAZvc",
-    "views": 1403,
+    "views": 1405,
     "likes": 34,
     "comments": 1,
     "views_mark": 1318,
     "published_at": "2026-12-21T09:45:27Z",
-    "growth_24h": 9,
+    "growth_24h": 11,
     "vph": 8.2,
     "outlier": 0.84
    },
    {
     "city": "محايل عسير",
     "id": "zkckgAmNsU8",
-    "views": 105,
+    "views": 106,
     "likes": 8,
     "comments": 2,
     "views_mark": 9,
     "published_at": "2026-12-21T17:33:58Z",
-    "growth_24h": 19,
+    "growth_24h": 20,
     "vph": 0.6,
     "outlier": 0.06
    },
@@ -174,21 +174,21 @@
     "comments": 2,
     "views_mark": 1581,
     "published_at": "2026-12-22T09:45:22Z",
-    "growth_24h": 10,
+    "growth_24h": 9,
     "vph": 11.3,
     "outlier": 1.0
    },
    {
     "city": "الخبر",
     "id": "ATSIikGedCA",
-    "views": 141,
+    "views": 143,
     "likes": 8,
     "comments": 3,
     "views_mark": 99,
     "published_at": "2026-12-22T16:45:10Z",
-    "growth_24h": 5,
+    "growth_24h": 7,
     "vph": 1.0,
-    "outlier": 0.08
+    "outlier": 0.09
    },
    {
     "city": "الظهران",
@@ -205,24 +205,24 @@
    {
     "city": "الدمام",
     "id": "QxqWoMtGEyw",
-    "views": 1090,
+    "views": 1093,
     "likes": 25,
     "comments": 1,
     "views_mark": 1087,
     "published_at": "2026-12-23T16:45:19Z",
-    "growth_24h": 53,
+    "growth_24h": 42,
     "vph": 9.3,
     "outlier": 0.65
    },
    {
     "city": "الجبيل",
     "id": "kgVMmivfTXg",
-    "views": 220,
+    "views": 221,
     "likes": 5,
     "comments": 2,
     "views_mark": 161,
     "published_at": "2026-12-24T16:45:07Z",
-    "growth_24h": 4,
+    "growth_24h": 5,
     "vph": 2.4,
     "outlier": 0.13
    },
@@ -234,8 +234,8 @@
     "comments": 2,
     "views_mark": 970,
     "published_at": "2026-12-25T10:30:03Z",
-    "growth_24h": 45,
-    "vph": 13.6,
+    "growth_24h": 43,
+    "vph": 13.5,
     "outlier": 0.61
    },
    {
@@ -261,7 +261,7 @@
     "views_mark": 1111,
     "published_at": "2026-12-27T16:45:37Z",
     "growth_24h": null,
-    "vph": 56.7,
+    "vph": 55.9,
     "outlier": 0.7
    }
   ],
@@ -4103,33 +4103,6 @@
    }
   },
   {
-   "t": "2026-12-27T16:14:49+03:00",
-   "subs": 129,
-   "views": 33563,
-   "eps": {
-    "Ixwk2FL60kw": 10049,
-    "SGbl689wejg": 7116,
-    "n92ZyajLqEI": 3833,
-    "hc1BZurOECQ": 1275,
-    "cO6x-VGAn9Q": 754,
-    "VqyP_tjvxF0": 1271,
-    "Xv6UJe9nz4I": 147,
-    "L4RAkPaUS3U": 426,
-    "yD0O3DseEns": 1436,
-    "By5CDHDFRE4": 1363,
-    "6ZE4VpM1goE": 73,
-    "y9tCiRjAZvc": 1394,
-    "zkckgAmNsU8": 86,
-    "U5ihJXYO86g": 1659,
-    "ATSIikGedCA": 136,
-    "_oqrBF8wJXY": 102,
-    "QxqWoMtGEyw": 1037,
-    "kgVMmivfTXg": 216,
-    "TSiQ_a0FXVc": 973,
-    "SNwQkP-OJf0": 207
-   }
-  },
-  {
    "t": "2026-12-27T16:40:49+03:00",
    "subs": 130,
    "views": 33575,
@@ -5934,6 +5907,34 @@
     "_oqrBF8wJXY": 108,
     "QxqWoMtGEyw": 1090,
     "kgVMmivfTXg": 220,
+    "TSiQ_a0FXVc": 1018,
+    "SNwQkP-OJf0": 296,
+    "xslPe5A2Dzc": 1176
+   }
+  },
+  {
+   "t": "2026-12-28T16:47:29+03:00",
+   "subs": 134,
+   "views": 35074,
+   "eps": {
+    "Ixwk2FL60kw": 10052,
+    "SGbl689wejg": 7122,
+    "n92ZyajLqEI": 3842,
+    "hc1BZurOECQ": 1280,
+    "cO6x-VGAn9Q": 760,
+    "VqyP_tjvxF0": 1277,
+    "Xv6UJe9nz4I": 155,
+    "L4RAkPaUS3U": 433,
+    "yD0O3DseEns": 1447,
+    "By5CDHDFRE4": 1371,
+    "6ZE4VpM1goE": 80,
+    "y9tCiRjAZvc": 1405,
+    "zkckgAmNsU8": 106,
+    "U5ihJXYO86g": 1669,
+    "ATSIikGedCA": 143,
+    "_oqrBF8wJXY": 108,
+    "QxqWoMtGEyw": 1093,
+    "kgVMmivfTXg": 221,
     "TSiQ_a0FXVc": 1018,
     "SNwQkP-OJf0": 296,
     "xslPe5A2Dzc": 1176
