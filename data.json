@@ -1,10 +1,10 @@
 {
- "updated_at": "2026-12-29T00:27:54+03:00",
+ "updated_at": "2026-12-29T00:48:28+03:00",
  "source": "GitHub Actions — YouTube API",
  "youtube": {
   "subscribers": 139,
   "goal_subscribers": 1000,
-  "total_views": 36328,
+  "total_views": 36506,
   "goal_views": 25000,
   "total_likes": 859,
   "total_comments": 54,
@@ -19,8 +19,8 @@
     "views_mark": 9996,
     "published_at": "2026-12-18T08:42:02Z",
     "growth_24h": 5,
-    "vph": 39.8,
-    "outlier": 6.09
+    "vph": 39.7,
+    "outlier": 6.08
    },
    {
     "city": "الرياض",
@@ -32,7 +32,7 @@
     "published_at": "2026-12-18T08:15:25Z",
     "growth_24h": 8,
     "vph": 28.1,
-    "outlier": 4.32
+    "outlier": 4.31
    },
    {
     "city": "المدينة المنورة",
@@ -56,7 +56,7 @@
     "published_at": "2026-12-19T09:45:17Z",
     "growth_24h": 3,
     "vph": 5.6,
-    "outlier": 0.78
+    "outlier": 0.77
    },
    {
     "city": "خميس مشيط",
@@ -80,7 +80,7 @@
     "published_at": "2026-12-18T11:04:51Z",
     "growth_24h": 4,
     "vph": 5.1,
-    "outlier": 0.78
+    "outlier": 0.77
    },
    {
     "city": "العلا",
@@ -199,7 +199,7 @@
     "views_mark": 86,
     "published_at": "2026-12-23T09:45:03Z",
     "growth_24h": 8,
-    "vph": 0.9,
+    "vph": 0.8,
     "outlier": 0.07
    },
    {
@@ -229,14 +229,14 @@
    {
     "city": "الأحساء",
     "id": "TSiQ_a0FXVc",
-    "views": 1045,
+    "views": 1059,
     "likes": 26,
     "comments": 2,
     "views_mark": 970,
     "published_at": "2026-12-25T10:30:03Z",
-    "growth_24h": 52,
-    "vph": 12.6,
-    "outlier": 0.63
+    "growth_24h": 66,
+    "vph": 12.7,
+    "outlier": 0.64
    },
    {
     "city": "القطيف",
@@ -248,7 +248,7 @@
     "views_mark": 233,
     "published_at": "2026-12-26T16:45:27Z",
     "growth_24h": 77,
-    "vph": 6.2,
+    "vph": 6.1,
     "outlier": 0.2
    },
    {
@@ -261,21 +261,21 @@
     "views_mark": 1212,
     "published_at": "2026-12-27T16:45:37Z",
     "growth_24h": 361,
-    "vph": 42.6,
+    "vph": 42.1,
     "outlier": 0.74
    },
    {
     "city": "المدينة المنورة ٢",
     "id": "T6fjQW3gk5o",
     "title": "المدينة المنورة ٢ | بئر تروي الناس مجانًا من ١٤٠٠ سنة؟ 💧",
-    "views": 1129,
+    "views": 1166,
     "likes": 25,
     "comments": 1,
     "views_mark": 1129,
     "published_at": "2026-12-28T16:47:26Z",
     "growth_24h": null,
-    "vph": 241.5,
-    "outlier": 0.68
+    "vph": 232.4,
+    "outlier": 0.71
    }
   ],
   "next": {
@@ -5858,6 +5858,35 @@
     "SNwQkP-OJf0": 325,
     "xslPe5A2Dzc": 1222,
     "T6fjQW3gk5o": 1129
+   }
+  },
+  {
+   "t": "2026-12-29T00:48:28+03:00",
+   "subs": 139,
+   "views": 36506,
+   "eps": {
+    "Ixwk2FL60kw": 10052,
+    "SGbl689wejg": 7123,
+    "n92ZyajLqEI": 3844,
+    "hc1BZurOECQ": 1280,
+    "cO6x-VGAn9Q": 760,
+    "VqyP_tjvxF0": 1279,
+    "Xv6UJe9nz4I": 155,
+    "L4RAkPaUS3U": 435,
+    "yD0O3DseEns": 1448,
+    "By5CDHDFRE4": 1371,
+    "6ZE4VpM1goE": 80,
+    "y9tCiRjAZvc": 1403,
+    "zkckgAmNsU8": 111,
+    "U5ihJXYO86g": 1671,
+    "ATSIikGedCA": 144,
+    "_oqrBF8wJXY": 112,
+    "QxqWoMtGEyw": 1096,
+    "kgVMmivfTXg": 222,
+    "TSiQ_a0FXVc": 1059,
+    "SNwQkP-OJf0": 325,
+    "xslPe5A2Dzc": 1222,
+    "T6fjQW3gk5o": 1166
    }
   }
  ],
