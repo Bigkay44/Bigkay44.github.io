@@ -742,38 +742,38 @@
   "videos": [
    {
     "city": "حائل",
-    "views": 96,
-    "shares": 0,
+    "views": 101,
+    "shares": 1,
     "likes": 5
    },
    {
     "city": "الرياض",
-    "views": 9,
+    "views": 11,
     "shares": 9,
     "likes": 2
    },
    {
     "city": "مكة المكرمة",
-    "views": 6,
+    "views": 7,
     "shares": 6,
     "likes": 2
    },
    {
     "city": "المدينة المنورة",
-    "views": 5,
+    "views": 6,
     "shares": 0,
     "likes": 2
    },
    {
     "city": "العلا",
-    "views": 7,
+    "views": 8,
     "shares": 0,
     "likes": 2
    }
   ],
   "warmup": "جارية — إيقاف نشر مؤقت",
   "test": "بانتظار التحديد",
-  "checked_at": "2026-12-27T21:40:00+03:00",
+  "checked_at": "2026-12-28T09:40:00+03:00",
   "by": "سعود، مسؤول تيك توك"
  },
  "x": {
@@ -781,83 +781,83 @@
   "posts": [
    {
     "city": "الرياض",
-    "views": 94
-   },
-   {
-    "city": "مكة المكرمة",
     "views": 93
    },
    {
+    "city": "مكة المكرمة",
+    "views": 92
+   },
+   {
     "city": "المدينة المنورة",
-    "views": 100
+    "views": 99
    },
    {
     "city": "العلا",
-    "views": 85
+    "views": 84
    },
    {
     "city": "الطائف",
-    "views": 85
+    "views": 84
    },
    {
     "city": "حائل",
-    "views": 73
+    "views": 72
    },
    {
     "city": "جدة",
-    "views": 70
+    "views": 69
    },
    {
     "city": "أبها",
-    "views": 61
+    "views": 60
    },
    {
     "city": "خميس مشيط",
-    "views": 64
+    "views": 63
    },
    {
     "city": "رجال ألمع",
-    "views": 50
+    "views": 49
    },
    {
     "city": "النماص",
-    "views": 51
+    "views": 50
    },
    {
     "city": "تنومة",
-    "views": 40
+    "views": 39
    },
    {
     "city": "محايل عسير",
-    "views": 42
+    "views": 41
    },
    {
     "city": "الباحة",
-    "views": 33
+    "views": 32
    },
    {
     "city": "الخبر",
-    "views": 31
+    "views": 30
    },
    {
     "city": "الظهران",
-    "views": 23
+    "views": 22
    },
    {
     "city": "الدمام",
-    "views": 26
+    "views": 24
    },
    {
     "city": "الجبيل",
-    "views": 17
+    "views": 15
    },
    {
     "city": "الأحساء",
-    "views": 12
+    "views": 9
    }
   ],
   "next": "القطيف — اليوم الاثنين 13:00",
-  "checked_at": "2026-12-28T09:39:00+03:00",
+  "checked_at": "2026-12-28T04:36:00+03:00",
   "by": "فيصل، مراقب القناة"
  },
  "history": [
