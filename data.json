@@ -1,8 +1,8 @@
 {
- "updated_at": "2026-12-29T10:41:22+03:00",
+ "updated_at": "2026-12-29T10:42:45+03:00",
  "source": "GitHub Actions — YouTube API",
  "youtube": {
-  "subscribers": 140,
+  "subscribers": 141,
   "goal_subscribers": 1000,
   "total_views": 37160,
   "goal_views": 25000,
@@ -187,7 +187,7 @@
     "views_mark": 99,
     "published_at": "2026-12-22T16:45:10Z",
     "growth_24h": 10,
-    "vph": 1.0,
+    "vph": 0.9,
     "outlier": 0.09
    },
    {
@@ -274,7 +274,7 @@
     "views_mark": 1735,
     "published_at": "2026-12-28T16:47:26Z",
     "growth_24h": null,
-    "vph": 116.5,
+    "vph": 116.3,
     "outlier": 1.03
    }
   ],
@@ -285,6 +285,12 @@
  },
  "events_baseline": true,
  "events": [
+  {
+   "t": "2026-12-29T10:42:45+03:00",
+   "kind": "subs",
+   "cat": "win",
+   "text": "🎉 مشترك جديد! صار عدد المشتركين <b>141</b>"
+  },
   {
    "t": "2026-12-29T10:41:22+03:00",
    "kind": "like",
@@ -734,14 +740,6 @@
    "text": "📈 حلقة <b>مكة المكرمة ٢</b> زادت <b>129 مشاهدة</b> — وصلت 980.",
    "video_id": "xslPe5A2Dzc",
    "url": "https://www.youtube.com/watch?v=xslPe5A2Dzc"
-  },
-  {
-   "t": "2026-12-28T00:18:55+03:00",
-   "kind": "like",
-   "cat": "win",
-   "text": "❤️ إعجاب جديد على حلقة <b>القطيف</b>.",
-   "video_id": "SNwQkP-OJf0",
-   "url": "https://www.youtube.com/watch?v=SNwQkP-OJf0"
   }
  ],
  "tiktok": {
@@ -5723,6 +5721,35 @@
   {
    "t": "2026-12-29T10:41:22+03:00",
    "subs": 140,
+   "views": 37160,
+   "eps": {
+    "Ixwk2FL60kw": 10064,
+    "SGbl689wejg": 7132,
+    "n92ZyajLqEI": 3852,
+    "hc1BZurOECQ": 1286,
+    "cO6x-VGAn9Q": 768,
+    "VqyP_tjvxF0": 1287,
+    "Xv6UJe9nz4I": 164,
+    "L4RAkPaUS3U": 445,
+    "yD0O3DseEns": 1455,
+    "By5CDHDFRE4": 1380,
+    "6ZE4VpM1goE": 89,
+    "y9tCiRjAZvc": 1410,
+    "zkckgAmNsU8": 119,
+    "U5ihJXYO86g": 1677,
+    "ATSIikGedCA": 151,
+    "_oqrBF8wJXY": 124,
+    "QxqWoMtGEyw": 1105,
+    "kgVMmivfTXg": 230,
+    "TSiQ_a0FXVc": 1088,
+    "SNwQkP-OJf0": 333,
+    "xslPe5A2Dzc": 1242,
+    "T6fjQW3gk5o": 1735
+   }
+  },
+  {
+   "t": "2026-12-29T10:42:45+03:00",
+   "subs": 141,
    "views": 37160,
    "eps": {
     "Ixwk2FL60kw": 10064,
