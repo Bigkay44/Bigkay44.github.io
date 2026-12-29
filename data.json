@@ -1,10 +1,10 @@
 {
- "updated_at": "2026-12-29T22:20:05+03:00",
+ "updated_at": "2026-12-29T22:33:55+03:00",
  "source": "GitHub Actions — YouTube API",
  "youtube": {
   "subscribers": 155,
   "goal_subscribers": 1000,
-  "total_views": 39253,
+  "total_views": 39263,
   "goal_views": 25000,
   "total_likes": 928,
   "total_comments": 57,
@@ -19,7 +19,7 @@
     "views_mark": 9996,
     "published_at": "2026-12-18T08:42:02Z",
     "growth_24h": 15,
-    "vph": 36.7,
+    "vph": 36.6,
     "outlier": 5.9
    },
    {
@@ -56,7 +56,7 @@
     "published_at": "2026-12-19T09:45:17Z",
     "growth_24h": 8,
     "vph": 5.2,
-    "outlier": 0.76
+    "outlier": 0.75
    },
    {
     "city": "خميس مشيط",
@@ -109,12 +109,12 @@
    {
     "city": "جدة",
     "id": "yD0O3DseEns",
-    "views": 1458,
+    "views": 1457,
     "likes": 43,
     "comments": 1,
     "views_mark": 1368,
     "published_at": "2026-12-18T16:45:11Z",
-    "growth_24h": 10,
+    "growth_24h": 9,
     "vph": 5.5,
     "outlier": 0.85
    },
@@ -133,12 +133,12 @@
    {
     "city": "النماص",
     "id": "6ZE4VpM1goE",
-    "views": 91,
+    "views": 92,
     "likes": 6,
     "comments": 1,
     "views_mark": 1,
     "published_at": "2026-12-20T16:45:07Z",
-    "growth_24h": 11,
+    "growth_24h": 12,
     "vph": 0.4,
     "outlier": 0.05
    },
@@ -175,7 +175,7 @@
     "views_mark": 1581,
     "published_at": "2026-12-22T09:45:22Z",
     "growth_24h": 8,
-    "vph": 9.5,
+    "vph": 9.4,
     "outlier": 0.98
    },
    {
@@ -193,12 +193,12 @@
    {
     "city": "الظهران",
     "id": "_oqrBF8wJXY",
-    "views": 126,
+    "views": 127,
     "likes": 4,
     "comments": 1,
     "views_mark": 86,
     "published_at": "2026-12-23T09:45:03Z",
-    "growth_24h": 14,
+    "growth_24h": 15,
     "vph": 0.8,
     "outlier": 0.07
    },
@@ -211,7 +211,7 @@
     "views_mark": 1087,
     "published_at": "2026-12-23T16:45:19Z",
     "growth_24h": 14,
-    "vph": 7.6,
+    "vph": 7.5,
     "outlier": 0.65
    },
    {
@@ -255,39 +255,39 @@
     "city": "مكة المكرمة ٢",
     "id": "xslPe5A2Dzc",
     "title": "مكة المكرمة ٢ 🕋 | ثوب الكعبة يُطرّز بخيوط الذهب… كم شهر ياخذ؟ 🧵",
-    "views": 1285,
+    "views": 1295,
     "likes": 26,
     "comments": 2,
     "views_mark": 1212,
     "published_at": "2026-12-27T16:45:37Z",
-    "growth_24h": 66,
-    "vph": 25.4,
-    "outlier": 0.75
+    "growth_24h": 76,
+    "vph": 25.5,
+    "outlier": 0.76
    },
    {
     "city": "المدينة المنورة ٢",
     "id": "T6fjQW3gk5o",
     "title": "المدينة المنورة ٢ | بئر تروي الناس مجانًا من ١٤٠٠ سنة؟ 💧",
-    "views": 3708,
+    "views": 3712,
     "likes": 90,
     "comments": 2,
     "views_mark": 3704,
     "published_at": "2026-12-28T16:47:26Z",
-    "growth_24h": 3046,
-    "vph": 139.7,
-    "outlier": 2.17
+    "growth_24h": 3050,
+    "vph": 138.6,
+    "outlier": 2.18
    },
    {
     "city": "الرياض ٢",
     "id": "YyNlJqzOzU8",
     "title": "الرياض ٢ | واقفين على حافة العالم… وش تحتنا؟ 😱",
-    "views": 1,
+    "views": 4,
     "likes": 0,
     "comments": 1,
     "views_mark": 1,
     "published_at": "2026-12-29T16:43:24Z",
     "growth_24h": null,
-    "vph": 0.4,
+    "vph": 1.4,
     "outlier": 0.0
    }
   ],
@@ -4890,6 +4890,36 @@
     "xslPe5A2Dzc": 1285,
     "T6fjQW3gk5o": 3708,
     "YyNlJqzOzU8": 1
+   }
+  },
+  {
+   "t": "2026-12-29T22:33:55+03:00",
+   "subs": 155,
+   "views": 39263,
+   "eps": {
+    "Ixwk2FL60kw": 10067,
+    "SGbl689wejg": 7135,
+    "n92ZyajLqEI": 3855,
+    "hc1BZurOECQ": 1288,
+    "cO6x-VGAn9Q": 770,
+    "VqyP_tjvxF0": 1290,
+    "Xv6UJe9nz4I": 166,
+    "L4RAkPaUS3U": 447,
+    "yD0O3DseEns": 1457,
+    "By5CDHDFRE4": 1384,
+    "6ZE4VpM1goE": 92,
+    "y9tCiRjAZvc": 1412,
+    "zkckgAmNsU8": 127,
+    "U5ihJXYO86g": 1679,
+    "ATSIikGedCA": 153,
+    "_oqrBF8wJXY": 127,
+    "QxqWoMtGEyw": 1107,
+    "kgVMmivfTXg": 232,
+    "TSiQ_a0FXVc": 1109,
+    "SNwQkP-OJf0": 336,
+    "xslPe5A2Dzc": 1295,
+    "T6fjQW3gk5o": 3712,
+    "YyNlJqzOzU8": 4
    }
   }
  ],
