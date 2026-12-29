@@ -1,10 +1,10 @@
 {
- "updated_at": "2026-12-29T02:58:09+03:00",
+ "updated_at": "2026-12-29T03:34:03+03:00",
  "source": "GitHub Actions — YouTube API",
  "youtube": {
   "subscribers": 140,
   "goal_subscribers": 1000,
-  "total_views": 36685,
+  "total_views": 36711,
   "goal_views": 25000,
   "total_likes": 864,
   "total_comments": 54,
@@ -13,13 +13,13 @@
    {
     "city": "مكة المكرمة",
     "id": "Ixwk2FL60kw",
-    "views": 10052,
+    "views": 10061,
     "likes": 187,
     "comments": 12,
     "views_mark": 9996,
     "published_at": "2026-12-18T08:42:02Z",
-    "growth_24h": 5,
-    "vph": 39.4,
+    "growth_24h": 14,
+    "vph": 39.3,
     "outlier": 6.03
    },
    {
@@ -31,8 +31,8 @@
     "views_mark": 7101,
     "published_at": "2026-12-18T08:15:25Z",
     "growth_24h": 14,
-    "vph": 27.9,
-    "outlier": 4.28
+    "vph": 27.8,
+    "outlier": 4.27
    },
    {
     "city": "المدينة المنورة",
@@ -49,62 +49,62 @@
    {
     "city": "أبها",
     "id": "hc1BZurOECQ",
-    "views": 1280,
+    "views": 1284,
     "likes": 38,
     "comments": 5,
     "views_mark": 1203,
     "published_at": "2026-12-19T09:45:17Z",
-    "growth_24h": 2,
+    "growth_24h": 6,
     "vph": 5.6,
     "outlier": 0.77
    },
    {
     "city": "خميس مشيط",
     "id": "cO6x-VGAn9Q",
-    "views": 766,
+    "views": 765,
     "likes": 13,
     "comments": 0,
     "views_mark": 703,
     "published_at": "2026-12-19T16:45:38Z",
-    "growth_24h": 10,
+    "growth_24h": 9,
     "vph": 3.4,
     "outlier": 0.46
    },
    {
     "city": "حائل",
     "id": "VqyP_tjvxF0",
-    "views": 1286,
+    "views": 1284,
     "likes": 43,
     "comments": 4,
     "views_mark": 1202,
     "published_at": "2026-12-18T11:04:51Z",
-    "growth_24h": 10,
+    "growth_24h": 8,
     "vph": 5.1,
     "outlier": 0.77
    },
    {
     "city": "العلا",
     "id": "Xv6UJe9nz4I",
-    "views": 163,
+    "views": 161,
     "likes": 11,
     "comments": 0,
     "views_mark": 79,
     "published_at": "2026-12-18T09:12:27Z",
-    "growth_24h": 10,
+    "growth_24h": 8,
     "vph": 0.6,
     "outlier": 0.1
    },
    {
     "city": "الطائف",
     "id": "L4RAkPaUS3U",
-    "views": 435,
+    "views": 442,
     "likes": 14,
     "comments": 1,
     "views_mark": 367,
     "published_at": "2026-12-18T09:56:07Z",
-    "growth_24h": 4,
+    "growth_24h": 11,
     "vph": 1.7,
-    "outlier": 0.26
+    "outlier": 0.27
    },
    {
     "city": "جدة",
@@ -121,133 +121,133 @@
    {
     "city": "رجال ألمع",
     "id": "By5CDHDFRE4",
-    "views": 1371,
+    "views": 1372,
     "likes": 21,
     "comments": 0,
     "views_mark": 1368,
     "published_at": "2026-12-20T09:45:34Z",
-    "growth_24h": 5,
+    "growth_24h": 6,
     "vph": 6.6,
     "outlier": 0.82
    },
    {
     "city": "النماص",
     "id": "6ZE4VpM1goE",
-    "views": 87,
+    "views": 86,
     "likes": 6,
     "comments": 1,
     "views_mark": 1,
     "published_at": "2026-12-20T16:45:07Z",
-    "growth_24h": 11,
+    "growth_24h": 10,
     "vph": 0.4,
     "outlier": 0.05
    },
    {
     "city": "تنومة",
     "id": "y9tCiRjAZvc",
-    "views": 1409,
+    "views": 1408,
     "likes": 34,
     "comments": 1,
     "views_mark": 1318,
     "published_at": "2026-12-21T09:45:27Z",
-    "growth_24h": 11,
+    "growth_24h": 10,
     "vph": 7.7,
-    "outlier": 0.85
+    "outlier": 0.84
    },
    {
     "city": "محايل عسير",
     "id": "zkckgAmNsU8",
-    "views": 111,
+    "views": 117,
     "likes": 8,
     "comments": 2,
     "views_mark": 109,
     "published_at": "2026-12-21T17:33:58Z",
-    "growth_24h": 10,
-    "vph": 0.6,
+    "growth_24h": 16,
+    "vph": 0.7,
     "outlier": 0.07
    },
    {
     "city": "الباحة",
     "id": "U5ihJXYO86g",
-    "views": 1676,
+    "views": 1675,
     "likes": 58,
     "comments": 2,
     "views_mark": 1581,
     "published_at": "2026-12-22T09:45:22Z",
-    "growth_24h": 10,
-    "vph": 10.6,
-    "outlier": 1.01
+    "growth_24h": 9,
+    "vph": 10.5,
+    "outlier": 1.0
    },
    {
     "city": "الخبر",
     "id": "ATSIikGedCA",
-    "views": 144,
+    "views": 149,
     "likes": 8,
     "comments": 3,
     "views_mark": 99,
     "published_at": "2026-12-22T16:45:10Z",
-    "growth_24h": 6,
+    "growth_24h": 11,
     "vph": 1.0,
     "outlier": 0.09
    },
    {
     "city": "الظهران",
     "id": "_oqrBF8wJXY",
-    "views": 123,
+    "views": 122,
     "likes": 4,
     "comments": 1,
     "views_mark": 86,
     "published_at": "2026-12-23T09:45:03Z",
-    "growth_24h": 17,
+    "growth_24h": 16,
     "vph": 0.9,
     "outlier": 0.07
    },
    {
     "city": "الدمام",
     "id": "QxqWoMtGEyw",
-    "views": 1103,
+    "views": 1102,
     "likes": 25,
     "comments": 1,
     "views_mark": 1087,
     "published_at": "2026-12-23T16:45:19Z",
-    "growth_24h": 16,
-    "vph": 8.7,
+    "growth_24h": 15,
+    "vph": 8.6,
     "outlier": 0.66
    },
    {
     "city": "الجبيل",
     "id": "kgVMmivfTXg",
-    "views": 222,
+    "views": 227,
     "likes": 5,
     "comments": 2,
     "views_mark": 161,
     "published_at": "2026-12-24T16:45:07Z",
-    "growth_24h": 4,
+    "growth_24h": 9,
     "vph": 2.2,
-    "outlier": 0.13
+    "outlier": 0.14
    },
    {
     "city": "الأحساء",
     "id": "TSiQ_a0FXVc",
-    "views": 1083,
+    "views": 1071,
     "likes": 26,
     "comments": 2,
     "views_mark": 1071,
     "published_at": "2026-12-25T10:30:03Z",
-    "growth_24h": 78,
-    "vph": 12.7,
-    "outlier": 0.65
+    "growth_24h": 66,
+    "vph": 12.4,
+    "outlier": 0.64
    },
    {
     "city": "القطيف",
     "id": "SNwQkP-OJf0",
     "title": "القطيف | قرقور يصيد السمك لحاله؟ 🐟",
-    "views": 325,
+    "views": 331,
     "likes": 11,
     "comments": 1,
     "views_mark": 233,
     "published_at": "2026-12-26T16:45:27Z",
-    "growth_24h": 66,
+    "growth_24h": 72,
     "vph": 5.9,
     "outlier": 0.2
    },
@@ -255,27 +255,27 @@
     "city": "مكة المكرمة ٢",
     "id": "xslPe5A2Dzc",
     "title": "مكة المكرمة ٢ 🕋 | ثوب الكعبة يُطرّز بخيوط الذهب… كم شهر ياخذ؟ 🧵",
-    "views": 1238,
+    "views": 1230,
     "likes": 24,
     "comments": 1,
     "views_mark": 1212,
     "published_at": "2026-12-27T16:45:37Z",
-    "growth_24h": 99,
-    "vph": 39.7,
+    "growth_24h": 91,
+    "vph": 38.7,
     "outlier": 0.74
    },
    {
     "city": "المدينة المنورة ٢",
     "id": "T6fjQW3gk5o",
     "title": "المدينة المنورة ٢ | بئر تروي الناس مجانًا من ١٤٠٠ سنة؟ 💧",
-    "views": 1349,
+    "views": 1375,
     "likes": 30,
     "comments": 1,
     "views_mark": 1349,
     "published_at": "2026-12-28T16:47:26Z",
     "growth_24h": null,
-    "vph": 187.9,
-    "outlier": 0.81
+    "vph": 176.8,
+    "outlier": 0.82
    }
   ],
   "next": {
@@ -924,24 +924,6 @@
     "yD0O3DseEns": 1361,
     "By5CDHDFRE4": 983,
     "6ZE4VpM1goE": 31
-   }
-  },
-  {
-   "t": "2026-12-22T01:27:02+03:00",
-   "subs": 107,
-   "views": 26790,
-   "eps": {
-    "Ixwk2FL60kw": 8979,
-    "SGbl689wejg": 6821,
-    "n92ZyajLqEI": 3718,
-    "hc1BZurOECQ": 1218,
-    "cO6x-VGAn9Q": 721,
-    "VqyP_tjvxF0": 1228,
-    "Xv6UJe9nz4I": 110,
-    "L4RAkPaUS3U": 379,
-    "yD0O3DseEns": 1361,
-    "By5CDHDFRE4": 983,
-    "6ZE4VpM1goE": 37
    }
   },
   {
@@ -5842,6 +5824,35 @@
     "SNwQkP-OJf0": 325,
     "xslPe5A2Dzc": 1238,
     "T6fjQW3gk5o": 1349
+   }
+  },
+  {
+   "t": "2026-12-29T03:34:03+03:00",
+   "subs": 140,
+   "views": 36711,
+   "eps": {
+    "Ixwk2FL60kw": 10061,
+    "SGbl689wejg": 7129,
+    "n92ZyajLqEI": 3849,
+    "hc1BZurOECQ": 1284,
+    "cO6x-VGAn9Q": 765,
+    "VqyP_tjvxF0": 1284,
+    "Xv6UJe9nz4I": 161,
+    "L4RAkPaUS3U": 442,
+    "yD0O3DseEns": 1453,
+    "By5CDHDFRE4": 1372,
+    "6ZE4VpM1goE": 86,
+    "y9tCiRjAZvc": 1408,
+    "zkckgAmNsU8": 117,
+    "U5ihJXYO86g": 1675,
+    "ATSIikGedCA": 149,
+    "_oqrBF8wJXY": 122,
+    "QxqWoMtGEyw": 1102,
+    "kgVMmivfTXg": 227,
+    "TSiQ_a0FXVc": 1071,
+    "SNwQkP-OJf0": 331,
+    "xslPe5A2Dzc": 1230,
+    "T6fjQW3gk5o": 1375
    }
   }
  ],
