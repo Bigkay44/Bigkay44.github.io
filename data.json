@@ -1,24 +1,24 @@
 {
- "updated_at": "2026-12-30T21:01:33+03:00",
+ "updated_at": "2026-12-30T21:06:13+03:00",
  "source": "GitHub Actions — YouTube API",
  "youtube": {
-  "subscribers": 157,
+  "subscribers": 158,
   "goal_subscribers": 1000,
-  "total_views": 39646,
+  "total_views": 39672,
   "goal_views": 25000,
-  "total_likes": 939,
+  "total_likes": 940,
   "total_comments": 58,
   "growth_today": 817,
   "episodes": [
    {
     "city": "مكة المكرمة",
     "id": "Ixwk2FL60kw",
-    "views": 10070,
+    "views": 10072,
     "likes": 187,
     "comments": 12,
     "views_mark": 9996,
     "published_at": "2026-12-18T08:42:02Z",
-    "growth_24h": 3,
+    "growth_24h": 5,
     "vph": 33.9,
     "outlier": 6.1
    },
@@ -32,17 +32,17 @@
     "published_at": "2026-12-18T08:15:25Z",
     "growth_24h": 4,
     "vph": 24.0,
-    "outlier": 4.33
+    "outlier": 4.32
    },
    {
     "city": "المدينة المنورة",
     "id": "n92ZyajLqEI",
-    "views": 3858,
+    "views": 3859,
     "likes": 139,
     "comments": 2,
     "views_mark": 3819,
     "published_at": "2026-12-18T08:56:49Z",
-    "growth_24h": 3,
+    "growth_24h": 4,
     "vph": 13.0,
     "outlier": 2.34
    },
@@ -80,29 +80,29 @@
     "published_at": "2026-12-18T11:04:51Z",
     "growth_24h": 6,
     "vph": 4.4,
-    "outlier": 0.79
+    "outlier": 0.78
    },
    {
     "city": "العلا",
     "id": "Xv6UJe9nz4I",
-    "views": 174,
+    "views": 177,
     "likes": 11,
     "comments": 0,
     "views_mark": 79,
     "published_at": "2026-12-18T09:12:27Z",
-    "growth_24h": 8,
+    "growth_24h": 11,
     "vph": 0.6,
     "outlier": 0.11
    },
    {
     "city": "الطائف",
     "id": "L4RAkPaUS3U",
-    "views": 455,
+    "views": 458,
     "likes": 14,
     "comments": 1,
     "views_mark": 367,
     "published_at": "2026-12-18T09:56:07Z",
-    "growth_24h": 8,
+    "growth_24h": 11,
     "vph": 1.5,
     "outlier": 0.28
    },
@@ -169,12 +169,12 @@
    {
     "city": "الباحة",
     "id": "U5ihJXYO86g",
-    "views": 1687,
+    "views": 1688,
     "likes": 58,
     "comments": 2,
     "views_mark": 1681,
     "published_at": "2026-12-22T09:45:22Z",
-    "growth_24h": 8,
+    "growth_24h": 9,
     "vph": 8.4,
     "outlier": 1.02
    },
@@ -217,24 +217,24 @@
    {
     "city": "الجبيل",
     "id": "kgVMmivfTXg",
-    "views": 239,
+    "views": 240,
     "likes": 5,
     "comments": 2,
     "views_mark": 161,
     "published_at": "2026-12-24T16:45:07Z",
-    "growth_24h": 7,
-    "vph": 1.6,
-    "outlier": 0.14
+    "growth_24h": 8,
+    "vph": 1.7,
+    "outlier": 0.15
    },
    {
     "city": "الأحساء",
     "id": "TSiQ_a0FXVc",
-    "views": 1112,
+    "views": 1114,
     "likes": 27,
     "comments": 2,
     "views_mark": 1108,
     "published_at": "2026-12-25T10:30:03Z",
-    "growth_24h": 3,
+    "growth_24h": 5,
     "vph": 8.7,
     "outlier": 0.67
    },
@@ -268,13 +268,13 @@
     "city": "المدينة المنورة ٢",
     "id": "T6fjQW3gk5o",
     "title": "المدينة المنورة ٢ | بئر تروي الناس مجانًا من ١٤٠٠ سنة؟ 💧",
-    "views": 3721,
+    "views": 3723,
     "likes": 90,
     "comments": 2,
     "views_mark": 3704,
     "published_at": "2026-12-28T16:47:26Z",
-    "growth_24h": 12,
-    "vph": 75.6,
+    "growth_24h": 14,
+    "vph": 75.5,
     "outlier": 2.25
    },
    {
@@ -294,14 +294,14 @@
     "city": "جدة ٢",
     "id": "RJXYDrqFEHQ",
     "title": "جدة ٢ | نزلنا تحت بحر جدة… وقابلنا قرش! 🦈",
-    "views": 126,
-    "likes": 3,
+    "views": 145,
+    "likes": 4,
     "comments": 1,
     "views_mark": 51,
     "published_at": "2026-12-30T16:43:49Z",
     "growth_24h": null,
-    "vph": 97.2,
-    "outlier": 0.08
+    "vph": 105.6,
+    "outlier": 0.09
    }
   ],
   "next": {
@@ -311,6 +311,20 @@
  },
  "events_baseline": true,
  "events": [
+  {
+   "t": "2026-12-30T21:06:13+03:00",
+   "kind": "subs",
+   "cat": "win",
+   "text": "🎉 مشترك جديد! صار عدد المشتركين <b>158</b>"
+  },
+  {
+   "t": "2026-12-30T21:06:13+03:00",
+   "kind": "like",
+   "cat": "win",
+   "text": "❤️ إعجاب جديد على حلقة <b>جدة ٢</b>.",
+   "video_id": "RJXYDrqFEHQ",
+   "url": "https://www.youtube.com/watch?v=RJXYDrqFEHQ"
+  },
   {
    "t": "2026-12-30T21:01:33+03:00",
    "kind": "like",
@@ -756,22 +770,6 @@
    "kind": "views",
    "cat": "win",
    "text": "📈 حلقة <b>مكة المكرمة ٢</b> زادت <b>133 مشاهدة</b> — وصلت 851.",
-   "video_id": "xslPe5A2Dzc",
-   "url": "https://www.youtube.com/watch?v=xslPe5A2Dzc"
-  },
-  {
-   "t": "2026-12-28T00:18:55+03:00",
-   "kind": "like",
-   "cat": "win",
-   "text": "❤️ إعجاب جديد على حلقة <b>مكة المكرمة ٢</b>.",
-   "video_id": "xslPe5A2Dzc",
-   "url": "https://www.youtube.com/watch?v=xslPe5A2Dzc"
-  },
-  {
-   "t": "2026-12-27T23:52:51+03:00",
-   "kind": "like",
-   "cat": "win",
-   "text": "❤️ إعجاب جديد على حلقة <b>مكة المكرمة ٢</b>.",
    "video_id": "xslPe5A2Dzc",
    "url": "https://www.youtube.com/watch?v=xslPe5A2Dzc"
   }
@@ -5320,6 +5318,37 @@
     "T6fjQW3gk5o": 3721,
     "YyNlJqzOzU8": 13,
     "RJXYDrqFEHQ": 126
+   }
+  },
+  {
+   "t": "2026-12-30T21:06:13+03:00",
+   "subs": 158,
+   "views": 39672,
+   "eps": {
+    "Ixwk2FL60kw": 10072,
+    "SGbl689wejg": 7139,
+    "n92ZyajLqEI": 3859,
+    "hc1BZurOECQ": 1292,
+    "cO6x-VGAn9Q": 776,
+    "VqyP_tjvxF0": 1296,
+    "Xv6UJe9nz4I": 177,
+    "L4RAkPaUS3U": 458,
+    "yD0O3DseEns": 1466,
+    "By5CDHDFRE4": 1388,
+    "6ZE4VpM1goE": 102,
+    "y9tCiRjAZvc": 1416,
+    "zkckgAmNsU8": 145,
+    "U5ihJXYO86g": 1688,
+    "ATSIikGedCA": 161,
+    "_oqrBF8wJXY": 138,
+    "QxqWoMtGEyw": 1115,
+    "kgVMmivfTXg": 240,
+    "TSiQ_a0FXVc": 1114,
+    "SNwQkP-OJf0": 340,
+    "xslPe5A2Dzc": 1381,
+    "T6fjQW3gk5o": 3723,
+    "YyNlJqzOzU8": 13,
+    "RJXYDrqFEHQ": 145
    }
   }
  ],
