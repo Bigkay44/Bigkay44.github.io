@@ -1,10 +1,10 @@
 {
- "updated_at": "2026-12-30T09:16:32+03:00",
+ "updated_at": "2026-12-30T09:28:23+03:00",
  "source": "GitHub Actions — YouTube API",
  "youtube": {
   "subscribers": 155,
   "goal_subscribers": 1000,
-  "total_views": 39383,
+  "total_views": 39384,
   "goal_views": 25000,
   "total_likes": 928,
   "total_comments": 57,
@@ -19,7 +19,7 @@
     "views_mark": 9996,
     "published_at": "2026-12-18T08:42:02Z",
     "growth_24h": 17,
-    "vph": 35.3,
+    "vph": 35.2,
     "outlier": 5.88
    },
    {
@@ -31,7 +31,7 @@
     "views_mark": 7101,
     "published_at": "2026-12-18T08:15:25Z",
     "growth_24h": 14,
-    "vph": 25.0,
+    "vph": 24.9,
     "outlier": 4.17
    },
    {
@@ -55,7 +55,7 @@
     "views_mark": 1203,
     "published_at": "2026-12-19T09:45:17Z",
     "growth_24h": 10,
-    "vph": 5.0,
+    "vph": 4.9,
     "outlier": 0.75
    },
    {
@@ -73,12 +73,12 @@
    {
     "city": "حائل",
     "id": "VqyP_tjvxF0",
-    "views": 1294,
+    "views": 1293,
     "likes": 43,
     "comments": 4,
     "views_mark": 1202,
     "published_at": "2026-12-18T11:04:51Z",
-    "growth_24h": 15,
+    "growth_24h": 14,
     "vph": 4.6,
     "outlier": 0.76
    },
@@ -151,7 +151,7 @@
     "views_mark": 1318,
     "published_at": "2026-12-21T09:45:27Z",
     "growth_24h": 11,
-    "vph": 6.7,
+    "vph": 6.6,
     "outlier": 0.83
    },
    {
@@ -223,7 +223,7 @@
     "views_mark": 161,
     "published_at": "2026-12-24T16:45:07Z",
     "growth_24h": 12,
-    "vph": 1.8,
+    "vph": 1.7,
     "outlier": 0.14
    },
    {
@@ -248,20 +248,20 @@
     "views_mark": 335,
     "published_at": "2026-12-26T16:45:27Z",
     "growth_24h": 13,
-    "vph": 4.0,
+    "vph": 3.9,
     "outlier": 0.2
    },
    {
     "city": "مكة المكرمة ٢",
     "id": "xslPe5A2Dzc",
     "title": "مكة المكرمة ٢ 🕋 | ثوب الكعبة يُطرّز بخيوط الذهب… كم شهر ياخذ؟ 🧵",
-    "views": 1339,
+    "views": 1340,
     "likes": 26,
     "comments": 2,
     "views_mark": 1317,
     "published_at": "2026-12-27T16:45:37Z",
-    "growth_24h": 117,
-    "vph": 21.8,
+    "growth_24h": 118,
+    "vph": 21.7,
     "outlier": 0.78
    },
    {
@@ -274,7 +274,7 @@
     "views_mark": 3704,
     "published_at": "2026-12-28T16:47:26Z",
     "growth_24h": 2590,
-    "vph": 99.2,
+    "vph": 98.7,
     "outlier": 2.17
    },
    {
@@ -965,28 +965,6 @@
     "yD0O3DseEns": 1387,
     "By5CDHDFRE4": 1328,
     "6ZE4VpM1goE": 47
-   }
-  },
-  {
-   "t": "2026-12-23T08:34:43+03:00",
-   "subs": 116,
-   "views": 29193,
-   "eps": {
-    "Ixwk2FL60kw": 9005,
-    "SGbl689wejg": 6906,
-    "n92ZyajLqEI": 3799,
-    "hc1BZurOECQ": 1244,
-    "cO6x-VGAn9Q": 729,
-    "VqyP_tjvxF0": 1245,
-    "Xv6UJe9nz4I": 119,
-    "L4RAkPaUS3U": 398,
-    "yD0O3DseEns": 1390,
-    "By5CDHDFRE4": 1331,
-    "6ZE4VpM1goE": 52,
-    "y9tCiRjAZvc": 1348,
-    "zkckgAmNsU8": 34,
-    "U5ihJXYO86g": 1478,
-    "ATSIikGedCA": 99
    }
   },
   {
@@ -5475,6 +5453,36 @@
     "TSiQ_a0FXVc": 1111,
     "SNwQkP-OJf0": 338,
     "xslPe5A2Dzc": 1339,
+    "T6fjQW3gk5o": 3719,
+    "YyNlJqzOzU8": 4
+   }
+  },
+  {
+   "t": "2026-12-30T09:28:23+03:00",
+   "subs": 155,
+   "views": 39384,
+   "eps": {
+    "Ixwk2FL60kw": 10069,
+    "SGbl689wejg": 7137,
+    "n92ZyajLqEI": 3857,
+    "hc1BZurOECQ": 1290,
+    "cO6x-VGAn9Q": 773,
+    "VqyP_tjvxF0": 1293,
+    "Xv6UJe9nz4I": 169,
+    "L4RAkPaUS3U": 450,
+    "yD0O3DseEns": 1460,
+    "By5CDHDFRE4": 1386,
+    "6ZE4VpM1goE": 100,
+    "y9tCiRjAZvc": 1414,
+    "zkckgAmNsU8": 137,
+    "U5ihJXYO86g": 1681,
+    "ATSIikGedCA": 155,
+    "_oqrBF8wJXY": 130,
+    "QxqWoMtGEyw": 1109,
+    "kgVMmivfTXg": 234,
+    "TSiQ_a0FXVc": 1111,
+    "SNwQkP-OJf0": 338,
+    "xslPe5A2Dzc": 1340,
     "T6fjQW3gk5o": 3719,
     "YyNlJqzOzU8": 4
    }
