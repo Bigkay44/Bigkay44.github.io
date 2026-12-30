@@ -1,12 +1,12 @@
 {
- "updated_at": "2026-12-30T23:57:28+03:00",
+ "updated_at": "2026-12-31T00:10:38+03:00",
  "source": "GitHub Actions — YouTube API",
  "youtube": {
   "subscribers": 165,
   "goal_subscribers": 1000,
-  "total_views": 40394,
+  "total_views": 40377,
   "goal_views": 25000,
-  "total_likes": 971,
+  "total_likes": 972,
   "total_comments": 58,
   "growth_today": 817,
   "episodes": [
@@ -32,17 +32,17 @@
     "published_at": "2026-12-18T08:15:25Z",
     "growth_24h": 3,
     "vph": 23.7,
-    "outlier": 4.24
+    "outlier": 4.25
    },
    {
     "city": "المدينة المنورة",
     "id": "n92ZyajLqEI",
-    "views": 3862,
+    "views": 3859,
     "likes": 139,
     "comments": 2,
     "views_mark": 3819,
     "published_at": "2026-12-18T08:56:49Z",
-    "growth_24h": 6,
+    "growth_24h": 3,
     "vph": 12.9,
     "outlier": 2.3
    },
@@ -61,12 +61,12 @@
    {
     "city": "خميس مشيط",
     "id": "cO6x-VGAn9Q",
-    "views": 778,
+    "views": 777,
     "likes": 13,
     "comments": 0,
     "views_mark": 703,
     "published_at": "2026-12-19T16:45:38Z",
-    "growth_24h": 8,
+    "growth_24h": 7,
     "vph": 2.9,
     "outlier": 0.46
    },
@@ -79,18 +79,18 @@
     "views_mark": 1202,
     "published_at": "2026-12-18T11:04:51Z",
     "growth_24h": 5,
-    "vph": 4.4,
+    "vph": 4.3,
     "outlier": 0.77
    },
    {
     "city": "العلا",
     "id": "Xv6UJe9nz4I",
-    "views": 179,
+    "views": 177,
     "likes": 11,
     "comments": 0,
     "views_mark": 179,
     "published_at": "2026-12-18T09:12:27Z",
-    "growth_24h": 11,
+    "growth_24h": 9,
     "vph": 0.6,
     "outlier": 0.11
    },
@@ -145,12 +145,12 @@
    {
     "city": "تنومة",
     "id": "y9tCiRjAZvc",
-    "views": 1417,
+    "views": 1416,
     "likes": 34,
     "comments": 1,
     "views_mark": 1422,
     "published_at": "2026-12-21T09:45:27Z",
-    "growth_24h": 4,
+    "growth_24h": 3,
     "vph": 6.2,
     "outlier": 0.84
    },
@@ -169,14 +169,14 @@
    {
     "city": "الباحة",
     "id": "U5ihJXYO86g",
-    "views": 1688,
+    "views": 1690,
     "likes": 58,
     "comments": 2,
     "views_mark": 1681,
     "published_at": "2026-12-22T09:45:22Z",
-    "growth_24h": 8,
+    "growth_24h": 10,
     "vph": 8.3,
-    "outlier": 1.0
+    "outlier": 1.01
    },
    {
     "city": "الخبر",
@@ -193,12 +193,12 @@
    {
     "city": "الظهران",
     "id": "_oqrBF8wJXY",
-    "views": 139,
+    "views": 138,
     "likes": 4,
     "comments": 1,
     "views_mark": 86,
     "published_at": "2026-12-23T09:45:03Z",
-    "growth_24h": 11,
+    "growth_24h": 10,
     "vph": 0.8,
     "outlier": 0.08
    },
@@ -255,13 +255,13 @@
     "city": "مكة المكرمة ٢",
     "id": "xslPe5A2Dzc",
     "title": "مكة المكرمة ٢ 🕋 | ثوب الكعبة يُطرّز بخيوط الذهب… كم شهر ياخذ؟ 🧵",
-    "views": 1397,
+    "views": 1391,
     "likes": 33,
     "comments": 2,
     "views_mark": 1317,
     "published_at": "2026-12-27T16:45:37Z",
-    "growth_24h": 77,
-    "vph": 18.3,
+    "growth_24h": 71,
+    "vph": 18.2,
     "outlier": 0.83
    },
    {
@@ -274,20 +274,20 @@
     "views_mark": 3704,
     "published_at": "2026-12-28T16:47:26Z",
     "growth_24h": 12,
-    "vph": 71.4,
-    "outlier": 2.21
+    "vph": 71.1,
+    "outlier": 2.22
    },
    {
     "city": "الرياض ٢",
     "id": "YyNlJqzOzU8",
     "title": "الرياض ٢ | واقفين على حافة العالم… وش تحتنا؟ 😱",
-    "views": 18,
+    "views": 14,
     "likes": 1,
     "comments": 1,
     "views_mark": 1,
     "published_at": "2026-12-29T16:43:24Z",
-    "growth_24h": 14,
-    "vph": 0.6,
+    "growth_24h": 10,
+    "vph": 0.5,
     "outlier": 0.01
    },
    {
@@ -295,12 +295,12 @@
     "id": "RJXYDrqFEHQ",
     "title": "جدة ٢ | نزلنا تحت بحر جدة… وقابلنا قرش! 🦈",
     "views": 818,
-    "likes": 35,
+    "likes": 36,
     "comments": 1,
     "views_mark": 721,
     "published_at": "2026-12-30T16:43:49Z",
     "growth_24h": null,
-    "vph": 193.5,
+    "vph": 183.9,
     "outlier": 0.49
    }
   ],
@@ -311,6 +311,14 @@
  },
  "events_baseline": true,
  "events": [
+  {
+   "t": "2026-12-31T00:10:38+03:00",
+   "kind": "like",
+   "cat": "win",
+   "text": "❤️ إعجاب جديد على حلقة <b>جدة ٢</b>.",
+   "video_id": "RJXYDrqFEHQ",
+   "url": "https://www.youtube.com/watch?v=RJXYDrqFEHQ"
+  },
   {
    "t": "2026-12-30T23:57:28+03:00",
    "kind": "views",
@@ -758,14 +766,6 @@
    "kind": "subs",
    "cat": "win",
    "text": "🎉 مشترك جديد! صار عدد المشتركين <b>135</b>"
-  },
-  {
-   "t": "2026-12-28T20:34:34+03:00",
-   "kind": "like",
-   "cat": "win",
-   "text": "❤️ إعجاب جديد على حلقة <b>المدينة المنورة ٢</b>.",
-   "video_id": "T6fjQW3gk5o",
-   "url": "https://www.youtube.com/watch?v=T6fjQW3gk5o"
   }
  ],
  "tiktok": {
@@ -4167,36 +4167,6 @@
    }
   },
   {
-   "t": "2026-12-29T23:48:52+03:00",
-   "subs": 155,
-   "views": 39320,
-   "eps": {
-    "Ixwk2FL60kw": 10068,
-    "SGbl689wejg": 7136,
-    "n92ZyajLqEI": 3856,
-    "hc1BZurOECQ": 1289,
-    "cO6x-VGAn9Q": 770,
-    "VqyP_tjvxF0": 1291,
-    "Xv6UJe9nz4I": 168,
-    "L4RAkPaUS3U": 449,
-    "yD0O3DseEns": 1459,
-    "By5CDHDFRE4": 1385,
-    "6ZE4VpM1goE": 99,
-    "y9tCiRjAZvc": 1413,
-    "zkckgAmNsU8": 135,
-    "U5ihJXYO86g": 1680,
-    "ATSIikGedCA": 154,
-    "_oqrBF8wJXY": 128,
-    "QxqWoMtGEyw": 1108,
-    "kgVMmivfTXg": 233,
-    "TSiQ_a0FXVc": 1110,
-    "SNwQkP-OJf0": 337,
-    "xslPe5A2Dzc": 1320,
-    "T6fjQW3gk5o": 3712,
-    "YyNlJqzOzU8": 4
-   }
-  },
-  {
    "t": "2026-12-29T23:57:43+03:00",
    "subs": 155,
    "views": 39332,
@@ -5343,6 +5313,37 @@
     "xslPe5A2Dzc": 1397,
     "T6fjQW3gk5o": 3724,
     "YyNlJqzOzU8": 18,
+    "RJXYDrqFEHQ": 818
+   }
+  },
+  {
+   "t": "2026-12-31T00:10:38+03:00",
+   "subs": 165,
+   "views": 40377,
+   "eps": {
+    "Ixwk2FL60kw": 10072,
+    "SGbl689wejg": 7139,
+    "n92ZyajLqEI": 3859,
+    "hc1BZurOECQ": 1292,
+    "cO6x-VGAn9Q": 777,
+    "VqyP_tjvxF0": 1296,
+    "Xv6UJe9nz4I": 177,
+    "L4RAkPaUS3U": 458,
+    "yD0O3DseEns": 1466,
+    "By5CDHDFRE4": 1388,
+    "6ZE4VpM1goE": 102,
+    "y9tCiRjAZvc": 1416,
+    "zkckgAmNsU8": 156,
+    "U5ihJXYO86g": 1690,
+    "ATSIikGedCA": 163,
+    "_oqrBF8wJXY": 138,
+    "QxqWoMtGEyw": 1115,
+    "kgVMmivfTXg": 240,
+    "TSiQ_a0FXVc": 1114,
+    "SNwQkP-OJf0": 341,
+    "xslPe5A2Dzc": 1391,
+    "T6fjQW3gk5o": 3724,
+    "YyNlJqzOzU8": 14,
     "RJXYDrqFEHQ": 818
    }
   }
