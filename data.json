@@ -1,10 +1,10 @@
 {
- "updated_at": "2026-12-30T16:21:33+03:00",
+ "updated_at": "2026-12-30T16:36:02+03:00",
  "source": "GitHub Actions — YouTube API",
  "youtube": {
   "subscribers": 157,
   "goal_subscribers": 1000,
-  "total_views": 39460,
+  "total_views": 39461,
   "goal_views": 25000,
   "total_likes": 931,
   "total_comments": 57,
@@ -31,7 +31,7 @@
     "views_mark": 7101,
     "published_at": "2026-12-18T08:15:25Z",
     "growth_24h": 15,
-    "vph": 24.4,
+    "vph": 24.3,
     "outlier": 4.16
    },
    {
@@ -61,12 +61,12 @@
    {
     "city": "خميس مشيط",
     "id": "cO6x-VGAn9Q",
-    "views": 775,
+    "views": 774,
     "likes": 13,
     "comments": 0,
     "views_mark": 703,
     "published_at": "2026-12-19T16:45:38Z",
-    "growth_24h": 15,
+    "growth_24h": 14,
     "vph": 3.0,
     "outlier": 0.45
    },
@@ -157,12 +157,12 @@
    {
     "city": "محايل عسير",
     "id": "zkckgAmNsU8",
-    "views": 144,
+    "views": 143,
     "likes": 8,
     "comments": 2,
     "views_mark": 109,
     "published_at": "2026-12-21T17:33:58Z",
-    "growth_24h": 33,
+    "growth_24h": 32,
     "vph": 0.7,
     "outlier": 0.08
    },
@@ -235,7 +235,7 @@
     "views_mark": 1108,
     "published_at": "2026-12-25T10:30:03Z",
     "growth_24h": 67,
-    "vph": 9.1,
+    "vph": 9.0,
     "outlier": 0.65
    },
    {
@@ -255,13 +255,13 @@
     "city": "مكة المكرمة ٢",
     "id": "xslPe5A2Dzc",
     "title": "مكة المكرمة ٢ 🕋 | ثوب الكعبة يُطرّز بخيوط الذهب… كم شهر ياخذ؟ 🧵",
-    "views": 1356,
+    "views": 1358,
     "likes": 29,
     "comments": 2,
     "views_mark": 1317,
     "published_at": "2026-12-27T16:45:37Z",
-    "growth_24h": 134,
-    "vph": 19.8,
+    "growth_24h": 136,
+    "vph": 19.7,
     "outlier": 0.79
    },
    {
@@ -274,21 +274,21 @@
     "views_mark": 3704,
     "published_at": "2026-12-28T16:47:26Z",
     "growth_24h": 2591,
-    "vph": 83.5,
+    "vph": 83.0,
     "outlier": 2.17
    },
    {
     "city": "الرياض ٢",
     "id": "YyNlJqzOzU8",
     "title": "الرياض ٢ | واقفين على حافة العالم… وش تحتنا؟ 😱",
-    "views": 9,
+    "views": 6,
     "likes": 0,
     "comments": 1,
     "views_mark": 1,
     "published_at": "2026-12-29T16:43:24Z",
     "growth_24h": null,
-    "vph": 0.4,
-    "outlier": 0.01
+    "vph": 0.3,
+    "outlier": 0.0
    }
   ],
   "next": {
@@ -963,28 +963,6 @@
     "yD0O3DseEns": 1387,
     "By5CDHDFRE4": 1328,
     "6ZE4VpM1goE": 47
-   }
-  },
-  {
-   "t": "2026-12-23T15:28:10+03:00",
-   "subs": 116,
-   "views": 29341,
-   "eps": {
-    "Ixwk2FL60kw": 9052,
-    "SGbl689wejg": 6920,
-    "n92ZyajLqEI": 3806,
-    "hc1BZurOECQ": 1252,
-    "cO6x-VGAn9Q": 733,
-    "VqyP_tjvxF0": 1247,
-    "Xv6UJe9nz4I": 121,
-    "L4RAkPaUS3U": 402,
-    "yD0O3DseEns": 1393,
-    "By5CDHDFRE4": 1335,
-    "6ZE4VpM1goE": 54,
-    "y9tCiRjAZvc": 1355,
-    "zkckgAmNsU8": 43,
-    "U5ihJXYO86g": 1514,
-    "ATSIikGedCA": 100
    }
   },
   {
@@ -5801,6 +5779,36 @@
     "xslPe5A2Dzc": 1356,
     "T6fjQW3gk5o": 3720,
     "YyNlJqzOzU8": 9
+   }
+  },
+  {
+   "t": "2026-12-30T16:36:02+03:00",
+   "subs": 157,
+   "views": 39461,
+   "eps": {
+    "Ixwk2FL60kw": 10070,
+    "SGbl689wejg": 7138,
+    "n92ZyajLqEI": 3858,
+    "hc1BZurOECQ": 1291,
+    "cO6x-VGAn9Q": 774,
+    "VqyP_tjvxF0": 1295,
+    "Xv6UJe9nz4I": 174,
+    "L4RAkPaUS3U": 455,
+    "yD0O3DseEns": 1464,
+    "By5CDHDFRE4": 1387,
+    "6ZE4VpM1goE": 101,
+    "y9tCiRjAZvc": 1415,
+    "zkckgAmNsU8": 143,
+    "U5ihJXYO86g": 1687,
+    "ATSIikGedCA": 160,
+    "_oqrBF8wJXY": 137,
+    "QxqWoMtGEyw": 1114,
+    "kgVMmivfTXg": 235,
+    "TSiQ_a0FXVc": 1112,
+    "SNwQkP-OJf0": 339,
+    "xslPe5A2Dzc": 1358,
+    "T6fjQW3gk5o": 3720,
+    "YyNlJqzOzU8": 6
    }
   }
  ],
