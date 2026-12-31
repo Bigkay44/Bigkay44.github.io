@@ -1,12 +1,12 @@
 {
- "updated_at": "2026-12-31T17:37:40+03:00",
+ "updated_at": "2026-12-31T17:50:45+03:00",
  "source": "GitHub Actions — YouTube API",
  "youtube": {
   "subscribers": 166,
   "goal_subscribers": 1000,
-  "total_views": 41324,
+  "total_views": 41325,
   "goal_views": 25000,
-  "total_likes": 991,
+  "total_likes": 987,
   "total_comments": 58,
   "growth_today": 817,
   "episodes": [
@@ -121,12 +121,12 @@
    {
     "city": "رجال ألمع",
     "id": "By5CDHDFRE4",
-    "views": 1394,
+    "views": 1393,
     "likes": 21,
     "comments": 0,
     "views_mark": 1368,
     "published_at": "2026-12-20T09:45:34Z",
-    "growth_24h": 8,
+    "growth_24h": 7,
     "vph": 5.2,
     "outlier": 0.81
    },
@@ -274,7 +274,7 @@
     "views_mark": 3704,
     "published_at": "2026-12-28T16:47:26Z",
     "growth_24h": 13,
-    "vph": 53.4,
+    "vph": 53.3,
     "outlier": 2.17
    },
    {
@@ -294,14 +294,14 @@
     "city": "جدة ٢",
     "id": "RJXYDrqFEHQ",
     "title": "جدة ٢ | نزلنا تحت بحر جدة… وقابلنا قرش! 🦈",
-    "views": 1586,
-    "likes": 54,
+    "views": 1565,
+    "likes": 50,
     "comments": 1,
     "views_mark": 1505,
     "published_at": "2026-12-30T16:43:49Z",
     "growth_24h": null,
-    "vph": 72.4,
-    "outlier": 0.92
+    "vph": 70.8,
+    "outlier": 0.91
    }
   ],
   "next": {
@@ -5859,6 +5859,37 @@
     "T6fjQW3gk5o": 3732,
     "YyNlJqzOzU8": 22,
     "RJXYDrqFEHQ": 1586
+   }
+  },
+  {
+   "t": "2026-12-31T17:50:45+03:00",
+   "subs": 166,
+   "views": 41325,
+   "eps": {
+    "Ixwk2FL60kw": 10079,
+    "SGbl689wejg": 7144,
+    "n92ZyajLqEI": 3864,
+    "hc1BZurOECQ": 1295,
+    "cO6x-VGAn9Q": 784,
+    "VqyP_tjvxF0": 1299,
+    "Xv6UJe9nz4I": 180,
+    "L4RAkPaUS3U": 461,
+    "yD0O3DseEns": 1474,
+    "By5CDHDFRE4": 1393,
+    "6ZE4VpM1goE": 106,
+    "y9tCiRjAZvc": 1423,
+    "zkckgAmNsU8": 166,
+    "U5ihJXYO86g": 1696,
+    "ATSIikGedCA": 167,
+    "_oqrBF8wJXY": 144,
+    "QxqWoMtGEyw": 1120,
+    "kgVMmivfTXg": 244,
+    "TSiQ_a0FXVc": 1118,
+    "SNwQkP-OJf0": 347,
+    "xslPe5A2Dzc": 1445,
+    "T6fjQW3gk5o": 3732,
+    "YyNlJqzOzU8": 22,
+    "RJXYDrqFEHQ": 1565
    }
   }
  ],
