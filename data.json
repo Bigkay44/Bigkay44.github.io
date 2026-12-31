@@ -1,10 +1,10 @@
 {
- "updated_at": "2026-12-31T13:52:40+03:00",
+ "updated_at": "2026-12-31T14:30:31+03:00",
  "source": "GitHub Actions — YouTube API",
  "youtube": {
-  "subscribers": 164,
+  "subscribers": 165,
   "goal_subscribers": 1000,
-  "total_views": 41140,
+  "total_views": 41167,
   "goal_views": 25000,
   "total_likes": 982,
   "total_comments": 58,
@@ -19,7 +19,7 @@
     "views_mark": 9996,
     "published_at": "2026-12-18T08:42:02Z",
     "growth_24h": 9,
-    "vph": 32.1,
+    "vph": 32.0,
     "outlier": 5.88
    },
    {
@@ -44,7 +44,7 @@
     "published_at": "2026-12-18T08:56:49Z",
     "growth_24h": 7,
     "vph": 12.3,
-    "outlier": 2.26
+    "outlier": 2.25
    },
    {
     "city": "أبها",
@@ -127,7 +127,7 @@
     "views_mark": 1368,
     "published_at": "2026-12-20T09:45:34Z",
     "growth_24h": 7,
-    "vph": 5.3,
+    "vph": 5.2,
     "outlier": 0.81
    },
    {
@@ -261,7 +261,7 @@
     "views_mark": 1421,
     "published_at": "2026-12-27T16:45:37Z",
     "growth_24h": 104,
-    "vph": 16.0,
+    "vph": 15.9,
     "outlier": 0.84
    },
    {
@@ -274,7 +274,7 @@
     "views_mark": 3704,
     "published_at": "2026-12-28T16:47:26Z",
     "growth_24h": 13,
-    "vph": 56.5,
+    "vph": 55.9,
     "outlier": 2.18
    },
    {
@@ -294,14 +294,14 @@
     "city": "جدة ٢",
     "id": "RJXYDrqFEHQ",
     "title": "جدة ٢ | نزلنا تحت بحر جدة… وقابلنا قرش! 🦈",
-    "views": 1410,
+    "views": 1437,
     "likes": 45,
     "comments": 1,
     "views_mark": 1378,
     "published_at": "2026-12-30T16:43:49Z",
     "growth_24h": null,
-    "vph": 77.7,
-    "outlier": 0.82
+    "vph": 76.5,
+    "outlier": 0.84
    }
   ],
   "next": {
@@ -311,6 +311,12 @@
  },
  "events_baseline": true,
  "events": [
+  {
+   "t": "2026-12-31T14:30:31+03:00",
+   "kind": "subs",
+   "cat": "win",
+   "text": "🎉 مشترك جديد! صار عدد المشتركين <b>165</b>"
+  },
   {
    "t": "2026-12-31T13:05:30+03:00",
    "kind": "views",
@@ -764,14 +770,6 @@
    "kind": "views",
    "cat": "win",
    "text": "📈 حلقة <b>المدينة المنورة ٢</b> زادت <b>190 مشاهدة</b> — وصلت 1129.",
-   "video_id": "T6fjQW3gk5o",
-   "url": "https://www.youtube.com/watch?v=T6fjQW3gk5o"
-  },
-  {
-   "t": "2026-12-28T23:55:35+03:00",
-   "kind": "views",
-   "cat": "win",
-   "text": "📈 حلقة <b>المدينة المنورة ٢</b> زادت <b>128 مشاهدة</b> — وصلت 939.",
    "video_id": "T6fjQW3gk5o",
    "url": "https://www.youtube.com/watch?v=T6fjQW3gk5o"
   }
@@ -5672,6 +5670,37 @@
     "T6fjQW3gk5o": 3732,
     "YyNlJqzOzU8": 22,
     "RJXYDrqFEHQ": 1410
+   }
+  },
+  {
+   "t": "2026-12-31T14:30:31+03:00",
+   "subs": 165,
+   "views": 41167,
+   "eps": {
+    "Ixwk2FL60kw": 10078,
+    "SGbl689wejg": 7144,
+    "n92ZyajLqEI": 3864,
+    "hc1BZurOECQ": 1295,
+    "cO6x-VGAn9Q": 784,
+    "VqyP_tjvxF0": 1299,
+    "Xv6UJe9nz4I": 180,
+    "L4RAkPaUS3U": 461,
+    "yD0O3DseEns": 1471,
+    "By5CDHDFRE4": 1393,
+    "6ZE4VpM1goE": 106,
+    "y9tCiRjAZvc": 1423,
+    "zkckgAmNsU8": 164,
+    "U5ihJXYO86g": 1696,
+    "ATSIikGedCA": 166,
+    "_oqrBF8wJXY": 144,
+    "QxqWoMtGEyw": 1120,
+    "kgVMmivfTXg": 244,
+    "TSiQ_a0FXVc": 1118,
+    "SNwQkP-OJf0": 347,
+    "xslPe5A2Dzc": 1444,
+    "T6fjQW3gk5o": 3732,
+    "YyNlJqzOzU8": 22,
+    "RJXYDrqFEHQ": 1437
    }
   }
  ],
