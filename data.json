@@ -1,13 +1,13 @@
 {
- "updated_at": "2026-12-31T19:26:53+03:00",
+ "updated_at": "2026-12-31T19:54:10+03:00",
  "source": "GitHub Actions — YouTube API",
  "youtube": {
   "subscribers": 167,
   "goal_subscribers": 1000,
-  "total_views": 41354,
+  "total_views": 41373,
   "goal_views": 25000,
-  "total_likes": 994,
-  "total_comments": 58,
+  "total_likes": 996,
+  "total_comments": 59,
   "growth_today": 817,
   "episodes": [
    {
@@ -20,7 +20,7 @@
     "published_at": "2026-12-18T08:42:02Z",
     "growth_24h": 10,
     "vph": 31.5,
-    "outlier": 5.85
+    "outlier": 6.1
    },
    {
     "city": "الرياض",
@@ -32,7 +32,7 @@
     "published_at": "2026-12-18T08:15:25Z",
     "growth_24h": 7,
     "vph": 22.3,
-    "outlier": 4.15
+    "outlier": 4.32
    },
    {
     "city": "المدينة المنورة",
@@ -44,7 +44,7 @@
     "published_at": "2026-12-18T08:56:49Z",
     "growth_24h": 7,
     "vph": 12.1,
-    "outlier": 2.24
+    "outlier": 2.34
    },
    {
     "city": "أبها",
@@ -56,7 +56,7 @@
     "published_at": "2026-12-19T09:45:17Z",
     "growth_24h": 5,
     "vph": 4.4,
-    "outlier": 0.75
+    "outlier": 0.78
    },
    {
     "city": "خميس مشيط",
@@ -68,7 +68,7 @@
     "published_at": "2026-12-19T16:45:38Z",
     "growth_24h": 11,
     "vph": 2.7,
-    "outlier": 0.46
+    "outlier": 0.47
    },
    {
     "city": "حائل",
@@ -80,7 +80,7 @@
     "published_at": "2026-12-18T11:04:51Z",
     "growth_24h": 5,
     "vph": 4.1,
-    "outlier": 0.75
+    "outlier": 0.79
    },
    {
     "city": "العلا",
@@ -92,7 +92,7 @@
     "published_at": "2026-12-18T09:12:27Z",
     "growth_24h": 11,
     "vph": 0.6,
-    "outlier": 0.1
+    "outlier": 0.11
    },
    {
     "city": "الطائف",
@@ -104,7 +104,7 @@
     "published_at": "2026-12-18T09:56:07Z",
     "growth_24h": 11,
     "vph": 1.4,
-    "outlier": 0.27
+    "outlier": 0.28
    },
    {
     "city": "جدة",
@@ -116,7 +116,7 @@
     "published_at": "2026-12-18T16:45:11Z",
     "growth_24h": 14,
     "vph": 4.7,
-    "outlier": 0.86
+    "outlier": 0.89
    },
    {
     "city": "رجال ألمع",
@@ -128,7 +128,7 @@
     "published_at": "2026-12-20T09:45:34Z",
     "growth_24h": 8,
     "vph": 5.1,
-    "outlier": 0.81
+    "outlier": 0.84
    },
    {
     "city": "النماص",
@@ -152,7 +152,7 @@
     "published_at": "2026-12-21T09:45:27Z",
     "growth_24h": 9,
     "vph": 5.8,
-    "outlier": 0.83
+    "outlier": 0.86
    },
    {
     "city": "محايل عسير",
@@ -176,7 +176,7 @@
     "published_at": "2026-12-22T09:45:22Z",
     "growth_24h": 15,
     "vph": 7.6,
-    "outlier": 0.99
+    "outlier": 1.03
    },
    {
     "city": "الخبر",
@@ -200,7 +200,7 @@
     "published_at": "2026-12-23T09:45:03Z",
     "growth_24h": 14,
     "vph": 0.7,
-    "outlier": 0.08
+    "outlier": 0.09
    },
    {
     "city": "الدمام",
@@ -212,7 +212,7 @@
     "published_at": "2026-12-23T16:45:19Z",
     "growth_24h": 11,
     "vph": 5.8,
-    "outlier": 0.65
+    "outlier": 0.68
    },
    {
     "city": "الجبيل",
@@ -224,7 +224,7 @@
     "published_at": "2026-12-24T16:45:07Z",
     "growth_24h": 10,
     "vph": 1.5,
-    "outlier": 0.14
+    "outlier": 0.15
    },
    {
     "city": "الأحساء",
@@ -235,8 +235,8 @@
     "views_mark": 1108,
     "published_at": "2026-12-25T10:30:03Z",
     "growth_24h": 7,
-    "vph": 7.5,
-    "outlier": 0.65
+    "vph": 7.4,
+    "outlier": 0.68
    },
    {
     "city": "القطيف",
@@ -249,7 +249,7 @@
     "published_at": "2026-12-26T16:45:27Z",
     "growth_24h": 9,
     "vph": 2.9,
-    "outlier": 0.2
+    "outlier": 0.21
    },
    {
     "city": "مكة المكرمة ٢",
@@ -262,7 +262,7 @@
     "published_at": "2026-12-27T16:45:37Z",
     "growth_24h": 109,
     "vph": 15.1,
-    "outlier": 0.84
+    "outlier": 0.88
    },
    {
     "city": "المدينة المنورة ٢",
@@ -274,8 +274,8 @@
     "views_mark": 3704,
     "published_at": "2026-12-28T16:47:26Z",
     "growth_24h": 13,
-    "vph": 52.1,
-    "outlier": 2.17
+    "vph": 51.8,
+    "outlier": 2.26
    },
    {
     "city": "الرياض ٢",
@@ -294,26 +294,26 @@
     "city": "جدة ٢",
     "id": "RJXYDrqFEHQ",
     "title": "جدة ٢ | نزلنا تحت بحر جدة… وقابلنا قرش! 🦈",
-    "views": 1611,
-    "likes": 57,
+    "views": 1629,
+    "likes": 59,
     "comments": 1,
     "views_mark": 1606,
     "published_at": "2026-12-30T16:43:49Z",
     "growth_24h": null,
-    "vph": 67.9,
-    "outlier": 0.94
+    "vph": 67.4,
+    "outlier": 0.99
    },
    {
     "city": "حائل ٢",
     "id": "D4L8iaIoFSg",
     "title": "حائل ٢ | رحنا مريفق بطلب متابعنا… واستقبلونا بالقهوة والتمر! ☕",
-    "views": 0,
+    "views": 1,
     "likes": 0,
     "comments": 1,
-    "views_mark": 0,
-    "published_at": "2026-12-31T16:44:00Z",
+    "views_mark": 1,
+    "published_at": "2026-12-31T16:43:43Z",
     "growth_24h": null,
-    "vph": 0.0,
+    "vph": 5.7,
     "outlier": 0.0
    }
   ],
@@ -324,6 +324,22 @@
  },
  "events_baseline": true,
  "events": [
+  {
+   "t": "2026-12-31T19:54:10+03:00",
+   "kind": "like",
+   "cat": "win",
+   "text": "❤️ +2 إعجاب جديد على حلقة <b>جدة ٢</b>.",
+   "video_id": "RJXYDrqFEHQ",
+   "url": "https://www.youtube.com/watch?v=RJXYDrqFEHQ"
+  },
+  {
+   "t": "2026-12-31T19:54:10+03:00",
+   "kind": "publish",
+   "cat": "win",
+   "text": "🚀 نُشرت حلقة <b>حائل ٢</b> وبدأت تجمع المشاهدات.",
+   "video_id": "D4L8iaIoFSg",
+   "url": "https://www.youtube.com/watch?v=D4L8iaIoFSg"
+  },
   {
    "t": "2026-12-31T19:26:53+03:00",
    "kind": "like",
@@ -767,20 +783,6 @@
    "text": "📈 حلقة <b>مكة المكرمة ٢</b> زادت <b>105 مشاهدة</b> — وصلت 1317.",
    "video_id": "xslPe5A2Dzc",
    "url": "https://www.youtube.com/watch?v=xslPe5A2Dzc"
-  },
-  {
-   "t": "2026-12-29T19:54:21+03:00",
-   "kind": "subs",
-   "cat": "win",
-   "text": "🎉 +16 مشتركين جدد! صار العدد <b>155</b>"
-  },
-  {
-   "t": "2026-12-29T19:54:21+03:00",
-   "kind": "views",
-   "cat": "win",
-   "text": "📈 حلقة <b>الأحساء</b> زادت <b>138 مشاهدة</b> — وصلت 1108.",
-   "video_id": "TSiQ_a0FXVc",
-   "url": "https://www.youtube.com/watch?v=TSiQ_a0FXVc"
   }
  ],
  "tiktok": {
@@ -1009,28 +1011,6 @@
     "zkckgAmNsU8": 45,
     "U5ihJXYO86g": 1554,
     "ATSIikGedCA": 103
-   }
-  },
-  {
-   "t": "2026-12-24T18:54:38+03:00",
-   "subs": 118,
-   "views": 30958,
-   "eps": {
-    "Ixwk2FL60kw": 9302,
-    "SGbl689wejg": 7032,
-    "n92ZyajLqEI": 3824,
-    "hc1BZurOECQ": 1264,
-    "cO6x-VGAn9Q": 743,
-    "VqyP_tjvxF0": 1258,
-    "Xv6UJe9nz4I": 133,
-    "L4RAkPaUS3U": 415,
-    "yD0O3DseEns": 1418,
-    "By5CDHDFRE4": 1343,
-    "6ZE4VpM1goE": 62,
-    "y9tCiRjAZvc": 1379,
-    "zkckgAmNsU8": 58,
-    "U5ihJXYO86g": 1588,
-    "ATSIikGedCA": 112
    }
   },
   {
@@ -6003,6 +5983,38 @@
     "T6fjQW3gk5o": 3732,
     "YyNlJqzOzU8": 22,
     "RJXYDrqFEHQ": 1611
+   }
+  },
+  {
+   "t": "2026-12-31T19:54:10+03:00",
+   "subs": 167,
+   "views": 41373,
+   "eps": {
+    "Ixwk2FL60kw": 10079,
+    "SGbl689wejg": 7144,
+    "n92ZyajLqEI": 3864,
+    "hc1BZurOECQ": 1295,
+    "cO6x-VGAn9Q": 784,
+    "VqyP_tjvxF0": 1299,
+    "Xv6UJe9nz4I": 180,
+    "L4RAkPaUS3U": 461,
+    "yD0O3DseEns": 1474,
+    "By5CDHDFRE4": 1394,
+    "6ZE4VpM1goE": 106,
+    "y9tCiRjAZvc": 1423,
+    "zkckgAmNsU8": 166,
+    "U5ihJXYO86g": 1696,
+    "ATSIikGedCA": 167,
+    "_oqrBF8wJXY": 144,
+    "QxqWoMtGEyw": 1120,
+    "kgVMmivfTXg": 244,
+    "TSiQ_a0FXVc": 1118,
+    "SNwQkP-OJf0": 347,
+    "xslPe5A2Dzc": 1449,
+    "T6fjQW3gk5o": 3732,
+    "YyNlJqzOzU8": 22,
+    "RJXYDrqFEHQ": 1629,
+    "D4L8iaIoFSg": 1
    }
   }
  ],
