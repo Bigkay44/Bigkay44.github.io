@@ -1,10 +1,10 @@
 {
- "updated_at": "2026-12-31T15:56:07+03:00",
+ "updated_at": "2026-12-31T16:04:23+03:00",
  "source": "GitHub Actions — YouTube API",
  "youtube": {
   "subscribers": 165,
   "goal_subscribers": 1000,
-  "total_views": 41244,
+  "total_views": 41242,
   "goal_views": 25000,
   "total_likes": 985,
   "total_comments": 58,
@@ -13,12 +13,12 @@
    {
     "city": "مكة المكرمة",
     "id": "Ixwk2FL60kw",
-    "views": 10079,
+    "views": 10078,
     "likes": 187,
     "comments": 12,
     "views_mark": 9996,
     "published_at": "2026-12-18T08:42:02Z",
-    "growth_24h": 10,
+    "growth_24h": 9,
     "vph": 31.9,
     "outlier": 5.87
    },
@@ -31,7 +31,7 @@
     "views_mark": 7101,
     "published_at": "2026-12-18T08:15:25Z",
     "growth_24h": 7,
-    "vph": 22.6,
+    "vph": 22.5,
     "outlier": 4.16
    },
    {
@@ -109,24 +109,24 @@
    {
     "city": "جدة",
     "id": "yD0O3DseEns",
-    "views": 1474,
+    "views": 1473,
     "likes": 43,
     "comments": 1,
     "views_mark": 1468,
     "published_at": "2026-12-18T16:45:11Z",
-    "growth_24h": 14,
+    "growth_24h": 13,
     "vph": 4.8,
     "outlier": 0.86
    },
    {
     "city": "رجال ألمع",
     "id": "By5CDHDFRE4",
-    "views": 1394,
+    "views": 1393,
     "likes": 21,
     "comments": 0,
     "views_mark": 1368,
     "published_at": "2026-12-20T09:45:34Z",
-    "growth_24h": 8,
+    "growth_24h": 7,
     "vph": 5.2,
     "outlier": 0.81
    },
@@ -151,18 +151,18 @@
     "views_mark": 1422,
     "published_at": "2026-12-21T09:45:27Z",
     "growth_24h": 9,
-    "vph": 5.9,
+    "vph": 5.8,
     "outlier": 0.83
    },
    {
     "city": "محايل عسير",
     "id": "zkckgAmNsU8",
-    "views": 166,
+    "views": 164,
     "likes": 8,
     "comments": 2,
     "views_mark": 109,
     "published_at": "2026-12-21T17:33:58Z",
-    "growth_24h": 29,
+    "growth_24h": 27,
     "vph": 0.7,
     "outlier": 0.1
    },
@@ -181,12 +181,12 @@
    {
     "city": "الخبر",
     "id": "ATSIikGedCA",
-    "views": 167,
+    "views": 166,
     "likes": 8,
     "comments": 3,
     "views_mark": 99,
     "published_at": "2026-12-22T16:45:10Z",
-    "growth_24h": 12,
+    "growth_24h": 11,
     "vph": 0.8,
     "outlier": 0.1
    },
@@ -211,7 +211,7 @@
     "views_mark": 1087,
     "published_at": "2026-12-23T16:45:19Z",
     "growth_24h": 11,
-    "vph": 6.0,
+    "vph": 5.9,
     "outlier": 0.65
    },
    {
@@ -255,13 +255,13 @@
     "city": "مكة المكرمة ٢",
     "id": "xslPe5A2Dzc",
     "title": "مكة المكرمة ٢ 🕋 | ثوب الكعبة يُطرّز بخيوط الذهب… كم شهر ياخذ؟ 🧵",
-    "views": 1445,
+    "views": 1444,
     "likes": 34,
     "comments": 2,
     "views_mark": 1421,
     "published_at": "2026-12-27T16:45:37Z",
-    "growth_24h": 105,
-    "vph": 15.7,
+    "growth_24h": 104,
+    "vph": 15.6,
     "outlier": 0.84
    },
    {
@@ -274,7 +274,7 @@
     "views_mark": 3704,
     "published_at": "2026-12-28T16:47:26Z",
     "growth_24h": 13,
-    "vph": 54.8,
+    "vph": 54.7,
     "outlier": 2.17
    },
    {
@@ -294,13 +294,13 @@
     "city": "جدة ٢",
     "id": "RJXYDrqFEHQ",
     "title": "جدة ٢ | نزلنا تحت بحر جدة… وقابلنا قرش! 🦈",
-    "views": 1505,
+    "views": 1510,
     "likes": 48,
     "comments": 1,
     "views_mark": 1505,
     "published_at": "2026-12-30T16:43:49Z",
     "growth_24h": null,
-    "vph": 74.5,
+    "vph": 74.2,
     "outlier": 0.88
    }
   ],
@@ -5781,6 +5781,37 @@
     "T6fjQW3gk5o": 3732,
     "YyNlJqzOzU8": 22,
     "RJXYDrqFEHQ": 1505
+   }
+  },
+  {
+   "t": "2026-12-31T16:04:23+03:00",
+   "subs": 165,
+   "views": 41242,
+   "eps": {
+    "Ixwk2FL60kw": 10078,
+    "SGbl689wejg": 7144,
+    "n92ZyajLqEI": 3864,
+    "hc1BZurOECQ": 1295,
+    "cO6x-VGAn9Q": 784,
+    "VqyP_tjvxF0": 1299,
+    "Xv6UJe9nz4I": 180,
+    "L4RAkPaUS3U": 461,
+    "yD0O3DseEns": 1473,
+    "By5CDHDFRE4": 1393,
+    "6ZE4VpM1goE": 106,
+    "y9tCiRjAZvc": 1423,
+    "zkckgAmNsU8": 164,
+    "U5ihJXYO86g": 1696,
+    "ATSIikGedCA": 166,
+    "_oqrBF8wJXY": 144,
+    "QxqWoMtGEyw": 1120,
+    "kgVMmivfTXg": 244,
+    "TSiQ_a0FXVc": 1118,
+    "SNwQkP-OJf0": 347,
+    "xslPe5A2Dzc": 1444,
+    "T6fjQW3gk5o": 3732,
+    "YyNlJqzOzU8": 22,
+    "RJXYDrqFEHQ": 1510
    }
   }
  ],
