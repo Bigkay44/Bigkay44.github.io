@@ -1,12 +1,12 @@
 {
- "updated_at": "2027-01-01T02:26:30+03:00",
+ "updated_at": "2027-01-01T02:40:06+03:00",
  "source": "GitHub Actions — YouTube API",
  "youtube": {
   "subscribers": 167,
   "goal_subscribers": 1000,
-  "total_views": 42018,
+  "total_views": 42051,
   "goal_views": 25000,
-  "total_likes": 1001,
+  "total_likes": 1002,
   "total_comments": 59,
   "growth_today": 817,
   "episodes": [
@@ -19,7 +19,7 @@
     "views_mark": 9996,
     "published_at": "2026-12-18T08:42:02Z",
     "growth_24h": 8,
-    "vph": 30.9,
+    "vph": 30.8,
     "outlier": 6.0
    },
    {
@@ -73,12 +73,12 @@
    {
     "city": "حائل",
     "id": "VqyP_tjvxF0",
-    "views": 1300,
+    "views": 1301,
     "likes": 43,
     "comments": 4,
     "views_mark": 1202,
     "published_at": "2026-12-18T11:04:51Z",
-    "growth_24h": 2,
+    "growth_24h": 3,
     "vph": 4.0,
     "outlier": 0.77
    },
@@ -109,24 +109,24 @@
    {
     "city": "جدة",
     "id": "yD0O3DseEns",
-    "views": 1476,
+    "views": 1475,
     "likes": 43,
     "comments": 1,
     "views_mark": 1468,
     "published_at": "2026-12-18T16:45:11Z",
-    "growth_24h": 5,
+    "growth_24h": 4,
     "vph": 4.6,
     "outlier": 0.88
    },
    {
     "city": "رجال ألمع",
     "id": "By5CDHDFRE4",
-    "views": 1395,
+    "views": 1396,
     "likes": 21,
     "comments": 0,
     "views_mark": 1368,
     "published_at": "2026-12-20T09:45:34Z",
-    "growth_24h": 4,
+    "growth_24h": 5,
     "vph": 5.0,
     "outlier": 0.83
    },
@@ -157,36 +157,36 @@
    {
     "city": "محايل عسير",
     "id": "zkckgAmNsU8",
-    "views": 171,
+    "views": 170,
     "likes": 8,
     "comments": 2,
     "views_mark": 109,
     "published_at": "2026-12-21T17:33:58Z",
-    "growth_24h": 10,
+    "growth_24h": 9,
     "vph": 0.7,
     "outlier": 0.1
    },
    {
     "city": "الباحة",
     "id": "U5ihJXYO86g",
-    "views": 1697,
+    "views": 1698,
     "likes": 58,
     "comments": 2,
     "views_mark": 1681,
     "published_at": "2026-12-22T09:45:22Z",
-    "growth_24h": 3,
+    "growth_24h": 4,
     "vph": 7.4,
     "outlier": 1.01
    },
    {
     "city": "الخبر",
     "id": "ATSIikGedCA",
-    "views": 169,
+    "views": 168,
     "likes": 8,
     "comments": 3,
     "views_mark": 99,
     "published_at": "2026-12-22T16:45:10Z",
-    "growth_24h": 3,
+    "growth_24h": 2,
     "vph": 0.8,
     "outlier": 0.1
    },
@@ -205,24 +205,24 @@
    {
     "city": "الدمام",
     "id": "QxqWoMtGEyw",
-    "views": 1122,
+    "views": 1121,
     "likes": 25,
     "comments": 1,
     "views_mark": 1087,
     "published_at": "2026-12-23T16:45:19Z",
-    "growth_24h": 4,
+    "growth_24h": 3,
     "vph": 5.6,
     "outlier": 0.67
    },
    {
     "city": "الجبيل",
     "id": "kgVMmivfTXg",
-    "views": 245,
+    "views": 246,
     "likes": 5,
     "comments": 2,
     "views_mark": 161,
     "published_at": "2026-12-24T16:45:07Z",
-    "growth_24h": 2,
+    "growth_24h": 3,
     "vph": 1.4,
     "outlier": 0.15
    },
@@ -242,12 +242,12 @@
     "city": "القطيف",
     "id": "SNwQkP-OJf0",
     "title": "القطيف | قرقور يصيد السمك لحاله؟ 🐟",
-    "views": 348,
+    "views": 349,
     "likes": 12,
     "comments": 1,
     "views_mark": 335,
     "published_at": "2026-12-26T16:45:27Z",
-    "growth_24h": 3,
+    "growth_24h": 4,
     "vph": 2.7,
     "outlier": 0.21
    },
@@ -261,7 +261,7 @@
     "views_mark": 1421,
     "published_at": "2026-12-27T16:45:37Z",
     "growth_24h": 49,
-    "vph": 14.3,
+    "vph": 14.2,
     "outlier": 0.87
    },
    {
@@ -274,7 +274,7 @@
     "views_mark": 3704,
     "published_at": "2026-12-28T16:47:26Z",
     "growth_24h": 5,
-    "vph": 47.5,
+    "vph": 47.3,
     "outlier": 2.22
    },
    {
@@ -294,26 +294,26 @@
     "city": "جدة ٢",
     "id": "RJXYDrqFEHQ",
     "title": "جدة ٢ | نزلنا تحت بحر جدة… وقابلنا قرش! 🦈",
-    "views": 2217,
-    "likes": 62,
+    "views": 2225,
+    "likes": 63,
     "comments": 1,
     "views_mark": 2188,
     "published_at": "2026-12-30T16:43:49Z",
-    "growth_24h": 1014,
-    "vph": 72.2,
+    "growth_24h": 1022,
+    "vph": 71.9,
     "outlier": 1.32
    },
    {
     "city": "حائل ٢",
     "id": "D4L8iaIoFSg",
     "title": "حائل ٢ | رحنا مريفق بطلب متابعنا… واستقبلونا بالقهوة والتمر! ☕",
-    "views": 5,
+    "views": 3,
     "likes": 2,
     "comments": 1,
     "views_mark": 1,
     "published_at": "2026-12-31T16:43:43Z",
     "growth_24h": null,
-    "vph": 0.7,
+    "vph": 0.4,
     "outlier": 0.0
    }
   ],
@@ -324,6 +324,14 @@
  },
  "events_baseline": true,
  "events": [
+  {
+   "t": "2027-01-01T02:40:06+03:00",
+   "kind": "like",
+   "cat": "win",
+   "text": "❤️ إعجاب جديد على حلقة <b>جدة ٢</b>.",
+   "video_id": "RJXYDrqFEHQ",
+   "url": "https://www.youtube.com/watch?v=RJXYDrqFEHQ"
+  },
   {
    "t": "2027-01-01T01:58:17+03:00",
    "kind": "views",
@@ -781,12 +789,6 @@
    "text": "❤️ إعجاب جديد على حلقة <b>جدة ٢</b>.",
    "video_id": "RJXYDrqFEHQ",
    "url": "https://www.youtube.com/watch?v=RJXYDrqFEHQ"
-  },
-  {
-   "t": "2026-12-30T21:44:03+03:00",
-   "kind": "subs",
-   "cat": "win",
-   "text": "🎉 مشترك جديد! صار عدد المشتركين <b>159</b>"
   }
  ],
  "tiktok": {
@@ -6262,6 +6264,38 @@
     "YyNlJqzOzU8": 23,
     "RJXYDrqFEHQ": 2217,
     "D4L8iaIoFSg": 5
+   }
+  },
+  {
+   "t": "2027-01-01T02:40:06+03:00",
+   "subs": 167,
+   "views": 42051,
+   "eps": {
+    "Ixwk2FL60kw": 10083,
+    "SGbl689wejg": 7148,
+    "n92ZyajLqEI": 3865,
+    "hc1BZurOECQ": 1296,
+    "cO6x-VGAn9Q": 784,
+    "VqyP_tjvxF0": 1301,
+    "Xv6UJe9nz4I": 181,
+    "L4RAkPaUS3U": 462,
+    "yD0O3DseEns": 1475,
+    "By5CDHDFRE4": 1396,
+    "6ZE4VpM1goE": 107,
+    "y9tCiRjAZvc": 1426,
+    "zkckgAmNsU8": 170,
+    "U5ihJXYO86g": 1698,
+    "ATSIikGedCA": 168,
+    "_oqrBF8wJXY": 145,
+    "QxqWoMtGEyw": 1121,
+    "kgVMmivfTXg": 246,
+    "TSiQ_a0FXVc": 1119,
+    "SNwQkP-OJf0": 349,
+    "xslPe5A2Dzc": 1465,
+    "T6fjQW3gk5o": 3733,
+    "YyNlJqzOzU8": 23,
+    "RJXYDrqFEHQ": 2225,
+    "D4L8iaIoFSg": 3
    }
   }
  ],
