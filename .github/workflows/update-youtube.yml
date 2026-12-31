@@ -32,5 +32,7 @@ jobs:
           else
             git add data.json
             git commit -m "chore: hourly YouTube stats update"
-            git push
+            for i in 1 2 3; do
+              git pull --rebase origin main && git push && break || sleep 10
+          done
           fi
