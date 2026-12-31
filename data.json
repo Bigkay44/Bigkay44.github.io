@@ -1,10 +1,10 @@
 {
- "updated_at": "2026-12-31T03:13:10+03:00",
+ "updated_at": "2026-12-31T03:21:07+03:00",
  "source": "GitHub Actions — YouTube API",
  "youtube": {
   "subscribers": 164,
   "goal_subscribers": 1000,
-  "total_views": 40887,
+  "total_views": 40888,
   "goal_views": 25000,
   "total_likes": 972,
   "total_comments": 58,
@@ -138,7 +138,7 @@
     "comments": 1,
     "views_mark": 102,
     "published_at": "2026-12-20T16:45:07Z",
-    "growth_24h": 6,
+    "growth_24h": 5,
     "vph": 0.4,
     "outlier": 0.06
    },
@@ -235,7 +235,7 @@
     "views_mark": 1108,
     "published_at": "2026-12-25T10:30:03Z",
     "growth_24h": 6,
-    "vph": 8.4,
+    "vph": 8.3,
     "outlier": 0.66
    },
    {
@@ -260,7 +260,7 @@
     "comments": 2,
     "views_mark": 1317,
     "published_at": "2026-12-27T16:45:37Z",
-    "growth_24h": 85,
+    "growth_24h": 84,
     "vph": 17.8,
     "outlier": 0.83
    },
@@ -274,7 +274,7 @@
     "views_mark": 3704,
     "published_at": "2026-12-28T16:47:26Z",
     "growth_24h": 9,
-    "vph": 67.3,
+    "vph": 67.1,
     "outlier": 2.19
    },
    {
@@ -294,13 +294,13 @@
     "city": "جدة ٢",
     "id": "RJXYDrqFEHQ",
     "title": "جدة ٢ | نزلنا تحت بحر جدة… وقابلنا قرش! 🦈",
-    "views": 1222,
+    "views": 1223,
     "likes": 35,
     "comments": 1,
     "views_mark": 1138,
     "published_at": "2026-12-30T16:43:49Z",
     "growth_24h": null,
-    "vph": 163.2,
+    "vph": 160.5,
     "outlier": 0.72
    }
   ],
@@ -995,28 +995,6 @@
     "By5CDHDFRE4": 1336,
     "6ZE4VpM1goE": 57,
     "y9tCiRjAZvc": 1365,
-    "zkckgAmNsU8": 45,
-    "U5ihJXYO86g": 1554,
-    "ATSIikGedCA": 103
-   }
-  },
-  {
-   "t": "2026-12-24T02:43:08+03:00",
-   "subs": 117,
-   "views": 30523,
-   "eps": {
-    "Ixwk2FL60kw": 9157,
-    "SGbl689wejg": 6994,
-    "n92ZyajLqEI": 3811,
-    "hc1BZurOECQ": 1255,
-    "cO6x-VGAn9Q": 736,
-    "VqyP_tjvxF0": 1249,
-    "Xv6UJe9nz4I": 125,
-    "L4RAkPaUS3U": 407,
-    "yD0O3DseEns": 1411,
-    "By5CDHDFRE4": 1336,
-    "6ZE4VpM1goE": 58,
-    "y9tCiRjAZvc": 1370,
     "zkckgAmNsU8": 45,
     "U5ihJXYO86g": 1554,
     "ATSIikGedCA": 103
@@ -4247,36 +4225,6 @@
    }
   },
   {
-   "t": "2026-12-30T03:14:35+03:00",
-   "subs": 155,
-   "views": 39358,
-   "eps": {
-    "Ixwk2FL60kw": 10069,
-    "SGbl689wejg": 7136,
-    "n92ZyajLqEI": 3857,
-    "hc1BZurOECQ": 1289,
-    "cO6x-VGAn9Q": 772,
-    "VqyP_tjvxF0": 1291,
-    "Xv6UJe9nz4I": 168,
-    "L4RAkPaUS3U": 449,
-    "yD0O3DseEns": 1459,
-    "By5CDHDFRE4": 1385,
-    "6ZE4VpM1goE": 100,
-    "y9tCiRjAZvc": 1414,
-    "zkckgAmNsU8": 135,
-    "U5ihJXYO86g": 1680,
-    "ATSIikGedCA": 155,
-    "_oqrBF8wJXY": 129,
-    "QxqWoMtGEyw": 1109,
-    "kgVMmivfTXg": 234,
-    "TSiQ_a0FXVc": 1110,
-    "SNwQkP-OJf0": 338,
-    "xslPe5A2Dzc": 1333,
-    "T6fjQW3gk5o": 3719,
-    "YyNlJqzOzU8": 4
-   }
-  },
-  {
    "t": "2026-12-30T03:19:29+03:00",
    "subs": 155,
    "views": 39368,
@@ -5405,6 +5353,37 @@
     "T6fjQW3gk5o": 3728,
     "YyNlJqzOzU8": 18,
     "RJXYDrqFEHQ": 1222
+   }
+  },
+  {
+   "t": "2026-12-31T03:21:07+03:00",
+   "subs": 164,
+   "views": 40888,
+   "eps": {
+    "Ixwk2FL60kw": 10075,
+    "SGbl689wejg": 7143,
+    "n92ZyajLqEI": 3862,
+    "hc1BZurOECQ": 1294,
+    "cO6x-VGAn9Q": 783,
+    "VqyP_tjvxF0": 1298,
+    "Xv6UJe9nz4I": 179,
+    "L4RAkPaUS3U": 460,
+    "yD0O3DseEns": 1471,
+    "By5CDHDFRE4": 1391,
+    "6ZE4VpM1goE": 105,
+    "y9tCiRjAZvc": 1422,
+    "zkckgAmNsU8": 161,
+    "U5ihJXYO86g": 1694,
+    "ATSIikGedCA": 166,
+    "_oqrBF8wJXY": 143,
+    "QxqWoMtGEyw": 1118,
+    "kgVMmivfTXg": 243,
+    "TSiQ_a0FXVc": 1117,
+    "SNwQkP-OJf0": 345,
+    "xslPe5A2Dzc": 1416,
+    "T6fjQW3gk5o": 3728,
+    "YyNlJqzOzU8": 18,
+    "RJXYDrqFEHQ": 1223
    }
   }
  ],
