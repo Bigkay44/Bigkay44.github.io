@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>شبكة القناة — سعود وشقران</title>
+<style>
+:root{--bg:#ECECF0;--card:#fff;--ink:#101828;--mut:#8A8FA3;--line:#E4E4EA;--blue:#155EEF;--green:#0E7A4F;--amber:#B54708;--red:#B3261E}
+*{margin:0;padding:0;box-sizing:border-box;font-family:"IBM Plex Sans Arabic","Noto Sans Arabic",system-ui,sans-serif;-webkit-tap-highlight-color:transparent}
+body{background:var(--bg);color:var(--ink);max-width:480px;margin:0 auto;padding-bottom:86px}
+.hd{padding:18px 18px 6px;display:flex;justify-content:space-between;align-items:center}
+.hd .t{font-size:19px;font-weight:800}
+.hd .s{font-size:11px;color:var(--mut)}
+.sync{font-size:10.5px;color:var(--green);font-weight:700;text-align:left}
+main{display:none;padding:4px 0 8px}
+main.on{display:block}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:6px 16px}
+.tile{background:var(--card);border-radius:20px;padding:14px;box-shadow:0 1px 3px rgba(16,24,40,.05)}
+.wide{grid-column:span 2}
+.lbl{font-size:10.5px;color:var(--mut);font-weight:700}
+.n1{font-size:26px;font-weight:800;letter-spacing:-.5px}
+.n2{font-size:20px;font-weight:800}
+.up{color:#0E9F6E;font-size:11px;font-weight:800}
+.dark{background:#101828;color:#fff}.dark .lbl{color:#98A2B3}
+.gold{background:linear-gradient(140deg,#F79009,#DC6803);color:#fff}.gold .lbl{color:rgba(255,255,255,.78)}
+.btnw{background:#fff;color:#101828;border:none;border-radius:11px;padding:9px 14px;font-weight:800;font-size:12.5px;margin-top:10px;cursor:pointer}
+.btnd{background:#101828;color:#fff;border:none;border-radius:11px;padding:9px 14px;font-weight:800;font-size:12.5px;cursor:pointer}
+.ring2{position:relative;width:58px;height:58px;flex-shrink:0}
+.ring2 .c{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:800}
+.thumb{height:52px;border-radius:13px;display:flex;align-items:center;justify-content:center;margin-bottom:9px;color:#fff}
+.cmt{font-size:12.5px;line-height:1.75;color:#344054}.cmt b{color:var(--ink)}
+.search{margin:10px 16px 4px;background:#fff;border-radius:13px;padding:11px 14px;display:flex;gap:8px;align-items:center}
+.search input{border:none;outline:none;font:inherit;font-size:13px;flex:1;background:transparent;color:var(--ink)}
+.chips{display:flex;gap:7px;margin:10px 16px 4px;flex-wrap:wrap}
+.chip{background:#fff;border:1px solid #E0E0E8;color:#667085;font-size:11.5px;font-weight:700;border-radius:16px;padding:6px 13px;cursor:pointer}
+.chip.on{background:#101828;color:#fff;border-color:#101828}
+.ep{display:flex;gap:12px;background:#fff;border-radius:18px;margin:8px 16px;padding:11px 12px;align-items:center;box-shadow:0 1px 3px rgba(16,24,40,.05);text-decoration:none;color:inherit}
+.th{width:82px;height:58px;border-radius:12px;flex-shrink:0;display:flex;align-items:center;justify-content:center;position:relative;color:#fff}
+.th .pl{width:26px;height:26px;border-radius:50%;background:rgba(0,0,0,.45);display:flex;align-items:center;justify-content:center}
+.ep .b{flex:1;min-width:0}
+.ep .t1{font-size:14px;font-weight:800;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ep .mt{font-size:11px;color:var(--mut);margin-top:3px}
+.ep .mt b{color:#344054}
+.tag{font-size:9.5px;font-weight:800;border-radius:10px;padding:2.5px 8px;display:inline-block;margin-top:6px}
+.tg{background:#E7F6EE;color:#0E7A4F}.tb{background:#EEF4FF;color:#155EEF}.tr{background:#FDECEA;color:#B3261E}.tn{background:#F2F4F7;color:#667085}
+.sum{display:flex;gap:10px;margin:10px 16px}
+.sum div{flex:1;background:#fff;border:1px solid var(--line);border-radius:14px;padding:10px;text-align:center}
+.sum .n{font-size:17px;font-weight:800}.sum .l{font-size:10px;color:var(--mut)}
+.ttile{background:#fff;border-radius:18px;padding:13px;box-shadow:0 1px 3px rgba(16,24,40,.05)}
+.ttile .r1{display:flex;justify-content:space-between;align-items:center}
+.av{width:32px;height:32px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:800;color:#fff}
+.ttile .nm{font-size:13.5px;font-weight:800;margin-top:8px}
+.ttile .rl{font-size:10px;color:var(--mut)}
+.ttile .tk{font-size:11px;color:#475467;line-height:1.65;margin-top:5px;min-height:36px}
+.ttile .up2{font-size:9.5px;color:#B6BACB;margin-top:7px}
+.st{font-size:9.5px;font-weight:800;border-radius:10px;padding:2.5px 8px}
+.sg{background:#E7F6EE;color:#0E7A4F}.sw{background:#FEF3E2;color:#B54708}.ss{background:#FDECEA;color:#B3261E}.sd{background:#EEF4FF;color:#3538CD}
+.wide-dark{grid-column:span 2;background:#101828;color:#fff;border-radius:18px;padding:13px 15px}
+.appr{background:#fff;border-radius:18px;margin:8px 16px;padding:15px;box-shadow:0 1px 3px rgba(16,24,40,.05)}
+.appr .ti{font-size:15px;font-weight:800;line-height:1.6}
+.appr .dt{font-size:12px;color:#475467;line-height:1.8;margin-top:5px}
+.appr .by{font-size:10.5px;color:var(--mut);margin-top:6px}
+.appr .row{display:flex;gap:9px;margin-top:12px}
+.okb{flex:1.4;background:#0E7A4F;color:#fff;border:none;border-radius:12px;padding:12px;font-size:14px;font-weight:800;cursor:pointer}
+.nob{flex:1;background:#fff;color:var(--red);border:1.5px solid #E3C8C4;border-radius:12px;padding:12px;font-size:13.5px;font-weight:800;cursor:pointer}
+.done-item{font-size:12.5px;color:#475467;padding:9px 0;border-bottom:1px dashed var(--line)}
+.sect{margin:14px 20px 4px;font-size:14px;font-weight:800}
+.note{margin:8px 20px;font-size:11px;color:var(--mut);line-height:1.8}
+.nav{position:fixed;bottom:0;left:0;right:0;max-width:480px;margin:0 auto;display:flex;background:#fff;border-top:1px solid var(--line);padding:9px 0 14px;z-index:5}
+.nav button{flex:1;background:none;border:none;font:inherit;font-size:10.5px;color:#9AA0B4;cursor:pointer}
+.nav button .ic{font-size:16px;display:block;margin-bottom:2px}
+.nav button.on{color:var(--ink);font-weight:800}
+.empty{margin:20px 16px;background:#fff;border-radius:18px;padding:22px;text-align:center;color:var(--mut);font-size:13px;line-height:1.9}
+</style>
+</head>
+<body>
+<div class="hd"><div><div class="t">شبكة القناة</div><div class="s">سعود وشقران · كل شيء مهم في شاشة واحدة</div></div><div class="sync" id="sync">● جارٍ الاتصال…</div></div>
+
+<main id="tab-home" class="on">
+  <div class="grid">
+    <div class="tile wide"><div style="display:flex;justify-content:space-between;align-items:flex-start"><div><div class="lbl">المشاهدات الإجمالية</div><div class="n1"><span id="views">—</span> <span class="up" id="growth"></span></div></div><span style="font-size:10.5px;color:var(--mut)" id="upd"></span></div>
+    <svg id="spark" width="100%" height="46" viewBox="0 0 326 64" preserveAspectRatio="none" style="margin-top:6px"></svg></div>
+
+    <div class="tile dark"><div class="lbl">بانتظارك الآن</div><div class="n2" style="margin-top:3px" id="apprTitle">—</div><div style="font-size:11px;color:#98A2B3;margin-top:3px;line-height:1.6" id="apprSub"></div><button class="btnw" onclick="go('decisions')">فتح القرارات</button></div>
+
+    <div class="tile"><div class="lbl">المشتركون</div><div style="display:flex;justify-content:space-between;align-items:center"><div><div class="n1" id="subs">—</div><div class="up" id="subsToday"></div><div style="font-size:10.5px;color:var(--mut);margin-top:2px" id="subsGoal"></div></div>
+    <div class="ring2"><svg width="58" height="58"><circle cx="29" cy="29" r="24" stroke="#EAECF0" stroke-width="6" fill="none"/><circle id="ring" cx="29" cy="29" r="24" stroke="#155EEF" stroke-width="6" fill="none" stroke-linecap="round" stroke-dasharray="151" stroke-dashoffset="151" transform="rotate(-90 29 29)"/></svg><div class="c" id="ringPct">—</div></div></div></div>
+
+    <div class="tile gold"><div class="lbl">النشر التالي — 19:45</div><div class="n2" style="margin-top:3px">المنامة 🇧🇭</div><div style="font-size:12px;margin-top:3px">اليوم — بعد <b id="cd">—</b></div><div style="font-size:10.5px;opacity:.88;margin-top:2px">الحلقة 27 · الجولة الخليجية</div></div>
+
+    <div class="tile"><div class="lbl">نقاط Flow</div><div class="n1" id="flow">—</div><div style="font-size:11px;color:var(--mut);margin-top:3px;line-height:1.6" id="flowSub"></div></div>
+
+    <div class="tile"><div class="thumb" id="topThumb"><svg width="22" height="22" viewBox="0 0 24 24" fill="#fff"><path d="M8 5v14l11-7z"/></svg></div><div class="lbl">أقوى حلقة نموًا اليوم</div><div style="font-size:13.5px;font-weight:800;margin-top:2px" id="topName">—</div><div style="font-size:11px;color:var(--mut)" id="topMeta"></div></div>
+
+    <div class="tile wide"><div class="lbl">أحدث تعليق على القناة</div><div class="cmt" style="margin-top:5px" id="cmt">—</div><div style="display:flex;justify-content:space-between;align-items:center;margin-top:8px"><span style="font-size:10.5px;color:var(--mut)" id="cmtMeta"></span><button class="btnd" onclick="go('episodes')">كل الحلقات</button></div></div>
+  </div>
+</main>
+
+<main id="tab-episodes">
+  <div class="search">🔍<input id="q" type="search" placeholder="ابحث بمدينة أو كلمة…"></div>
+  <div class="chips" id="filters">
+    <div class="chip on" data-f="all">الكل</div><div class="chip" data-f="new">الأحدث</div><div class="chip" data-f="hot">الأقوى نموًا</div><div class="chip" data-f="care">تحتاج نظرك</div><div class="chip" data-f="top">الأعلى مشاهدة</div>
+  </div>
+  <div id="eps"></div>
+  <div class="tile wide" style="margin:12px 16px;background:#101828;color:#fff;display:flex;justify-content:space-between" id="epSum"></div>
+</main>
+
+<main id="tab-team">
+  <div class="grid" id="teamGrid"></div>
+  <div class="note">تتحدث الحالات من محادثات الفريق عبر زيزو — خالد يطّلع فقط، ولا يدخل أي بيانات بنفسه.</div>
+</main>
+
+<main id="tab-decisions">
+  <div class="sect">بانتظار اعتمادك</div>
+  <div id="pending"></div>
+  <div class="sect">سجل القرارات</div>
+  <div style="margin:4px 16px;background:#fff;border-radius:18px;padding:8px 16px" id="log"></div>
+  <div class="sect">سيناريوهات عند بدر</div>
+  <div style="margin:4px 16px;background:#fff;border-radius:18px;padding:8px 16px" id="scripts"></div>
+  <div class="note">قرارك يُحفظ فورًا في جهازك ويُرحَّل للفريق عبر زيزو — ولا يُنشر أي شيء دون اعتمادك.</div>
+</main>
+
+<div class="nav">
+  <button class="on" data-t="home" onclick="go('home')"><span class="ic">▦</span>الشبكة</button>
+  <button data-t="episodes" onclick="go('episodes')"><span class="ic">▶</span>الحلقات</button>
+  <button data-t="team" onclick="go('team')"><span class="ic">👥</span>الفريق الآن</button>
+  <button data-t="decisions" onclick="go('decisions')"><span class="ic">✓</span>القرارات</button>
+</div>
+
+<script>
+const $=id=>document.getElementById(id);
+const fmt=n=>Number(n||0).toLocaleString('en-US');
+let DATA=null, CONTENT=null, filter='all';
+const GRAD=['linear-gradient(135deg,#0EA5E9,#155EEF)','linear-gradient(135deg,#12B76A,#05603A)','linear-gradient(135deg,#F79009,#B54708)','linear-gradient(135deg,#7A5AF8,#3538CD)','linear-gradient(135deg,#EE46BC,#A11043)','linear-gradient(135deg,#F04438,#B42318)'];
+const grad=s=>{let h=0;for(const c of s)h=(h*31+c.charCodeAt(0))>>>0;return GRAD[h%GRAD.length]};
+const AVC=['#4F46E5','#F79009','#0EA5E9','#12B76A','#7A5AF8','#EE46BC','#F04438','#667085','#3538CD','#98A2B3'];
+const avc=s=>{let h=0;for(const c of s)h=(h*31+c.charCodeAt(0))>>>0;return AVC[h%AVC.length]};
+function go(t){document.querySelectorAll('main').forEach(m=>m.classList.remove('on'));$('tab-'+t).classList.add('on');document.querySelectorAll('.nav button').forEach(b=>b.classList.toggle('on',b.dataset.t===t));window.scrollTo(0,0)}
+async function fetchJ(rel,abs){try{const r=await fetch(rel,{cache:'no-store'});if(r.ok)return await r.json()}catch(e){}const r=await fetch(abs,{cache:'no-store'});return await r.json()}
+function countdown(){const now=new Date();const riy=new Date(now.toLocaleString('en-US',{timeZone:'Asia/Riyadh'}));let t=new Date(riy);t.setHours(19,45,0,0);if(riy>t)t.setDate(t.getDate()+1);let s=Math.floor((t-riy)/1000);const h=String(Math.floor(s/3600)).padStart(2,'0'),m=String(Math.floor(s%3600/60)).padStart(2,'0'),ss=String(s%60).padStart(2,'0');$('cd').textContent=h+':'+m+':'+ss}
+setInterval(countdown,1000);countdown();
+function epTag(e,topViews){const ageH=(Date.now()-new Date(e.published_at))/36e5;if(e.growth_24h>=50)return['tg','تنفجر — نمو استثنائي 🔥'];if(e.views===topViews)return['tb','الأعلى مشاهدة بالقناة'];if(ageH<72)return['tn','قيد القياس — 24/72 ساعة'];if(e.outlier!==null&&e.outlier!==undefined&&e.outlier<0.1&&ageH>=72)return['tr','دون المسار — تحتاج نظرك'];return['tn','نمو مستقر']}
+function renderHome(){const y=DATA.youtube,eps=y.episodes||[];
+ $('views').textContent=fmt(y.total_views);$('growth').textContent='▲ +'+fmt(y.growth_today)+' اليوم';
+ $('upd').textContent='تحديث '+new Date(DATA.updated_at).toLocaleTimeString('ar-SA',{hour:'2-digit',minute:'2-digit'});
+ const h=(DATA.history||[]).slice(-30);if(h.length>1){const mx=Math.max(...h.map(x=>x.views)),mn=Math.min(...h.map(x=>x.views));const pts=h.map((x,i)=>`${(i/(h.length-1)*326).toFixed(1)},${(58-((x.views-mn)/Math.max(1,mx-mn))*50).toFixed(1)}`).join(' ');$('spark').innerHTML=`<path d="M${pts.replaceAll(' ',' L')} L326,64 L0,64 Z" fill="rgba(21,94,239,.10)" stroke="none"/><polyline points="${pts}" fill="none" stroke="#155EEF" stroke-width="2.5"/>`}
+ $('subs').textContent=fmt(y.subscribers);const goal=y.goal_subscribers||1000,pct=Math.min(100,Math.round(y.subscribers/goal*100));
+ $('subsGoal').textContent='الهدف '+fmt(goal);$('ringPct').textContent=pct+'%';$('ring').style.strokeDashoffset=151-(151*pct/100);
+ $('subsToday').textContent='يبعد '+fmt(goal-y.subscribers)+' مشترك عن الهدف';
+ const f=DATA.flow||{};$('flow').textContent=fmt(f.balance);$('flowSub').innerHTML='تكلفة الحلقة '+(f.per_episode||45)+' نقطة<br>تكفي ~'+Math.floor((f.balance||0)/(f.per_episode||45))+' حلقة قادمة';
+ const hot=[...eps].sort((a,b)=>(b.growth_24h||0)-(a.growth_24h||0))[0];
+ if(hot){$('topName').textContent=hot.city;$('topMeta').textContent='+'+fmt(hot.growth_24h)+' مشاهدة آخر 24 ساعة · الإجمالي '+fmt(hot.views);$('topThumb').style.background=grad(hot.city)}
+ const cm=(DATA.comments||[]).slice().sort((a,b)=>new Date(b.t)-new Date(a.t))[0];
+ if(cm){$('cmt').innerHTML='«'+cm.text+'» — <b>'+cm.author+'</b>';$('cmtMeta').textContent='على حلقة '+cm.city}
+ renderApprTile()}
+function renderApprTile(){const dec=JSON.parse(localStorage.getItem('sq_v2_dec')||'{}');const pend=(CONTENT.approvals||[]).filter(a=>a.status==='pending'&&!dec[a.id]);
+ $('apprTitle').textContent=pend.length?('عندك '+pend.length+' بانتظار القرار'):'لا شيء ينتظرك ✓';
+ $('apprSub').textContent=pend.length?pend[0].title:'كل القرارات محسومة — الفريق شغال على خطته'}
+function renderEps(){const y=DATA.youtube;let eps=[...(y.episodes||[])];const topViews=Math.max(...eps.map(e=>e.views));
+ const q=($('q').value||'').trim();if(q)eps=eps.filter(e=>(e.city+(e.title||'')).includes(q));
+ if(filter==='new')eps.sort((a,b)=>new Date(b.published_at)-new Date(a.published_at));
+ else if(filter==='hot')eps.sort((a,b)=>(b.growth_24h||0)-(a.growth_24h||0));
+ else if(filter==='top')eps.sort((a,b)=>b.views-a.views);
+ else if(filter==='care')eps=eps.filter(e=>{const ageH=(Date.now()-new Date(e.published_at))/36e5;return e.outlier<0.1&&ageH>=72});
+ else eps.sort((a,b)=>new Date(b.published_at)-new Date(a.published_at));
+ $('eps').innerHTML=eps.length?eps.map(e=>{const[tg,tx]=epTag(e,topViews);const d=new Date(e.published_at).toLocaleDateString('ar-SA',{day:'numeric',month:'long'});
+  return `<a class="ep" href="https://youtube.com/watch?v=${e.id}" target="_blank" rel="noopener"><div class="th" style="background:${grad(e.city)}"><div class="pl"><svg width="11" height="11" viewBox="0 0 24 24" fill="#fff"><path d="M8 5v14l11-7z"/></svg></div></div><div class="b"><div class="t1">${e.title||e.city}</div><div class="mt"><b>${fmt(e.views)}</b> مشاهدة · <b>${fmt(e.likes)}</b> إعجاب · ${d}</div><span class="tag ${tg}">${tx}</span></div></a>`}).join(''):'<div class="empty">لا نتائج مطابقة — جرّب كلمة ثانية</div>';
+ const avg=Math.round(y.total_views/Math.max(1,(y.episodes||[]).length));
+ $('epSum').innerHTML=`<div><div style="font-size:18px;font-weight:800">${fmt(y.total_views)}</div><div style="font-size:10px;color:#98A2B3">إجمالي المشاهدات</div></div><div><div style="font-size:18px;font-weight:800">${fmt(avg)}</div><div style="font-size:10px;color:#98A2B3">متوسط الحلقة</div></div><div><div style="font-size:18px;font-weight:800">${fmt(y.total_likes)}</div><div style="font-size:10px;color:#98A2B3">إجمالي الإعجاب</div></div>`}
+function renderTeam(){const team=CONTENT.team||[];const work=team.filter(m=>m.tone==='work').length,wait=team.filter(m=>m.tone==='wait').length,stop=team.filter(m=>m.tone==='stop').length;
+ $('teamGrid').innerHTML=`<div class="wide-dark"><div style="font-size:13.5px;font-weight:800">👥 ${work} شغالين الآن · ${wait} بانتظار غيرهم · ${stop} متوقف بأمرك</div><div style="font-size:10.5px;color:#98A2B3;margin-top:3px">وش شغّال عليه كل واحد — محدّثة من محادثاتهم عبر زيزو</div></div>`+
+ team.map(m=>`<div class="ttile"><div class="r1"><div class="av" style="background:${avc(m.name)}">${m.name[0]}</div><span class="st ${m.tone==='work'?'sg':m.tone==='stop'?'ss':'sw'}">${m.status}</span></div><div class="nm">${m.name}</div><div class="rl">${m.role}</div><div class="tk">${m.task}</div><div class="up2">${m.updated||''}</div></div>`).join('')}
+function renderDecisions(){const dec=JSON.parse(localStorage.getItem('sq_v2_dec')||'{}');const pend=(CONTENT.approvals||[]).filter(a=>a.status==='pending'&&!dec[a.id]);
+ $('pending').innerHTML=pend.length?pend.map(a=>`<div class="appr"><div class="ti">${a.title}</div><div class="dt">${a.detail||''}</div><div class="by">من ${a.by||'الفريق'} · ${a.at?new Date(a.at).toLocaleDateString('ar-SA',{day:'numeric',month:'long'}):''}</div><div class="row"><button class="okb" onclick="decide('${a.id}','approved')">✓ اعتماد</button><button class="nob" onclick="decide('${a.id}','rejected')">✗ ردّ</button></div></div>`).join(''):'<div class="empty">لا قرارات معلّقة — كل شيء محسوم ✓</div>';
+ const logs=(CONTENT.approvals||[]).filter(a=>a.status!=='pending'||dec[a.id]);
+ $('log').innerHTML=logs.length?logs.map(a=>{const st=dec[a.id]||a.status;return `<div class="done-item">${st==='approved'?'✅':st==='rejected'?'⛔':'•'} ${a.title} <span style="color:var(--mut)">— ${st==='approved'?'معتمد':st==='rejected'?'مردود':st}</span></div>`}).join(''):'<div class="done-item">لا قرارات سابقة بعد</div>';
+ const sc=CONTENT.scripts||[];$('scripts').innerHTML=sc.length?sc.map(s=>`<div class="done-item">📝 ${s.city||s.title||'سيناريو'} <span style="color:var(--mut)">— ${s.status==='pending'?'بانتظار اعتماد خالد':s.status||''}</span></div>`).join(''):'<div class="done-item">لا مسودات حاليًا</div>';
+ renderApprTile()}
+function decide(id,st){const dec=JSON.parse(localStorage.getItem('sq_v2_dec')||'{}');dec[id]=st;localStorage.setItem('sq_v2_dec',JSON.stringify(dec));renderDecisions()}
+$('q').addEventListener('input',renderEps);
+document.querySelectorAll('#filters .chip').forEach(ch=>ch.addEventListener('click',()=>{document.querySelectorAll('#filters .chip').forEach(c=>c.classList.remove('on'));ch.classList.add('on');filter=ch.dataset.f;renderEps()}));
+async function load(){try{DATA=await fetchJ('../data.json','https://bigkay44.github.io/data.json');CONTENT=await fetchJ('../content.json','https://bigkay44.github.io/content.json');
+ $('sync').textContent='● متزامن '+new Date(DATA.updated_at).toLocaleTimeString('ar-SA',{hour:'2-digit',minute:'2-digit'});
+ renderHome();renderEps();renderTeam();renderDecisions()}catch(e){$('sync').textContent='⚠️ تعذّر الاتصال — إعادة محاولة';}}
+load();setInterval(load,60000);
+</script>
+</body>
+</html>
