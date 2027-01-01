@@ -1,10 +1,10 @@
 {
- "updated_at": "2027-01-01T20:15:05+03:00",
+ "updated_at": "2027-01-01T20:20:19+03:00",
  "source": "GitHub Actions — YouTube API",
  "youtube": {
   "subscribers": 168,
   "goal_subscribers": 1000,
-  "total_views": 42260,
+  "total_views": 42262,
   "goal_views": 25000,
   "total_likes": 1005,
   "total_comments": 60,
@@ -13,24 +13,24 @@
    {
     "city": "مكة المكرمة",
     "id": "Ixwk2FL60kw",
-    "views": 10096,
+    "views": 10095,
     "likes": 187,
     "comments": 12,
     "views_mark": 10096,
     "published_at": "2026-12-18T08:42:02Z",
-    "growth_24h": 17,
+    "growth_24h": 16,
     "vph": 29.3,
     "outlier": 6.22
    },
    {
     "city": "الرياض",
     "id": "SGbl689wejg",
-    "views": 7157,
+    "views": 7156,
     "likes": 116,
     "comments": 11,
     "views_mark": 7101,
     "published_at": "2026-12-18T08:15:25Z",
-    "growth_24h": 13,
+    "growth_24h": 12,
     "vph": 20.7,
     "outlier": 4.41
    },
@@ -73,12 +73,12 @@
    {
     "city": "حائل",
     "id": "VqyP_tjvxF0",
-    "views": 1304,
+    "views": 1303,
     "likes": 43,
     "comments": 4,
     "views_mark": 1302,
     "published_at": "2026-12-18T11:04:51Z",
-    "growth_24h": 5,
+    "growth_24h": 4,
     "vph": 3.8,
     "outlier": 0.8
    },
@@ -97,36 +97,36 @@
    {
     "city": "الطائف",
     "id": "L4RAkPaUS3U",
-    "views": 466,
+    "views": 467,
     "likes": 14,
     "comments": 1,
-    "views_mark": 367,
+    "views_mark": 467,
     "published_at": "2026-12-18T09:56:07Z",
-    "growth_24h": 5,
+    "growth_24h": 6,
     "vph": 1.4,
     "outlier": 0.29
    },
    {
     "city": "جدة",
     "id": "yD0O3DseEns",
-    "views": 1478,
+    "views": 1479,
     "likes": 43,
     "comments": 1,
     "views_mark": 1468,
     "published_at": "2026-12-18T16:45:11Z",
-    "growth_24h": 4,
+    "growth_24h": 5,
     "vph": 4.4,
     "outlier": 0.91
    },
    {
     "city": "رجال ألمع",
     "id": "By5CDHDFRE4",
-    "views": 1398,
+    "views": 1399,
     "likes": 21,
     "comments": 0,
     "views_mark": 1368,
     "published_at": "2026-12-20T09:45:34Z",
-    "growth_24h": 4,
+    "growth_24h": 5,
     "vph": 4.7,
     "outlier": 0.86
    },
@@ -169,12 +169,12 @@
    {
     "city": "الباحة",
     "id": "U5ihJXYO86g",
-    "views": 1704,
+    "views": 1702,
     "likes": 58,
     "comments": 2,
     "views_mark": 1681,
     "published_at": "2026-12-22T09:45:22Z",
-    "growth_24h": 8,
+    "growth_24h": 6,
     "vph": 6.9,
     "outlier": 1.05
    },
@@ -217,24 +217,24 @@
    {
     "city": "الجبيل",
     "id": "kgVMmivfTXg",
-    "views": 250,
+    "views": 251,
     "likes": 5,
     "comments": 2,
     "views_mark": 161,
     "published_at": "2026-12-24T16:45:07Z",
-    "growth_24h": 6,
+    "growth_24h": 7,
     "vph": 1.3,
     "outlier": 0.15
    },
    {
     "city": "الأحساء",
     "id": "TSiQ_a0FXVc",
-    "views": 1125,
+    "views": 1126,
     "likes": 27,
     "comments": 2,
     "views_mark": 1108,
     "published_at": "2026-12-25T10:30:03Z",
-    "growth_24h": 7,
+    "growth_24h": 8,
     "vph": 6.4,
     "outlier": 0.69
    },
@@ -294,12 +294,12 @@
     "city": "جدة ٢",
     "id": "RJXYDrqFEHQ",
     "title": "جدة ٢ | نزلنا تحت بحر جدة… وقابلنا قرش! 🦈",
-    "views": 2324,
+    "views": 2327,
     "likes": 66,
     "comments": 1,
     "views_mark": 2297,
     "published_at": "2026-12-30T16:43:49Z",
-    "growth_24h": 675,
+    "growth_24h": 678,
     "vph": 47.9,
     "outlier": 1.43
    },
@@ -307,12 +307,12 @@
     "city": "حائل ٢",
     "id": "D4L8iaIoFSg",
     "title": "حائل ٢ | رحنا مريفق بطلب متابعنا… واستقبلونا بالقهوة والتمر! ☕",
-    "views": 12,
+    "views": 13,
     "likes": 2,
     "comments": 1,
     "views_mark": 1,
     "published_at": "2026-12-31T16:43:43Z",
-    "growth_24h": 11,
+    "growth_24h": 12,
     "vph": 0.5,
     "outlier": 0.01
    },
@@ -320,13 +320,13 @@
     "city": "الكويت",
     "id": "6zM9K1q0ra8",
     "title": "الكويت | الكرات الزرقاء الشهيرة… أصلها خزانات ماء؟! 🔵",
-    "views": 16,
+    "views": 19,
     "likes": 0,
     "comments": 1,
     "views_mark": 16,
     "published_at": "2027-01-01T16:45:51Z",
     "growth_24h": null,
-    "vph": 32.8,
+    "vph": 33.1,
     "outlier": 0.01
    },
    {
@@ -337,10 +337,10 @@
     "likes": 0,
     "comments": 0,
     "views_mark": 0,
-    "published_at": "2027-01-01T17:19:00Z",
+    "published_at": "2027-01-01T17:18:52Z",
     "growth_24h": null,
     "vph": 0.0,
-    "outlier": 0.0
+    "outlier": null
    }
   ],
   "next": {
@@ -350,6 +350,14 @@
  },
  "events_baseline": true,
  "events": [
+  {
+   "t": "2027-01-01T20:20:19+03:00",
+   "kind": "views",
+   "cat": "win",
+   "text": "📈 حلقة <b>الطائف</b> زادت <b>100 مشاهدة</b> — وصلت 467.",
+   "video_id": "L4RAkPaUS3U",
+   "url": "https://www.youtube.com/watch?v=L4RAkPaUS3U"
+  },
   {
    "t": "2027-01-01T20:15:05+03:00",
    "kind": "subs",
@@ -809,14 +817,6 @@
    "kind": "subs",
    "cat": "win",
    "text": "🎉 مشترك جديد! صار عدد المشتركين <b>162</b>"
-  },
-  {
-   "t": "2026-12-30T23:17:55+03:00",
-   "kind": "views",
-   "cat": "win",
-   "text": "📈 حلقة <b>جدة ٢</b> زادت <b>261 مشاهدة</b> — وصلت 613.",
-   "video_id": "RJXYDrqFEHQ",
-   "url": "https://www.youtube.com/watch?v=RJXYDrqFEHQ"
   }
  ],
  "tiktok": {
@@ -6459,6 +6459,40 @@
     "RJXYDrqFEHQ": 2324,
     "D4L8iaIoFSg": 12,
     "6zM9K1q0ra8": 16
+   }
+  },
+  {
+   "t": "2027-01-01T20:20:19+03:00",
+   "subs": 168,
+   "views": 42262,
+   "eps": {
+    "Ixwk2FL60kw": 10095,
+    "SGbl689wejg": 7156,
+    "n92ZyajLqEI": 3869,
+    "hc1BZurOECQ": 1299,
+    "cO6x-VGAn9Q": 788,
+    "VqyP_tjvxF0": 1303,
+    "Xv6UJe9nz4I": 184,
+    "L4RAkPaUS3U": 467,
+    "yD0O3DseEns": 1479,
+    "By5CDHDFRE4": 1399,
+    "6ZE4VpM1goE": 109,
+    "y9tCiRjAZvc": 1429,
+    "zkckgAmNsU8": 179,
+    "U5ihJXYO86g": 1702,
+    "ATSIikGedCA": 171,
+    "_oqrBF8wJXY": 151,
+    "QxqWoMtGEyw": 1127,
+    "kgVMmivfTXg": 251,
+    "TSiQ_a0FXVc": 1126,
+    "SNwQkP-OJf0": 352,
+    "xslPe5A2Dzc": 1470,
+    "T6fjQW3gk5o": 3737,
+    "YyNlJqzOzU8": 28,
+    "RJXYDrqFEHQ": 2327,
+    "D4L8iaIoFSg": 13,
+    "6zM9K1q0ra8": 19,
+    "3CESHn58zKM": 0
    }
   }
  ],
