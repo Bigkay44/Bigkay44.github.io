@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-01T18:06:32+03:00",
+ "updated_at": "2027-01-01T18:16:18+03:00",
  "source": "GitHub Actions — YouTube API",
  "youtube": {
   "subscribers": 167,
@@ -13,14 +13,14 @@
    {
     "city": "مكة المكرمة",
     "id": "Ixwk2FL60kw",
-    "views": 10094,
+    "views": 10095,
     "likes": 187,
     "comments": 12,
     "views_mark": 9996,
     "published_at": "2026-12-18T08:42:02Z",
-    "growth_24h": 15,
+    "growth_24h": 16,
     "vph": 29.5,
-    "outlier": 5.99
+    "outlier": 5.98
    },
    {
     "city": "الرياض",
@@ -193,12 +193,12 @@
    {
     "city": "الظهران",
     "id": "_oqrBF8wJXY",
-    "views": 149,
+    "views": 150,
     "likes": 4,
     "comments": 1,
     "views_mark": 86,
     "published_at": "2026-12-23T09:45:03Z",
-    "growth_24h": 5,
+    "growth_24h": 6,
     "vph": 0.7,
     "outlier": 0.09
    },
@@ -294,13 +294,13 @@
     "city": "جدة ٢",
     "id": "RJXYDrqFEHQ",
     "title": "جدة ٢ | نزلنا تحت بحر جدة… وقابلنا قرش! 🦈",
-    "views": 2287,
+    "views": 2297,
     "likes": 64,
     "comments": 1,
     "views_mark": 2297,
     "published_at": "2026-12-30T16:43:49Z",
-    "growth_24h": 722,
-    "vph": 49.3,
+    "growth_24h": 732,
+    "vph": 49.4,
     "outlier": 1.36
    },
    {
@@ -6384,6 +6384,38 @@
     "T6fjQW3gk5o": 3737,
     "YyNlJqzOzU8": 28,
     "RJXYDrqFEHQ": 2287,
+    "D4L8iaIoFSg": 12
+   }
+  },
+  {
+   "t": "2027-01-01T18:16:18+03:00",
+   "subs": 167,
+   "views": 42199,
+   "eps": {
+    "Ixwk2FL60kw": 10095,
+    "SGbl689wejg": 7156,
+    "n92ZyajLqEI": 3868,
+    "hc1BZurOECQ": 1299,
+    "cO6x-VGAn9Q": 788,
+    "VqyP_tjvxF0": 1303,
+    "Xv6UJe9nz4I": 184,
+    "L4RAkPaUS3U": 466,
+    "yD0O3DseEns": 1478,
+    "By5CDHDFRE4": 1398,
+    "6ZE4VpM1goE": 109,
+    "y9tCiRjAZvc": 1429,
+    "zkckgAmNsU8": 179,
+    "U5ihJXYO86g": 1702,
+    "ATSIikGedCA": 171,
+    "_oqrBF8wJXY": 150,
+    "QxqWoMtGEyw": 1127,
+    "kgVMmivfTXg": 250,
+    "TSiQ_a0FXVc": 1125,
+    "SNwQkP-OJf0": 351,
+    "xslPe5A2Dzc": 1470,
+    "T6fjQW3gk5o": 3737,
+    "YyNlJqzOzU8": 28,
+    "RJXYDrqFEHQ": 2297,
     "D4L8iaIoFSg": 12
    }
   }
