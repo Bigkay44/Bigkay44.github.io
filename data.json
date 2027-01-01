@@ -1,10 +1,10 @@
 {
- "updated_at": "2027-01-01T18:52:06+03:00",
+ "updated_at": "2027-01-01T18:58:36+03:00",
  "source": "GitHub Actions — YouTube API",
  "youtube": {
   "subscribers": 167,
   "goal_subscribers": 1000,
-  "total_views": 42236,
+  "total_views": 42228,
   "goal_views": 25000,
   "total_likes": 1003,
   "total_comments": 59,
@@ -157,24 +157,24 @@
    {
     "city": "محايل عسير",
     "id": "zkckgAmNsU8",
-    "views": 179,
+    "views": 178,
     "likes": 8,
     "comments": 2,
     "views_mark": 109,
     "published_at": "2026-12-21T17:33:58Z",
-    "growth_24h": 13,
+    "growth_24h": 12,
     "vph": 0.7,
     "outlier": 0.11
    },
    {
     "city": "الباحة",
     "id": "U5ihJXYO86g",
-    "views": 1704,
+    "views": 1702,
     "likes": 58,
     "comments": 2,
     "views_mark": 1681,
     "published_at": "2026-12-22T09:45:22Z",
-    "growth_24h": 8,
+    "growth_24h": 6,
     "vph": 6.9,
     "outlier": 1.01
    },
@@ -193,12 +193,12 @@
    {
     "city": "الظهران",
     "id": "_oqrBF8wJXY",
-    "views": 150,
+    "views": 149,
     "likes": 4,
     "comments": 1,
     "views_mark": 86,
     "published_at": "2026-12-23T09:45:03Z",
-    "growth_24h": 6,
+    "growth_24h": 5,
     "vph": 0.7,
     "outlier": 0.09
    },
@@ -294,13 +294,13 @@
     "city": "جدة ٢",
     "id": "RJXYDrqFEHQ",
     "title": "جدة ٢ | نزلنا تحت بحر جدة… وقابلنا قرش! 🦈",
-    "views": 2319,
+    "views": 2309,
     "likes": 64,
     "comments": 1,
     "views_mark": 2297,
     "published_at": "2026-12-30T16:43:49Z",
-    "growth_24h": 720,
-    "vph": 49.2,
+    "growth_24h": 710,
+    "vph": 48.9,
     "outlier": 1.37
    },
    {
@@ -6391,6 +6391,38 @@
     "T6fjQW3gk5o": 3737,
     "YyNlJqzOzU8": 28,
     "RJXYDrqFEHQ": 2319,
+    "D4L8iaIoFSg": 12
+   }
+  },
+  {
+   "t": "2027-01-01T18:58:36+03:00",
+   "subs": 167,
+   "views": 42228,
+   "eps": {
+    "Ixwk2FL60kw": 10096,
+    "SGbl689wejg": 7156,
+    "n92ZyajLqEI": 3868,
+    "hc1BZurOECQ": 1299,
+    "cO6x-VGAn9Q": 788,
+    "VqyP_tjvxF0": 1303,
+    "Xv6UJe9nz4I": 184,
+    "L4RAkPaUS3U": 466,
+    "yD0O3DseEns": 1478,
+    "By5CDHDFRE4": 1398,
+    "6ZE4VpM1goE": 109,
+    "y9tCiRjAZvc": 1429,
+    "zkckgAmNsU8": 178,
+    "U5ihJXYO86g": 1702,
+    "ATSIikGedCA": 171,
+    "_oqrBF8wJXY": 149,
+    "QxqWoMtGEyw": 1127,
+    "kgVMmivfTXg": 250,
+    "TSiQ_a0FXVc": 1125,
+    "SNwQkP-OJf0": 351,
+    "xslPe5A2Dzc": 1470,
+    "T6fjQW3gk5o": 3737,
+    "YyNlJqzOzU8": 28,
+    "RJXYDrqFEHQ": 2309,
     "D4L8iaIoFSg": 12
    }
   }
