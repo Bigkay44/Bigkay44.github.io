@@ -1,10 +1,10 @@
 {
- "updated_at": "2027-01-02T12:22:36+03:00",
+ "updated_at": "2027-01-02T12:37:12+03:00",
  "source": "GitHub Actions — YouTube API",
  "youtube": {
   "subscribers": 170,
   "goal_subscribers": 1000,
-  "total_views": 42745,
+  "total_views": 42742,
   "goal_views": 25000,
   "total_likes": 1010,
   "total_comments": 60,
@@ -274,7 +274,7 @@
     "views_mark": 3704,
     "published_at": "2026-12-28T16:47:26Z",
     "growth_24h": 10,
-    "vph": 33.3,
+    "vph": 33.2,
     "outlier": 2.37
    },
    {
@@ -294,14 +294,14 @@
     "city": "جدة ٢",
     "id": "RJXYDrqFEHQ",
     "title": "جدة ٢ | نزلنا تحت بحر جدة… وقابلنا قرش! 🦈",
-    "views": 2382,
+    "views": 2376,
     "likes": 66,
     "comments": 1,
     "views_mark": 2297,
     "published_at": "2026-12-30T16:43:49Z",
-    "growth_24h": 124,
-    "vph": 36.8,
-    "outlier": 1.51
+    "growth_24h": 113,
+    "vph": 36.6,
+    "outlier": 1.5
    },
    {
     "city": "حائل ٢",
@@ -320,13 +320,13 @@
     "city": "الكويت",
     "id": "6zM9K1q0ra8",
     "title": "الكويت | الكرات الزرقاء الشهيرة… أصلها خزانات ماء؟! 🔵",
-    "views": 264,
+    "views": 261,
     "likes": 6,
     "comments": 1,
     "views_mark": 237,
     "published_at": "2027-01-01T16:45:51Z",
     "growth_24h": null,
-    "vph": 15.9,
+    "vph": 15.5,
     "outlier": 0.17
    },
    {
@@ -4535,38 +4535,6 @@
    }
   },
   {
-   "t": "2027-01-01T12:11:06+03:00",
-   "subs": 167,
-   "views": 42128,
-   "eps": {
-    "Ixwk2FL60kw": 10087,
-    "SGbl689wejg": 7154,
-    "n92ZyajLqEI": 3867,
-    "hc1BZurOECQ": 1298,
-    "cO6x-VGAn9Q": 787,
-    "VqyP_tjvxF0": 1302,
-    "Xv6UJe9nz4I": 183,
-    "L4RAkPaUS3U": 465,
-    "yD0O3DseEns": 1477,
-    "By5CDHDFRE4": 1397,
-    "6ZE4VpM1goE": 108,
-    "y9tCiRjAZvc": 1428,
-    "zkckgAmNsU8": 173,
-    "U5ihJXYO86g": 1700,
-    "ATSIikGedCA": 170,
-    "_oqrBF8wJXY": 148,
-    "QxqWoMtGEyw": 1125,
-    "kgVMmivfTXg": 249,
-    "TSiQ_a0FXVc": 1124,
-    "SNwQkP-OJf0": 350,
-    "xslPe5A2Dzc": 1468,
-    "T6fjQW3gk5o": 3736,
-    "YyNlJqzOzU8": 27,
-    "RJXYDrqFEHQ": 2258,
-    "D4L8iaIoFSg": 9
-   }
-  },
-  {
    "t": "2027-01-01T12:36:56+03:00",
    "subs": 167,
    "views": 42128,
@@ -6902,6 +6870,40 @@
     "RJXYDrqFEHQ": 2382,
     "D4L8iaIoFSg": 21,
     "6zM9K1q0ra8": 264,
+    "3CESHn58zKM": 5
+   }
+  },
+  {
+   "t": "2027-01-02T12:37:12+03:00",
+   "subs": 170,
+   "views": 42742,
+   "eps": {
+    "Ixwk2FL60kw": 10103,
+    "SGbl689wejg": 7168,
+    "n92ZyajLqEI": 3874,
+    "hc1BZurOECQ": 1304,
+    "cO6x-VGAn9Q": 800,
+    "VqyP_tjvxF0": 1310,
+    "Xv6UJe9nz4I": 190,
+    "L4RAkPaUS3U": 471,
+    "yD0O3DseEns": 1487,
+    "By5CDHDFRE4": 1404,
+    "6ZE4VpM1goE": 115,
+    "y9tCiRjAZvc": 1436,
+    "zkckgAmNsU8": 188,
+    "U5ihJXYO86g": 1710,
+    "ATSIikGedCA": 176,
+    "_oqrBF8wJXY": 157,
+    "QxqWoMtGEyw": 1134,
+    "kgVMmivfTXg": 257,
+    "TSiQ_a0FXVc": 1133,
+    "SNwQkP-OJf0": 358,
+    "xslPe5A2Dzc": 1478,
+    "T6fjQW3gk5o": 3746,
+    "YyNlJqzOzU8": 36,
+    "RJXYDrqFEHQ": 2376,
+    "D4L8iaIoFSg": 21,
+    "6zM9K1q0ra8": 261,
     "3CESHn58zKM": 5
    }
   }
