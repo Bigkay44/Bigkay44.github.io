@@ -1,10 +1,10 @@
 {
- "updated_at": "2027-01-02T06:11:38+03:00",
+ "updated_at": "2027-01-02T06:45:00+03:00",
  "source": "GitHub Actions — YouTube API",
  "youtube": {
   "subscribers": 170,
   "goal_subscribers": 1000,
-  "total_views": 42705,
+  "total_views": 42689,
   "goal_views": 25000,
   "total_likes": 1010,
   "total_comments": 60,
@@ -55,7 +55,7 @@
     "views_mark": 1303,
     "published_at": "2026-12-19T09:45:17Z",
     "growth_24h": 6,
-    "vph": 4.0,
+    "vph": 3.9,
     "outlier": 0.82
    },
    {
@@ -157,12 +157,12 @@
    {
     "city": "محايل عسير",
     "id": "zkckgAmNsU8",
-    "views": 187,
+    "views": 186,
     "likes": 8,
     "comments": 2,
     "views_mark": 109,
     "published_at": "2026-12-21T17:33:58Z",
-    "growth_24h": 15,
+    "growth_24h": 14,
     "vph": 0.7,
     "outlier": 0.12
    },
@@ -217,12 +217,12 @@
    {
     "city": "الجبيل",
     "id": "kgVMmivfTXg",
-    "views": 256,
+    "views": 255,
     "likes": 5,
     "comments": 2,
     "views_mark": 161,
     "published_at": "2026-12-24T16:45:07Z",
-    "growth_24h": 10,
+    "growth_24h": 9,
     "vph": 1.3,
     "outlier": 0.16
    },
@@ -274,7 +274,7 @@
     "views_mark": 3704,
     "published_at": "2026-12-28T16:47:26Z",
     "growth_24h": 10,
-    "vph": 35.2,
+    "vph": 35.0,
     "outlier": 2.37
    },
    {
@@ -294,13 +294,13 @@
     "city": "جدة ٢",
     "id": "RJXYDrqFEHQ",
     "title": "جدة ٢ | نزلنا تحت بحر جدة… وقابلنا قرش! 🦈",
-    "views": 2370,
+    "views": 2369,
     "likes": 66,
     "comments": 1,
     "views_mark": 2297,
     "published_at": "2026-12-30T16:43:49Z",
-    "growth_24h": 145,
-    "vph": 40.5,
+    "growth_24h": 115,
+    "vph": 40.1,
     "outlier": 1.5
    },
    {
@@ -312,7 +312,7 @@
     "comments": 1,
     "views_mark": 1,
     "published_at": "2026-12-31T16:43:43Z",
-    "growth_24h": 14,
+    "growth_24h": 13,
     "vph": 0.6,
     "outlier": 0.01
    },
@@ -326,20 +326,20 @@
     "views_mark": 237,
     "published_at": "2027-01-01T16:45:51Z",
     "growth_24h": null,
-    "vph": 24.8,
+    "vph": 23.6,
     "outlier": 0.16
    },
    {
     "city": "المنطقة الشرقية",
     "id": "3CESHn58zKM",
     "title": "سعود وشقران | رحلة المنطقة الشرقية كاملة 🌊 الخبر والظهران والدمام والجبيل والأحساء والقطيف",
-    "views": 4,
+    "views": 3,
     "likes": 0,
     "comments": 0,
     "views_mark": 1,
     "published_at": "2027-01-01T17:18:52Z",
     "growth_24h": null,
-    "vph": 0.4,
+    "vph": 0.3,
     "outlier": 0.0
    }
   ],
@@ -1093,32 +1093,6 @@
     "QxqWoMtGEyw": 984,
     "kgVMmivfTXg": 173,
     "TSiQ_a0FXVc": 704
-   }
-  },
-  {
-   "t": "2026-12-26T05:29:23+03:00",
-   "subs": 127,
-   "views": 32537,
-   "eps": {
-    "Ixwk2FL60kw": 9793,
-    "SGbl689wejg": 7085,
-    "n92ZyajLqEI": 3819,
-    "hc1BZurOECQ": 1263,
-    "cO6x-VGAn9Q": 744,
-    "VqyP_tjvxF0": 1258,
-    "Xv6UJe9nz4I": 132,
-    "L4RAkPaUS3U": 414,
-    "yD0O3DseEns": 1422,
-    "By5CDHDFRE4": 1350,
-    "6ZE4VpM1goE": 62,
-    "y9tCiRjAZvc": 1384,
-    "zkckgAmNsU8": 68,
-    "U5ihJXYO86g": 1643,
-    "ATSIikGedCA": 117,
-    "_oqrBF8wJXY": 87,
-    "QxqWoMtGEyw": 994,
-    "kgVMmivfTXg": 177,
-    "TSiQ_a0FXVc": 723
    }
   },
   {
@@ -4499,38 +4473,6 @@
    }
   },
   {
-   "t": "2027-01-01T06:08:06+03:00",
-   "subs": 167,
-   "views": 42075,
-   "eps": {
-    "Ixwk2FL60kw": 10086,
-    "SGbl689wejg": 7154,
-    "n92ZyajLqEI": 3866,
-    "hc1BZurOECQ": 1297,
-    "cO6x-VGAn9Q": 786,
-    "VqyP_tjvxF0": 1301,
-    "Xv6UJe9nz4I": 182,
-    "L4RAkPaUS3U": 464,
-    "yD0O3DseEns": 1476,
-    "By5CDHDFRE4": 1396,
-    "6ZE4VpM1goE": 108,
-    "y9tCiRjAZvc": 1427,
-    "zkckgAmNsU8": 172,
-    "U5ihJXYO86g": 1699,
-    "ATSIikGedCA": 169,
-    "_oqrBF8wJXY": 147,
-    "QxqWoMtGEyw": 1122,
-    "kgVMmivfTXg": 246,
-    "TSiQ_a0FXVc": 1123,
-    "SNwQkP-OJf0": 349,
-    "xslPe5A2Dzc": 1467,
-    "T6fjQW3gk5o": 3734,
-    "YyNlJqzOzU8": 25,
-    "RJXYDrqFEHQ": 2225,
-    "D4L8iaIoFSg": 6
-   }
-  },
-  {
    "t": "2027-01-01T06:23:56+03:00",
    "subs": 167,
    "views": 42094,
@@ -6705,6 +6647,40 @@
     "D4L8iaIoFSg": 20,
     "6zM9K1q0ra8": 259,
     "3CESHn58zKM": 4
+   }
+  },
+  {
+   "t": "2027-01-02T06:45:00+03:00",
+   "subs": 170,
+   "views": 42689,
+   "eps": {
+    "Ixwk2FL60kw": 10102,
+    "SGbl689wejg": 7167,
+    "n92ZyajLqEI": 3873,
+    "hc1BZurOECQ": 1303,
+    "cO6x-VGAn9Q": 799,
+    "VqyP_tjvxF0": 1309,
+    "Xv6UJe9nz4I": 189,
+    "L4RAkPaUS3U": 470,
+    "yD0O3DseEns": 1486,
+    "By5CDHDFRE4": 1403,
+    "6ZE4VpM1goE": 114,
+    "y9tCiRjAZvc": 1435,
+    "zkckgAmNsU8": 186,
+    "U5ihJXYO86g": 1709,
+    "ATSIikGedCA": 175,
+    "_oqrBF8wJXY": 156,
+    "QxqWoMtGEyw": 1133,
+    "kgVMmivfTXg": 255,
+    "TSiQ_a0FXVc": 1132,
+    "SNwQkP-OJf0": 357,
+    "xslPe5A2Dzc": 1476,
+    "T6fjQW3gk5o": 3744,
+    "YyNlJqzOzU8": 34,
+    "RJXYDrqFEHQ": 2369,
+    "D4L8iaIoFSg": 20,
+    "6zM9K1q0ra8": 259,
+    "3CESHn58zKM": 3
    }
   }
  ],
