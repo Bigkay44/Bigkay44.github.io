@@ -1,10 +1,10 @@
 {
- "updated_at": "2027-01-02T12:37:12+03:00",
+ "updated_at": "2027-01-02T12:58:32+03:00",
  "source": "GitHub Actions — YouTube API",
  "youtube": {
   "subscribers": 170,
   "goal_subscribers": 1000,
-  "total_views": 42742,
+  "total_views": 42744,
   "goal_views": 25000,
   "total_likes": 1010,
   "total_comments": 60,
@@ -18,7 +18,7 @@
     "comments": 12,
     "views_mark": 10096,
     "published_at": "2026-12-18T08:42:02Z",
-    "growth_24h": 16,
+    "growth_24h": 14,
     "vph": 28.0,
     "outlier": 6.39
    },
@@ -274,7 +274,7 @@
     "views_mark": 3704,
     "published_at": "2026-12-28T16:47:26Z",
     "growth_24h": 10,
-    "vph": 33.2,
+    "vph": 33.1,
     "outlier": 2.37
    },
    {
@@ -286,7 +286,7 @@
     "comments": 1,
     "views_mark": 1,
     "published_at": "2026-12-29T16:43:24Z",
-    "growth_24h": 9,
+    "growth_24h": 8,
     "vph": 0.4,
     "outlier": 0.02
    },
@@ -294,13 +294,13 @@
     "city": "جدة ٢",
     "id": "RJXYDrqFEHQ",
     "title": "جدة ٢ | نزلنا تحت بحر جدة… وقابلنا قرش! 🦈",
-    "views": 2376,
+    "views": 2375,
     "likes": 66,
     "comments": 1,
     "views_mark": 2297,
     "published_at": "2026-12-30T16:43:49Z",
-    "growth_24h": 113,
-    "vph": 36.6,
+    "growth_24h": 105,
+    "vph": 36.4,
     "outlier": 1.5
    },
    {
@@ -320,13 +320,13 @@
     "city": "الكويت",
     "id": "6zM9K1q0ra8",
     "title": "الكويت | الكرات الزرقاء الشهيرة… أصلها خزانات ماء؟! 🔵",
-    "views": 261,
+    "views": 264,
     "likes": 6,
     "comments": 1,
     "views_mark": 237,
     "published_at": "2027-01-01T16:45:51Z",
     "growth_24h": null,
-    "vph": 15.5,
+    "vph": 15.3,
     "outlier": 0.17
    },
    {
@@ -1093,32 +1093,6 @@
     "QxqWoMtGEyw": 984,
     "kgVMmivfTXg": 173,
     "TSiQ_a0FXVc": 704
-   }
-  },
-  {
-   "t": "2026-12-26T11:47:11+03:00",
-   "subs": 128,
-   "views": 32591,
-   "eps": {
-    "Ixwk2FL60kw": 9801,
-    "SGbl689wejg": 7087,
-    "n92ZyajLqEI": 3820,
-    "hc1BZurOECQ": 1264,
-    "cO6x-VGAn9Q": 745,
-    "VqyP_tjvxF0": 1259,
-    "Xv6UJe9nz4I": 133,
-    "L4RAkPaUS3U": 415,
-    "yD0O3DseEns": 1423,
-    "By5CDHDFRE4": 1351,
-    "6ZE4VpM1goE": 63,
-    "y9tCiRjAZvc": 1385,
-    "zkckgAmNsU8": 69,
-    "U5ihJXYO86g": 1643,
-    "ATSIikGedCA": 122,
-    "_oqrBF8wJXY": 88,
-    "QxqWoMtGEyw": 995,
-    "kgVMmivfTXg": 180,
-    "TSiQ_a0FXVc": 746
    }
   },
   {
@@ -4535,38 +4509,6 @@
    }
   },
   {
-   "t": "2027-01-01T12:36:56+03:00",
-   "subs": 167,
-   "views": 42128,
-   "eps": {
-    "Ixwk2FL60kw": 10087,
-    "SGbl689wejg": 7154,
-    "n92ZyajLqEI": 3867,
-    "hc1BZurOECQ": 1298,
-    "cO6x-VGAn9Q": 787,
-    "VqyP_tjvxF0": 1302,
-    "Xv6UJe9nz4I": 183,
-    "L4RAkPaUS3U": 465,
-    "yD0O3DseEns": 1477,
-    "By5CDHDFRE4": 1397,
-    "6ZE4VpM1goE": 108,
-    "y9tCiRjAZvc": 1428,
-    "zkckgAmNsU8": 173,
-    "U5ihJXYO86g": 1700,
-    "ATSIikGedCA": 170,
-    "_oqrBF8wJXY": 148,
-    "QxqWoMtGEyw": 1125,
-    "kgVMmivfTXg": 249,
-    "TSiQ_a0FXVc": 1124,
-    "SNwQkP-OJf0": 350,
-    "xslPe5A2Dzc": 1468,
-    "T6fjQW3gk5o": 3736,
-    "YyNlJqzOzU8": 27,
-    "RJXYDrqFEHQ": 2263,
-    "D4L8iaIoFSg": 9
-   }
-  },
-  {
    "t": "2027-01-01T12:53:36+03:00",
    "subs": 167,
    "views": 42143,
@@ -6904,6 +6846,40 @@
     "RJXYDrqFEHQ": 2376,
     "D4L8iaIoFSg": 21,
     "6zM9K1q0ra8": 261,
+    "3CESHn58zKM": 5
+   }
+  },
+  {
+   "t": "2027-01-02T12:58:32+03:00",
+   "subs": 170,
+   "views": 42744,
+   "eps": {
+    "Ixwk2FL60kw": 10103,
+    "SGbl689wejg": 7168,
+    "n92ZyajLqEI": 3874,
+    "hc1BZurOECQ": 1304,
+    "cO6x-VGAn9Q": 800,
+    "VqyP_tjvxF0": 1310,
+    "Xv6UJe9nz4I": 190,
+    "L4RAkPaUS3U": 471,
+    "yD0O3DseEns": 1487,
+    "By5CDHDFRE4": 1404,
+    "6ZE4VpM1goE": 115,
+    "y9tCiRjAZvc": 1436,
+    "zkckgAmNsU8": 188,
+    "U5ihJXYO86g": 1710,
+    "ATSIikGedCA": 176,
+    "_oqrBF8wJXY": 157,
+    "QxqWoMtGEyw": 1134,
+    "kgVMmivfTXg": 257,
+    "TSiQ_a0FXVc": 1133,
+    "SNwQkP-OJf0": 358,
+    "xslPe5A2Dzc": 1478,
+    "T6fjQW3gk5o": 3746,
+    "YyNlJqzOzU8": 36,
+    "RJXYDrqFEHQ": 2375,
+    "D4L8iaIoFSg": 21,
+    "6zM9K1q0ra8": 264,
     "3CESHn58zKM": 5
    }
   }
